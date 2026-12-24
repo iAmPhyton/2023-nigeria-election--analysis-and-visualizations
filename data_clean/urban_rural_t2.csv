@@ -1,0 +1,8 @@
+GHSL class,What it describes,Label used here
+30 Urban Centre,The densest continuous city area,City centre
+23 Dense Urban Cluster,A dense town or urban cluster outside the main city core,Town / city edge
+22 Semi-Dense Urban Cluster,An urban built-up area at lower density,Town / city edge
+21 Suburban / Peri-Urban,The built-up fringe around a city or town,Town / city edge
+13 Rural Cluster,A village or small rural settlement cluster,Village
+12 Low-Density Rural,Sparse rural settlement,Village
+11 Very Low-Density Rural,Very sparse rural settlement,Village
