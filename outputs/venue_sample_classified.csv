@@ -1,0 +1,970 @@
+code,name,wardName,lgaName,stateName,source_query,clean_name,weak_label,pred_label,pred_confidence,is_high_conf
+01-01-01-001,RAILWAY QUARTERS - RAILWAY QUARTERS I,EZIAMA,ABA NORTH,Abia,state:01,railway quarters railway quarters,Compound / house / quarters,Compound / house / quarters,0.9629646144866789,True
+01-01-01-002,RAILWAY QUARTERS - RAILWAY QUARTERS II,EZIAMA,ABA NORTH,Abia,state:01,railway quarters railway quarters,Compound / house / quarters,Compound / house / quarters,0.9629646144866789,True
+01-01-01-003,RAILWAY QUARTERS - RAILWAY QUARTERS III,EZIAMA,ABA NORTH,Abia,state:01,railway quarters railway quarters,Compound / house / quarters,Compound / house / quarters,0.9629646144866789,True
+01-01-01-004,RAILWAY QUARTERS - RAILWAY QUARTERS IV,EZIAMA,ABA NORTH,Abia,state:01,railway quarters railway quarters,Compound / house / quarters,Compound / house / quarters,0.9629646144866789,True
+01-01-01-005,ABIA POLY - ABIA POLY I,EZIAMA,ABA NORTH,Abia,state:01,abia polytechnic abia polytechnic,University / polytechnic / college,University / polytechnic / college,0.9513748866610594,True
+01-01-01-006,ABIA POLY - ABIA POLY II,EZIAMA,ABA NORTH,Abia,state:01,abia polytechnic abia polytechnic,University / polytechnic / college,University / polytechnic / college,0.9513748866610594,True
+01-01-01-007,ABIA POLY - ABIA POLY III,EZIAMA,ABA NORTH,Abia,state:01,abia polytechnic abia polytechnic,University / polytechnic / college,University / polytechnic / college,0.9513748866610594,True
+01-01-01-008,ABIA POLY - ABIA POLY IV,EZIAMA,ABA NORTH,Abia,state:01,abia polytechnic abia polytechnic,University / polytechnic / college,University / polytechnic / college,0.9513748866610594,True
+01-01-01-009,ABIA POLY - ABIA POLY V,EZIAMA,ABA NORTH,Abia,state:01,abia polytechnic abia polytechnic,University / polytechnic / college,University / polytechnic / college,0.9513748866610594,True
+01-01-01-010,ABIA POLY - ABIA POLY VI,EZIAMA,ABA NORTH,Abia,state:01,abia polytechnic abia polytechnic,University / polytechnic / college,University / polytechnic / college,0.9513748866610594,True
+01-01-01-011,EZIAMA HIGH SCHOOL - EZIAMA HIGH SCHOOL I,EZIAMA,ABA NORTH,Abia,state:01,eziama high school eziama high school,School,School,0.9232799849430177,True
+01-01-01-012,EZIAMA HIGH SCHOOL - EZIAMA HIGH SCHOOL II,EZIAMA,ABA NORTH,Abia,state:01,eziama high school eziama high school,School,School,0.9232799849430177,True
+01-01-01-013,EZIAMA HIGH SCHOOL - EZIAMA HIGH SCHOOL III,EZIAMA,ABA NORTH,Abia,state:01,eziama high school eziama high school,School,School,0.9232799849430177,True
+01-01-01-014,EZIAMA HIGH SCHOOL - EZIAMA HIGH SCHOOL IV,EZIAMA,ABA NORTH,Abia,state:01,eziama high school eziama high school,School,School,0.9232799849430177,True
+01-01-01-015,EZIAMA HIGH SCHOOL - EZIAMA HIGH SCHOOL V,EZIAMA,ABA NORTH,Abia,state:01,eziama high school eziama high school,School,School,0.9232799849430177,True
+01-01-01-016,EZIAMA CENTRAL SCHOOL - EZIAMA CENTRAL SCHOOL I,EZIAMA,ABA NORTH,Abia,state:01,eziama central school eziama central school,School,School,0.9329378857290259,True
+01-01-01-017,EZIAMA CENTRAL SCHOOL - EZIAMA CENTRAL SCHOOL II,EZIAMA,ABA NORTH,Abia,state:01,eziama central school eziama central school,School,School,0.9329378857290259,True
+01-01-01-018,EZIAMA CENTRAL SCHOOL - EZIAMA CENTRAL SCHOOL III,EZIAMA,ABA NORTH,Abia,state:01,eziama central school eziama central school,School,School,0.9329378857290259,True
+01-01-01-019,EZIAMA CENTRAL SCHOOL - EZIAMA CENTRAL SCHOOL IV,EZIAMA,ABA NORTH,Abia,state:01,eziama central school eziama central school,School,School,0.9329378857290259,True
+01-01-01-020,EZIAMA CENTRAL SCHOOL - EZIAMA CENTRAL SCHOOL V,EZIAMA,ABA NORTH,Abia,state:01,eziama central school eziama central school,School,School,0.9329378857290259,True
+01-01-01-021,EZIAMA CENTRAL SCHOOL - EZIAMA CENTRAL SCHOOL VI,EZIAMA,ABA NORTH,Abia,state:01,eziama central school eziama central school,School,School,0.9329378857290259,True
+01-01-01-022,EZIAMA CENTRAL SCHOOL - EZIAMA CENTRAL SCHOOL VII,EZIAMA,ABA NORTH,Abia,state:01,eziama central school eziama central school,School,School,0.9329378857290259,True
+01-01-01-023,EZIAMA CENTRAL SCHOOL - EZIAMA CENTRAL SCHOOL VIII,EZIAMA,ABA NORTH,Abia,state:01,eziama central school eziama central school,School,School,0.9329378857290259,True
+01-01-01-024,ABIA POLY VII,EZIAMA,ABA NORTH,Abia,state:01,abia polytechnic,University / polytechnic / college,University / polytechnic / college,0.9554624562375519,True
+01-01-01-051,EZIAMA HIGH SCH. XII,EZIAMA,ABA NORTH,Abia,state:01,eziama high school,School,School,0.9228328446694272,True
+01-01-01-052,EZIAMA HIGH SCH. XIII,EZIAMA,ABA NORTH,Abia,state:01,eziama high school,School,School,0.9228328446694272,True
+01-01-01-053,RAILWAY QUARTERS V,EZIAMA,ABA NORTH,Abia,state:01,railway quarters,Compound / house / quarters,Compound / house / quarters,0.9656175905401098,True
+01-01-01-054,RAILWAY QUARTERS VI,EZIAMA,ABA NORTH,Abia,state:01,railway quarters,Compound / house / quarters,Compound / house / quarters,0.9656175905401098,True
+01-01-01-055,RAILWAY QUARTERS VII,EZIAMA,ABA NORTH,Abia,state:01,railway quarters,Compound / house / quarters,Compound / house / quarters,0.9656175905401098,True
+01-01-01-056,RAILWAY QUARTERS VIII,EZIAMA,ABA NORTH,Abia,state:01,railway quarters,Compound / house / quarters,Compound / house / quarters,0.9656175905401098,True
+01-01-01-058,BTC SCHOOL PRMISES XIII,EZIAMA,ABA NORTH,Abia,state:01,btc school premises,School,School,0.9196928120048964,True
+01-01-02-001,NGWA CULTURAL HALL - NGWA CULTURAL HALL I,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,ngwa cultural hall ngwa cultural hall,Hall / palace / court,Hall / palace / court,0.8331936829915534,True
+01-01-02-002,NGWA CULTURAL HALL - NGWA CULTURAL HALL II,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,ngwa cultural hall ngwa cultural hall,Hall / palace / court,Hall / palace / court,0.8331936829915534,True
+01-01-02-003,NGWA CULTURAL HALL- NGWA CULTURAL HALL III,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,ngwa cultural hall ngwa cultural hall,Hall / palace / court,Hall / palace / court,0.8331936829915534,True
+01-01-02-004,NGWA CULTURAL HALL- NGWA CULTURAL HALL IV,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,ngwa cultural hall ngwa cultural hall,Hall / palace / court,Hall / palace / court,0.8331936829915534,True
+01-01-02-005,BATA PREMISES - BATA PREMISES I,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,bata premises bata premises,Village / neighbourhood name,Village / neighbourhood name,0.8032793210307059,True
+01-01-02-006,BATA PREMISES - BATA PREMISES II,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,bata premises bata premises,Village / neighbourhood name,Village / neighbourhood name,0.8032793210307059,True
+01-01-02-007,BATA PREMISES - BATA PREMISES III,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,bata premises bata premises,Village / neighbourhood name,Village / neighbourhood name,0.8032793210307059,True
+01-01-02-008,BATA PREMISES - BATA PREMISES IV,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,bata premises bata premises,Village / neighbourhood name,Village / neighbourhood name,0.8032793210307059,True
+01-01-02-009,LEVER BROTHERS GATE - LEVER BROTHERS GATE I,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,lever brothers gate lever brothers gate,Gate / kofar,Gate / kofar,0.8549682008944709,True
+01-01-02-010,LEVER BROTHERS GATE- LEVER BROTHERS GATE II,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,lever brothers gate lever brothers gate,Gate / kofar,Gate / kofar,0.8549682008944709,True
+01-01-02-011,LEVER BROTHERS GATE- LEVER BROTHERS GATE III,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,lever brothers gate lever brothers gate,Gate / kofar,Gate / kofar,0.8549682008944709,True
+01-01-02-012,LEVER BROTHERS GATE- LEVER BROTHERS GATE IV,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,lever brothers gate lever brothers gate,Gate / kofar,Gate / kofar,0.8549682008944709,True
+01-01-02-013,INDPENDENCE ROAD-I.D.H I,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,indpendence road i d h,Street / junction / road,Street / junction / road,0.8029918606998822,True
+01-01-02-014,INDPENDENCE ROAD-I.D.H II,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,indpendence road i d h,Street / junction / road,Street / junction / road,0.8029918606998822,True
+01-01-02-015,INDPENDENCE ROAD-I.D.H III,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,indpendence road i d h,Street / junction / road,Street / junction / road,0.8029918606998822,True
+01-01-02-016,INDPENDENCE ROAD-I.D.H IV,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,indpendence road i d h,Street / junction / road,Street / junction / road,0.8029918606998822,True
+01-01-02-017,G.B.O. CAR PARK - CAR PARK I,INDUSTRIAL AREA,ABA NORTH,Abia,state:01,g b o car park car park,Village / neighbourhood name,Village / neighbourhood name,0.464937991635682,True
+04-01-01-001,ST. CHARLE'S SCHOOL,ACHINA I,AGUATA,Anambra,state:04,street charle secondary school,School,School,0.7805490428958772,True
+04-01-01-002,EZIAMA SQUARE,ACHINA I,AGUATA,Anambra,state:04,eziama square,Open space / square,Open space / square,0.8669712406649428,True
+04-01-01-003,UGWUACHI SQUARE,ACHINA I,AGUATA,Anambra,state:04,ugwuachi square,Open space / square,Open space / square,0.9475583788908893,True
+04-01-01-004,ST. PETER'S COLLEGE,ACHINA I,AGUATA,Anambra,state:04,street peter s college,University / polytechnic / college,University / polytechnic / college,0.6954837352376054,True
+04-01-01-005,AMANKWU SQUARE,ACHINA I,AGUATA,Anambra,state:04,amankwu square,Open space / square,Open space / square,0.9500665468380328,True
+04-01-01-006,COOPERATIVE HALL,ACHINA I,AGUATA,Anambra,state:04,cooperative hall,Hall / palace / court,Hall / palace / court,0.9678556091007888,True
+04-01-01-007,GBIRIGBO HALL,ACHINA I,AGUATA,Anambra,state:04,gbirigbo hall,Hall / palace / court,Hall / palace / court,0.9634877762234781,True
+04-01-01-008,OCHIEOBU SQUARE,ACHINA I,AGUATA,Anambra,state:04,ochieobu square,Open space / square,Open space / square,0.9412905341664397,True
+04-01-01-009,OYE MOTOR PARK I,ACHINA I,AGUATA,Anambra,state:04,oye motor park,Village / neighbourhood name,Village / neighbourhood name,0.5610174876154432,True
+04-01-01-010,OYE MOTOR PARK II,ACHINA I,AGUATA,Anambra,state:04,oye motor park,Village / neighbourhood name,Village / neighbourhood name,0.5610174876154432,True
+04-01-01-011,OYE MOTOR PARK III,ACHINA I,AGUATA,Anambra,state:04,oye motor park,Village / neighbourhood name,Village / neighbourhood name,0.5610174876154432,True
+04-01-01-012,COUNCIL HALL,ACHINA I,AGUATA,Anambra,state:04,council hall,Hall / palace / court,Hall / palace / court,0.8702792088206666,True
+04-01-01-013,"OBINIKPA PRY. SCHOOL, UMEUZEIYI I",ACHINA I,AGUATA,Anambra,state:04,obinikpa primary school umeuzeiyi,School,School,0.8388249861950156,True
+04-01-01-014,"OBINIKPA PRY. SCHOOL, UMEUZEIYI II",ACHINA I,AGUATA,Anambra,state:04,obinikpa primary school umeuzeiyi,School,School,0.8388249861950156,True
+04-01-02-001,PROGRESSIVE SCHOOL I,ACHINA II,AGUATA,Anambra,state:04,progressive school,School,School,0.9292980753701664,True
+04-01-02-002,UMUELEKE HALL I,ACHINA II,AGUATA,Anambra,state:04,umueleke hall,Hall / palace / court,Hall / palace / court,0.9691398666677634,True
+04-01-02-003,GIRLS SECONDARY SCHOOL I,ACHINA II,AGUATA,Anambra,state:04,girls secondary school,School,School,0.8304370403542696,True
+04-01-02-004,GIRLS SECONDARY SCHOOL II,ACHINA II,AGUATA,Anambra,state:04,girls secondary school,School,School,0.8304370403542696,True
+04-01-02-005,AMANWAFOR SQUARE I,ACHINA II,AGUATA,Anambra,state:04,amanwafor square,Open space / square,Open space / square,0.863071007954606,True
+04-01-02-006,AMANWAFOR SQUARE II,ACHINA II,AGUATA,Anambra,state:04,amanwafor square,Open space / square,Open space / square,0.863071007954606,True
+04-01-02-007,AMANWAFOR/ABUDUM SQUARE,ACHINA II,AGUATA,Anambra,state:04,amanwafor abudum square,Open space / square,Open space / square,0.8558850339937738,True
+04-01-02-008,AMANWAFOR SQUARE III,ACHINA II,AGUATA,Anambra,state:04,amanwafor square,Open space / square,Open space / square,0.863071007954606,True
+04-01-02-009,OBINIKPA PRY. SCHOOL I,ACHINA II,AGUATA,Anambra,state:04,obinikpa primary school,School,School,0.9233387192739334,True
+04-01-02-010,OBINIKPA PRY. SCHOOL II,ACHINA II,AGUATA,Anambra,state:04,obinikpa primary school,School,School,0.9233387192739334,True
+04-01-04-008,UDO VILLAGE HALL,AKPO,AGUATA,Anambra,state:04,udo village hall,Hall / palace / court,Hall / palace / court,0.6563838591172053,True
+04-01-04-009,EGBUIKE PRY. SCHOOL,AKPO,AGUATA,Anambra,state:04,egbuike primary school,School,School,0.9714538122594639,True
+04-01-04-010,AGBAELU VILLAGE HALL II,AKPO,AGUATA,Anambra,state:04,agbaelu village hall,Hall / palace / court,Hall / palace / court,0.6775538403065738,True
+04-01-04-011,UHUALA HALL II,AKPO,AGUATA,Anambra,state:04,uhuala hall,Hall / palace / court,Hall / palace / court,0.9751966603545227,True
+04-01-04-012,AMAIFE HALL II,AKPO,AGUATA,Anambra,state:04,amaife hall,Hall / palace / court,Hall / palace / court,0.9833576080922508,True
+04-01-04-013,UBE BLOCK UDOKA PRIMARY SCHOOL,AKPO,AGUATA,Anambra,state:04,ube block udoka primary school,School,School,0.9706780771951936,True
+04-01-05-001,CENTRAL SCHOOL I,AMESI,AGUATA,Anambra,state:04,central school,School,School,0.9160714227216024,True
+04-01-05-002,CENTRAL SCHOOL II,AMESI,AGUATA,Anambra,state:04,central school,School,School,0.9160714227216024,True
+04-01-05-003,CENTRAL SCHOOL III,AMESI,AGUATA,Anambra,state:04,central school,School,School,0.9160714227216024,True
+04-01-05-004,CENTRAL SCHOOL IV,AMESI,AGUATA,Anambra,state:04,central school,School,School,0.9160714227216024,True
+04-01-05-005,CENTRAL SCHOOL V,AMESI,AGUATA,Anambra,state:04,central school,School,School,0.9160714227216024,True
+04-01-05-006,COMMUNITY PRY. SCHOOL I,AMESI,AGUATA,Anambra,state:04,community primary school,School,School,0.9100609823535398,True
+04-01-05-007,COMMUNITY PRY. SCHOOL II,AMESI,AGUATA,Anambra,state:04,community primary school,School,School,0.9100609823535398,True
+04-01-05-008,COMMUNITY PRY. SCHOOL III,AMESI,AGUATA,Anambra,state:04,community primary school,School,School,0.9100609823535398,True
+04-01-05-009,COMMUNITY PRY. SCHOOL IV,AMESI,AGUATA,Anambra,state:04,community primary school,School,School,0.9100609823535398,True
+04-01-05-010,SOCIAL CENTRE I,AMESI,AGUATA,Anambra,state:04,social centre,Hall / palace / court,Hall / palace / court,0.7028097602362067,True
+04-01-05-011,SOCIAL CENTRE II,AMESI,AGUATA,Anambra,state:04,social centre,Hall / palace / court,Hall / palace / court,0.7028097602362067,True
+04-01-05-012,SOCIAL CENTRE III,AMESI,AGUATA,Anambra,state:04,social centre,Hall / palace / court,Hall / palace / court,0.7028097602362067,True
+04-01-05-013,SOCIAL CENTRE IV,AMESI,AGUATA,Anambra,state:04,social centre,Hall / palace / court,Hall / palace / court,0.7028097602362067,True
+04-01-05-014,UDURA-EKO SQUARE,AMESI,AGUATA,Anambra,state:04,udura eko square,Open space / square,Open space / square,0.9365511903354776,True
+04-01-05-015,SOCIAL CENTRE V,AMESI,AGUATA,Anambra,state:04,social centre,Hall / palace / court,Hall / palace / court,0.7028097602362067,True
+04-01-06-001,OFOSIE HALL I,EKWULOBIA I,AGUATA,Anambra,state:04,ofosie hall,Hall / palace / court,Hall / palace / court,0.8314924782528773,True
+04-01-06-002,OFOSIE HALL II,EKWULOBIA I,AGUATA,Anambra,state:04,ofosie hall,Hall / palace / court,Hall / palace / court,0.8314924782528773,True
+04-01-06-003,CENTRAL SCHOOL,EKWULOBIA I,AGUATA,Anambra,state:04,central school,School,School,0.9160714227216024,True
+08-01-01-001,AREGE PRI. SCH.,AREGE,ABADAM,Borno,state:08,arege primary school,School,School,0.9099315092006308,True
+08-01-01-002,DOGON CHUKU,AREGE,ABADAM,Borno,state:08,dogon chuku,Village / neighbourhood name,Village / neighbourhood name,0.7093067353333645,True
+08-01-01-003,METELE PRI. SCH. I,AREGE,ABADAM,Borno,state:08,metele primary school,School,School,0.8824331188075658,True
+08-01-01-004,METELE PRI. SCH. II,AREGE,ABADAM,Borno,state:08,metele primary school,School,School,0.8824331188075658,True
+08-01-01-005,KANNAMA,AREGE,ABADAM,Borno,state:08,kannama,Village / neighbourhood name,Village / neighbourhood name,0.6194911686909225,True
+08-01-01-006,TUMBUN MARI I,AREGE,ABADAM,Borno,state:08,tumbun mari,Village / neighbourhood name,Village / neighbourhood name,0.8268668375676873,True
+08-01-01-007,TUMBUN MARI II,AREGE,ABADAM,Borno,state:08,tumbun mari,Village / neighbourhood name,Village / neighbourhood name,0.8268668375676873,True
+08-01-01-008,TUMBUN GINI I,AREGE,ABADAM,Borno,state:08,tumbun gini,Village / neighbourhood name,Village / neighbourhood name,0.8182451182426043,True
+08-01-01-009,TUMBUN GINI II,AREGE,ABADAM,Borno,state:08,tumbun gini,Village / neighbourhood name,Village / neighbourhood name,0.8182451182426043,True
+08-01-01-010,AREGE CLINIC,AREGE,ABADAM,Borno,state:08,arege clinic,Hospital / health centre,Hospital / health centre,0.9014823607033916,True
+08-01-01-011,AREGE MARKET,AREGE,ABADAM,Borno,state:08,arege market,Market,Market,0.9169076978570817,True
+08-01-01-012,DOGON CHUKU BULAMARI II,AREGE,ABADAM,Borno,state:08,dogon chuku bulamari,Village / neighbourhood name,Village / neighbourhood name,0.7704163211464354,True
+08-01-01-013,METELE JUNIOR SEC. SCH. (JSS),AREGE,ABADAM,Borno,state:08,metele junior secondary school jss,School,School,0.8077827413145154,True
+08-01-01-014,KOFAN LAWAN UMARA,AREGE,ABADAM,Borno,state:08,kofan lawan umara,Village / neighbourhood name,Village / neighbourhood name,0.7579645289286104,True
+08-01-01-015,BULAMA BULTU,AREGE,ABADAM,Borno,state:08,bulama bultu,Village / neighbourhood name,Village / neighbourhood name,0.47073128317934093,True
+08-01-01-016,TUMBUN GINI BULAMARI,AREGE,ABADAM,Borno,state:08,tumbun gini bulamari,Village / neighbourhood name,Village / neighbourhood name,0.841863047261539,True
+08-01-02-001,BANOWA PRI. SCH.,BANOWA,ABADAM,Borno,state:08,banowa primary school,School,School,0.9731239275975305,True
+08-01-02-002,GARERE PRI. SCH.,BANOWA,ABADAM,Borno,state:08,garere primary school,School,School,0.97443019788959,True
+08-01-02-003,LIMBARI,BANOWA,ABADAM,Borno,state:08,limbari,Village / neighbourhood name,Village / neighbourhood name,0.5962651732760874,True
+08-01-02-004,GARERE PRI. SCH. II,BANOWA,ABADAM,Borno,state:08,garere primary school,School,School,0.97443019788959,True
+08-01-03-001,ALLA,FUGUWA,ABADAM,Borno,state:08,alla,Village / neighbourhood name,Village / neighbourhood name,0.4822893945828862,True
+08-01-03-002,BULANGILA,FUGUWA,ABADAM,Borno,state:08,bulangila,Village / neighbourhood name,Village / neighbourhood name,0.5153552600036045,True
+08-01-03-003,FOGUWA,FUGUWA,ABADAM,Borno,state:08,foguwa,Village / neighbourhood name,Village / neighbourhood name,0.40299028386979563,False
+08-01-03-004,GAWASA I,FUGUWA,ABADAM,Borno,state:08,gawasa,Village / neighbourhood name,Village / neighbourhood name,0.6238140200237875,True
+08-01-06-001,ANGUWAN DINKIMA,MALLAMFATORI KESSA,ABADAM,Borno,state:08,anguwan dinkima,Village / neighbourhood name,Village / neighbourhood name,0.639819279846841,True
+08-01-06-002,BUDUMARI,MALLAMFATORI KESSA,ABADAM,Borno,state:08,budumari,Village / neighbourhood name,Village / neighbourhood name,0.5746947241939221,True
+08-01-06-003,DORO PRI. SCH.,MALLAMFATORI KESSA,ABADAM,Borno,state:08,doro primary school,School,School,0.9817275552537003,True
+08-01-06-004,KESSA'A LAWANTI,MALLAMFATORI KESSA,ABADAM,Borno,state:08,kessa a lawanti,Village / neighbourhood name,Village / neighbourhood name,0.8763293393944126,True
+08-01-06-005,LIMANTI I,MALLAMFATORI KESSA,ABADAM,Borno,state:08,limanti,Village / neighbourhood name,Village / neighbourhood name,0.7792151590748156,True
+08-01-06-006,LIMANTI II,MALLAMFATORI KESSA,ABADAM,Borno,state:08,limanti,Village / neighbourhood name,Village / neighbourhood name,0.7792151590748156,True
+08-01-06-007,MARKET WEST,MALLAMFATORI KESSA,ABADAM,Borno,state:08,market west,Market,Market,0.912599750754413,True
+08-01-06-008,TUMBUN DAN KASTINA,MALLAMFATORI KESSA,ABADAM,Borno,state:08,tumbun dan kastina,Village / neighbourhood name,Village / neighbourhood name,0.756740351689007,True
+08-01-06-009,YASHINNAM,MALLAMFATORI KESSA,ABADAM,Borno,state:08,yashinnam,Village / neighbourhood name,Village / neighbourhood name,0.5138461148231586,True
+08-01-06-010,DORO PRI. SCH. II,MALLAMFATORI KESSA,ABADAM,Borno,state:08,doro primary school,School,School,0.9817275552537003,True
+08-01-06-011,KESSA'A LAWANTI II,MALLAMFATORI KESSA,ABADAM,Borno,state:08,kessa a lawanti,Village / neighbourhood name,Village / neighbourhood name,0.8763293393944126,True
+08-01-06-012,KESSA'A LAWANTI III,MALLAMFATORI KESSA,ABADAM,Borno,state:08,kessa a lawanti,Village / neighbourhood name,Village / neighbourhood name,0.8763293393944126,True
+08-01-06-013,KESSA'A LAWANTI IV,MALLAMFATORI KESSA,ABADAM,Borno,state:08,kessa a lawanti,Village / neighbourhood name,Village / neighbourhood name,0.8763293393944126,True
+08-01-06-014,KOFAN MUSTAPHA KARIYE,MALLAMFATORI KESSA,ABADAM,Borno,state:08,kofan mustapha kariye,Village / neighbourhood name,Village / neighbourhood name,0.6553594339788674,True
+08-01-06-015,MARKET WEST II,MALLAMFATORI KESSA,ABADAM,Borno,state:08,market west,Market,Market,0.912599750754413,True
+08-01-06-016,KOFAN MUSTAPHA NGULU,MALLAMFATORI KESSA,ABADAM,Borno,state:08,kofan mustapha ngulu,Village / neighbourhood name,Village / neighbourhood name,0.6569708387551131,True
+08-01-07-001,AFUNORI PRI. SCH. I,MALAM KAUNARI,ABADAM,Borno,state:08,afunori primary school,School,School,0.9769274805442434,True
+08-01-07-002,AFUNORI PRI. SCH. II,MALAM KAUNARI,ABADAM,Borno,state:08,afunori primary school,School,School,0.9769274805442434,True
+08-01-07-003,BUSUGUNA LAWANTI,MALAM KAUNARI,ABADAM,Borno,state:08,busuguna lawanti,Village / neighbourhood name,Village / neighbourhood name,0.8706283454735912,True
+08-01-07-004,BUSUGUNA GANA,MALAM KAUNARI,ABADAM,Borno,state:08,busuguna gana,Village / neighbourhood name,Village / neighbourhood name,0.744452479558322,True
+08-01-07-005,KANIRAM,MALAM KAUNARI,ABADAM,Borno,state:08,kaniram,Village / neighbourhood name,Village / neighbourhood name,0.603931528755705,True
+08-01-07-006,BUSUGUNA LAWANTI II,MALAM KAUNARI,ABADAM,Borno,state:08,busuguna lawanti,Village / neighbourhood name,Village / neighbourhood name,0.8706283454735912,True
+08-01-08-001,NGAMMA,YAU,ABADAM,Borno,state:08,ngamma,Village / neighbourhood name,Village / neighbourhood name,0.6531791982575972,True
+08-01-08-002,NGAURO,YAU,ABADAM,Borno,state:08,ngauro,Village / neighbourhood name,Village / neighbourhood name,0.5455518877986365,True
+18-01-01-001,EDUCATION OFFICE,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,education office,Village / neighbourhood name,Village / neighbourhood name,0.6259376566608458,True
+18-01-01-002,PRY. SCH. SHITU,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,primary school shitu,School,School,0.9704658936696923,True
+18-01-01-003,AREA COURT,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,area court,Hall / palace / court,Hall / palace / court,0.5806862475117586,True
+18-01-01-004,COMMUNITY SCHOOL,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,community school,School,School,0.7718536978462726,True
+18-01-01-005,ISLAMIYA PRY. SCH.,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,islamiya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.910016408846274,True
+18-01-01-006,MAIGWARI PRY. SCH.,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,maigwari primary school,School,School,0.9573474801687631,True
+18-01-01-007,LIBRARY OFFICE,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,library office,Village / neighbourhood name,Village / neighbourhood name,0.6895822889067404,True
+18-01-01-008,PRY.SCH.UNG.LIMAN,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,primary school unguwa liman,School,School,0.724575396405342,True
+18-01-01-009,UNG ALI GADO,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,unguwa ali gado,Village / neighbourhood name,Village / neighbourhood name,0.6149324242187776,True
+18-01-01-010,LEPROSY CLINIC,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,leprosy clinic,Hospital / health centre,Hospital / health centre,0.9843068463055878,True
+18-01-01-011,G.S.S. B/GWARI,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,g s s b gwari,Village / neighbourhood name,Village / neighbourhood name,0.7274107649336368,True
+18-01-01-012,B.A.T.C. B/GWARI,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,b a t c b gwari,Village / neighbourhood name,Village / neighbourhood name,0.7044275238937561,True
+18-01-01-013,SOCIAL WELFARE OFFICE,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,social welfare office,Village / neighbourhood name,Village / neighbourhood name,0.5602869325244689,True
+18-01-01-014,KASUWAN DOYA (OS),MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,kasuwan doya os,Village / neighbourhood name,Village / neighbourhood name,0.8305259664651633,True
+18-01-01-015,DADINKOWA OVERHEAD TANK (OS),MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,dadinkowa overhead tank os,Village / neighbourhood name,Village / neighbourhood name,0.823126384370106,True
+18-01-01-016,UNG ILIYA OVER HEAD TANK (OS),MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,unguwa iliya over head tank os,Village / neighbourhood name,Village / neighbourhood name,0.8252785766738407,True
+18-01-01-017,ISLAMIYA PRI SCH KWAKWOKI,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,islamiya primary school kwakwoki,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8807090071066382,True
+18-01-01-018,WOMEN CENTRE,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,women centre,Village / neighbourhood name,Hall / palace / court,0.2770080563246401,False
+18-01-01-019,BRININ GWARI TOWN HALL,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,brinin gwari town hall,Hall / palace / court,Hall / palace / court,0.8851459455219448,True
+18-01-01-020,TOBACCO COMPANY (OS),MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,tobacco company os,Village / neighbourhood name,Village / neighbourhood name,0.7546033111689368,True
+18-01-01-021,KULLIYA PRI SCH (OS),MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,kulliya primary school os,School,School,0.8764403766322101,True
+18-01-01-022,GUMI ISLAMIYA PRI SCH,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,gumi islamiya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8977349462884476,True
+18-01-01-023,G.J.S.S B/GWARI,MAGAJIN GARI I,BIRNIN GWARI,Kaduna,state:18,g j s s b gwari,Village / neighbourhood name,Village / neighbourhood name,0.7292208561356682,True
+18-01-02-001,SPORT COUNCIL OFFICE,MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,sport council office,Village / neighbourhood name,Village / neighbourhood name,0.6164251361922557,True
+18-01-02-028,PHCN TRANSFORMER (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,phcn transformer os,Open space / square,Open space / square,0.745937124463668,True
+18-01-02-029,WONDER SECONDARY SCH (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,wonder secondary school os,School,School,0.8044257121947239,True
+18-01-02-030,BAGOMA OVER HEAD TANK (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,bagoma over head tank os,Village / neighbourhood name,Village / neighbourhood name,0.8101560749382589,True
+18-01-02-031,WATER BOARD QUARTERS,MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,water board quarters,Compound / house / quarters,Compound / house / quarters,0.8315012974482865,True
+18-01-02-032,UNG KWAMBE TRANSFORMER (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,unguwa kwambe transformer os,Open space / square,Open space / square,0.6483170485434105,True
+18-01-02-033,BUGAI OVERHEAD TANK (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,bugai overhead tank os,Village / neighbourhood name,Village / neighbourhood name,0.8255246495432105,True
+18-01-02-034,"SASSAUCI CLINIC, AWARO",MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,sassauci clinic awaro,Hospital / health centre,Hospital / health centre,0.9634543538181644,True
+18-01-02-035,ABUJA JUNCTION (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,abuja junction os,Open space / square,Open space / square,0.7994631783371915,True
+18-01-02-036,MUFTAHUL ULUM ISLAMIYA PRI SCH (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,muftahul ulum islamiya primary school os,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8558567698061786,True
+18-01-02-037,OLD UNION BANK/WATER BOARD,MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,old union bank water board,Village / neighbourhood name,Village / neighbourhood name,0.5487691801664651,True
+18-01-02-038,MANGORORIN KATIKA CLINIC,MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,mangororin katika clinic,Hospital / health centre,Hospital / health centre,0.9417049302814079,True
+18-01-02-039,ASIBITIN DUTSE (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,asibitin dutse os,Village / neighbourhood name,Village / neighbourhood name,0.7714472106255418,True
+18-01-02-040,PRI SCH LAWAL AGEGE (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,primary school lawal agege os,School,School,0.9185075477251191,True
+18-01-02-041,UNG. YAKUBU (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,unguwa yakubu os,Village / neighbourhood name,Village / neighbourhood name,0.8104536319239112,True
+18-01-02-042,YANJAKUNA (OS),MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,yanjakuna os,Village / neighbourhood name,Village / neighbourhood name,0.8157957731294374,True
+18-01-02-043,G.G.S.S BAGOMA,MAGAJIN GARI II,BIRNIN GWARI,Kaduna,state:18,g g s s bagoma,Village / neighbourhood name,Village / neighbourhood name,0.5199592992069149,True
+18-01-03-001,OLD B/GWARI PRY. SCH.,MAGAJIN GARI III,BIRNIN GWARI,Kaduna,state:18,old b gwari primary school,School,School,0.8654346537139282,True
+18-01-03-002,OLD SAULAWA PRY. SCH.,MAGAJIN GARI III,BIRNIN GWARI,Kaduna,state:18,old saulawa primary school,School,School,0.825913829826387,True
+18-01-03-003,NEW SAULAWA,MAGAJIN GARI III,BIRNIN GWARI,Kaduna,state:18,new saulawa,Village / neighbourhood name,Village / neighbourhood name,0.6423020810836493,True
+18-01-03-004,UNG. NACHIBI,MAGAJIN GARI III,BIRNIN GWARI,Kaduna,state:18,unguwa nachibi,Village / neighbourhood name,Village / neighbourhood name,0.7514160976532064,True
+18-01-03-005,UNG. NACHIBI,MAGAJIN GARI III,BIRNIN GWARI,Kaduna,state:18,unguwa nachibi,Village / neighbourhood name,Village / neighbourhood name,0.7514160976532064,True
+18-01-03-006,UNG. GOBIRAWA,MAGAJIN GARI III,BIRNIN GWARI,Kaduna,state:18,unguwa gobirawa,Village / neighbourhood name,Village / neighbourhood name,0.6720044419172504,True
+18-01-03-007,MAGANDA PRY. SCH,MAGAJIN GARI III,BIRNIN GWARI,Kaduna,state:18,maganda primary school,School,School,0.9731464670004044,True
+18-01-03-008,K.M. MAGANDA PRY. SCH.,MAGAJIN GARI III,BIRNIN GWARI,Kaduna,state:18,k m maganda primary school,School,School,0.9683749685778347,True
+19-01-01-001,"DUGWAL, NEAR H/H HOUSE I",AJINGI,AJINGI,Kano,state:19,dugwal near h h house,Compound / house / quarters,Compound / house / quarters,0.8430635295590578,True
+19-01-01-002,"DUGWA,NEAR H/H HOUSE II",AJINGI,AJINGI,Kano,state:19,dugwa near h h house,Compound / house / quarters,Compound / house / quarters,0.8427635968124403,True
+19-01-01-003,"KUMAWA BORI, NEAR, W/H HOUSE",AJINGI,AJINGI,Kano,state:19,kumawa bori near w h house,Compound / house / quarters,Compound / house / quarters,0.7445492298802471,True
+19-01-01-004,"MALIKAWA/ZARAWA, AJINGI YAMMA PS I",AJINGI,AJINGI,Kano,state:19,malikawa zarawa ajingi yamma ps,Village / neighbourhood name,Village / neighbourhood name,0.8800184886914376,True
+19-01-01-005,"MALIKAWA/ZARAWA, AJINGI YAMMA PS II",AJINGI,AJINGI,Kano,state:19,malikawa zarawa ajingi yamma ps,Village / neighbourhood name,Village / neighbourhood name,0.8800184886914376,True
+19-01-01-006,"MARAYAR SOBA, GIDAN MALAM",AJINGI,AJINGI,Kano,state:19,marayar soba gidan malam,Compound / house / quarters,Compound / house / quarters,0.8591924109917597,True
+19-01-01-007,"S/G/MALIKAWA, AJINGI YAMMA PS I",AJINGI,AJINGI,Kano,state:19,s g malikawa ajingi yamma ps,Village / neighbourhood name,Village / neighbourhood name,0.8947584141667787,True
+19-01-01-008,"S/G/MALIKAWA, AJINGI YAMMA PS II",AJINGI,AJINGI,Kano,state:19,s g malikawa ajingi yamma ps,Village / neighbourhood name,Village / neighbourhood name,0.8947584141667787,True
+19-01-01-009,"S/G DUGWAL , AJINGI YAMMA PS I",AJINGI,AJINGI,Kano,state:19,s g dugwal ajingi yamma ps,Village / neighbourhood name,Village / neighbourhood name,0.8704315790281985,True
+19-01-01-010,"S/G DUGWAL , AJINGI YAMMA PS II",AJINGI,AJINGI,Kano,state:19,s g dugwal ajingi yamma ps,Village / neighbourhood name,Village / neighbourhood name,0.8704315790281985,True
+19-01-01-011,"S/G SAKALAWA, AJINGI YAMMA PS III",AJINGI,AJINGI,Kano,state:19,s g sakalawa ajingi yamma ps,Village / neighbourhood name,Village / neighbourhood name,0.9128331695465605,True
+19-01-01-012,SAGALAWA C/GARI SAGALAWA P.S.,AJINGI,AJINGI,Kano,state:19,sagalawa c gari sagalawa p s,Village / neighbourhood name,Village / neighbourhood name,0.794136650828507,True
+19-01-01-013,"UNG/AREWA, AJINGI LIBRARY I",AJINGI,AJINGI,Kano,state:19,unguwa arewa ajingi library,Village / neighbourhood name,Village / neighbourhood name,0.7356794682246925,True
+19-01-01-014,"UNG/AREWA, AJINGI LIBRARY II",AJINGI,AJINGI,Kano,state:19,unguwa arewa ajingi library,Village / neighbourhood name,Village / neighbourhood name,0.7356794682246925,True
+19-01-01-015,"UNG/AREWA, AJINGI LIBRARY III",AJINGI,AJINGI,Kano,state:19,unguwa arewa ajingi library,Village / neighbourhood name,Village / neighbourhood name,0.7356794682246925,True
+19-01-01-016,"UNG/KUDU, AJINGI SP. S I",AJINGI,AJINGI,Kano,state:19,unguwa kudu ajingi sp s,Village / neighbourhood name,Village / neighbourhood name,0.763790882796076,True
+19-01-01-017,"UNG/KUDU, AJINGI SP. S II",AJINGI,AJINGI,Kano,state:19,unguwa kudu ajingi sp s,Village / neighbourhood name,Village / neighbourhood name,0.763790882796076,True
+19-01-01-018,"UNG/KUDU, AJINGI SP. S III",AJINGI,AJINGI,Kano,state:19,unguwa kudu ajingi sp s,Village / neighbourhood name,Village / neighbourhood name,0.763790882796076,True
+19-01-01-019,"UNG BORI, AJINGI DISPERSARY I",AJINGI,AJINGI,Kano,state:19,unguwa bori ajingi dispersary,Village / neighbourhood name,Village / neighbourhood name,0.6590378900401562,True
+19-01-01-020,"UNG BORI, AJINGI DISPERSARY II",AJINGI,AJINGI,Kano,state:19,unguwa bori ajingi dispersary,Village / neighbourhood name,Village / neighbourhood name,0.6590378900401562,True
+19-01-01-021,ANSARUDDEEN ISLAMIYYA SCH.,AJINGI,AJINGI,Kano,state:19,ansaruddeen islamiyya school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9654634609615413,True
+19-01-01-022,"OPP,GIDAN ALKALI",AJINGI,AJINGI,Kano,state:19,opp gidan alkali,Compound / house / quarters,Compound / house / quarters,0.8561687454881304,True
+19-01-01-023,"AJINGI AREWA PRI,SCH",AJINGI,AJINGI,Kano,state:19,ajingi arewa primary school,School,School,0.8277945481148401,True
+19-01-01-024,"AJINGI MAGISTRATE COURT,U/AREWA",AJINGI,AJINGI,Kano,state:19,ajingi magistrate court u arewa,Hall / palace / court,Hall / palace / court,0.5388177316395608,True
+19-01-03-013,"YANKINTA J/BANAGO, YANKINTA PS",CHULA,AJINGI,Kano,state:19,yankinta j banago yankinta ps,Village / neighbourhood name,Village / neighbourhood name,0.75648909025716,True
+19-01-04-001,"DABAWA G/YAMMA, D/K P.S.",DABIN KANAWA,AJINGI,Kano,state:19,dabawa g yamma d k p s,Village / neighbourhood name,Village / neighbourhood name,0.6905613172142859,True
+19-01-04-002,"FAGAWA GALADIMA, F/G. P.S. I",DABIN KANAWA,AJINGI,Kano,state:19,fagawa galadima f g p s,Village / neighbourhood name,Village / neighbourhood name,0.8083274826017568,True
+19-01-04-003,"FAGAWA GALADIMA, F/G. P.S. II",DABIN KANAWA,AJINGI,Kano,state:19,fagawa galadima f g p s,Village / neighbourhood name,Village / neighbourhood name,0.8083274826017568,True
+19-01-04-004,"FAGAWA GALADIMA, F/G. P.S. III",DABIN KANAWA,AJINGI,Kano,state:19,fagawa galadima f g p s,Village / neighbourhood name,Village / neighbourhood name,0.8083274826017568,True
+19-01-04-005,"FAGAWA KAWARI, F/KAWARI PS.",DABIN KANAWA,AJINGI,Kano,state:19,fagawa kawari f kawari ps,Village / neighbourhood name,Village / neighbourhood name,0.8636343541180145,True
+19-01-04-006,"FAGAWA TUDU, F/TUDU P.S.",DABIN KANAWA,AJINGI,Kano,state:19,fagawa tudu f tudu p s,Village / neighbourhood name,Village / neighbourhood name,0.7948358174889621,True
+19-01-04-007,"MARITA C/GARI, MARITA P.S I",DABIN KANAWA,AJINGI,Kano,state:19,marita c gari marita p s,Village / neighbourhood name,Village / neighbourhood name,0.7913381015761018,True
+19-01-04-008,"MARITA C/GARI, MARITA P.S II",DABIN KANAWA,AJINGI,Kano,state:19,marita c gari marita p s,Village / neighbourhood name,Village / neighbourhood name,0.7913381015761018,True
+19-01-04-009,"SAGERA, SAGERA",DABIN KANAWA,AJINGI,Kano,state:19,sagera sagera,Village / neighbourhood name,Village / neighbourhood name,0.5942899723637518,True
+19-01-04-010,TILIN-TILIN I,DABIN KANAWA,AJINGI,Kano,state:19,tilin tilin,Village / neighbourhood name,Village / neighbourhood name,0.36553545063014026,False
+19-01-04-011,TILIN-TILIN II,DABIN KANAWA,AJINGI,Kano,state:19,tilin tilin,Village / neighbourhood name,Village / neighbourhood name,0.36553545063014026,False
+19-01-04-012,DABIN KANAWA DABAWA DISPENSARY,DABIN KANAWA,AJINGI,Kano,state:19,dabin kanawa dabawa dispensary,Hospital / health centre,Hospital / health centre,0.5975672780844498,True
+19-01-05-001,"DIGWAL, NEAR W/H/HOUSE",DUNDUN,AJINGI,Kano,state:19,digwal near w h house,Compound / house / quarters,Compound / house / quarters,0.8364384041265798,True
+19-01-05-002,"DUNDUN C/GARI, DUNDUN P.S I",DUNDUN,AJINGI,Kano,state:19,dundun c gari dundun p s,Village / neighbourhood name,Village / neighbourhood name,0.6196849569705972,True
+19-01-05-003,"DUNDUN C/GARI, DUNDUN P.S II",DUNDUN,AJINGI,Kano,state:19,dundun c gari dundun p s,Village / neighbourhood name,Village / neighbourhood name,0.6196849569705972,True
+19-01-05-004,"DUNDUN C/GARI, DUNDUN P.S III",DUNDUN,AJINGI,Kano,state:19,dundun c gari dundun p s,Village / neighbourhood name,Village / neighbourhood name,0.6196849569705972,True
+19-01-05-005,"KASKO, NEAR W/H HOUSE",DUNDUN,AJINGI,Kano,state:19,kasko near w h house,Compound / house / quarters,Compound / house / quarters,0.8026450214898712,True
+19-01-05-006,"MAIGANA, MAIGANA P.S.",DUNDUN,AJINGI,Kano,state:19,maigana maigana p s,Village / neighbourhood name,Village / neighbourhood name,0.6060659127541004,True
+19-01-05-007,"MAKA, NEAR TSAMIYA",DUNDUN,AJINGI,Kano,state:19,maka near tsamiya,Village / neighbourhood name,Village / neighbourhood name,0.39443010040440324,False
+19-01-05-008,"S/G/DUNDUN, NEAR WAKILI HOUSE I",DUNDUN,AJINGI,Kano,state:19,s g dundun near wakili house,Compound / house / quarters,Compound / house / quarters,0.7772897523302589,True
+19-01-05-009,"S/G/DUNDUN, NEAR WAKILI HOUSE II",DUNDUN,AJINGI,Kano,state:19,s g dundun near wakili house,Compound / house / quarters,Compound / house / quarters,0.7772897523302589,True
+19-01-05-010,"S/SARIA/MUMUNIYAL, MUMUNIYAL P.S.",DUNDUN,AJINGI,Kano,state:19,s saria mumuniyal mumuniyal p s,Village / neighbourhood name,Village / neighbourhood name,0.590142927224515,True
+19-01-05-011,"UNBUNUSHI/YAMMA/GABIAS,UNB P.S. (GABAS)",DUNDUN,AJINGI,Kano,state:19,unbunushi yamma gabias unb p s gabas,Village / neighbourhood name,Village / neighbourhood name,0.7904985304721905,True
+24-01-01-001,"ST. JOSEPH SECONDARY SCHOOL, MANGORO",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,street joseph secondary school mangoro,School,School,0.7630358467373872,True
+24-01-01-002,"15, SHOMIDE STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,15 shomide street,Street / junction / road,Street / junction / road,0.9149429647945501,True
+24-01-01-003,"1, GARUBA STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,1 garuba street,Street / junction / road,Street / junction / road,0.9770188134820531,True
+24-01-01-004,"8, SEBIOTIMO STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,8 sebiotimo street,Street / junction / road,Street / junction / road,0.9288888993280812,True
+24-01-01-005,"6, SEBIOTIMO STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,6 sebiotimo street,Street / junction / road,Street / junction / road,0.9288888993280812,True
+24-01-01-006,WITHIN OLABI SQUARE,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,within olabi square,Open space / square,Open space / square,0.9562275026522915,True
+24-01-01-007,KAMORU ALIMI/SEBIOTIMO STREET I,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,kamoru alimi sebiotimo street,Street / junction / road,Street / junction / road,0.9021272401492934,True
+24-01-01-008,KAMORU ALIMI/SEBIOTIMO STREET II,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,kamoru alimi sebiotimo street,Street / junction / road,Street / junction / road,0.9021272401492934,True
+24-01-01-009,"18, MAYAKA STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,18 mayaka street,Street / junction / road,Street / junction / road,0.9036229337226136,True
+24-01-01-010,COMMUNITY PRY. SCHOOL,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,community primary school,School,School,0.9100609823535398,True
+24-01-01-011,"2, OTUN STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,2 otun street,Street / junction / road,Street / junction / road,0.9827968124771581,True
+24-01-01-012,"4, OTUN STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,4 otun street,Street / junction / road,Street / junction / road,0.9827449399281386,True
+24-01-01-013,"11, TALABI STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,11 talabi street,Street / junction / road,Street / junction / road,0.9794600206437362,True
+24-01-01-014,BACK OF ILORO GRAMMAR SCHOOL,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,back of iloro grammar school,School,School,0.7866945407288689,True
+24-01-01-015,"4, FISHER STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,4 fisher street,Street / junction / road,Street / junction / road,0.9818648329731771,True
+24-01-01-016,"18, OLUFESO STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,18 olufeso street,Street / junction / road,Street / junction / road,0.8969030941911418,True
+24-01-01-017,INSIDE ILORO GRAMMAR SCHOOL,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,inside iloro grammar school,School,School,0.7703025455676004,True
+24-01-01-018,"17, AJIBOSE STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,17 ajibose street,Street / junction / road,Street / junction / road,0.9074666495107359,True
+24-01-01-019,"15, AJIBOSE STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,15 ajibose street,Street / junction / road,Street / junction / road,0.8951375114521202,True
+24-01-01-020,"20, ISHORA-YUSUF STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,20 ishora yusuf street,Street / junction / road,Street / junction / road,0.9307218321547754,True
+24-01-01-021,"9, ADETONA STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,9 adetona street,Street / junction / road,Street / junction / road,0.9768452517857622,True
+24-01-01-022,INSIDE ILORO GRAMMAR SCHOOL,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,inside iloro grammar school,School,School,0.7703025455676004,True
+24-01-01-023,"2, ONIBEJU STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,2 onibeju street,Street / junction / road,Street / junction / road,0.9037717418956531,True
+24-01-01-024,"4, ONIBEJU STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,4 onibeju street,Street / junction / road,Street / junction / road,0.9036027237837255,True
+24-01-01-051,"2, ADETONA STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,2 adetona street,Street / junction / road,Street / junction / road,0.9776636566838381,True
+24-01-01-052,"41, HUMANI STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,41 humani street,Street / junction / road,Street / junction / road,0.9093826250232707,True
+24-01-01-053,11 OREDAPO STREET,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,11 oredapo street,Street / junction / road,Street / junction / road,0.9861964057640752,True
+24-01-01-054,"10, HUMANI STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,10 humani street,Street / junction / road,Street / junction / road,0.902047043705531,True
+24-01-01-055,"28, CAPITOL ROAD",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,28 capitol road,Street / junction / road,Street / junction / road,0.6979923901964383,True
+24-01-01-056,20 HAIDARA STREET,ISALE/IDIMANGORO,AGEGE,Lagos,state:24,20 haidara street,Street / junction / road,Street / junction / road,0.9205036949275421,True
+24-01-01-057,"2, OLOKO STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,2 oloko street,Street / junction / road,Street / junction / road,0.9665076810488726,True
+24-01-01-058,"10, MOSHALASHI STREET",ISALE/IDIMANGORO,AGEGE,Lagos,state:24,10 moshalashi street,Street / junction / road,Street / junction / road,0.9235707431601878,True
+24-01-02-001,"21, OGUNJOBI STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,21 ogunjobi street,Street / junction / road,Street / junction / road,0.9814273398663003,True
+24-01-02-002,"20, ADEYOOLA STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,20 adeyoola street,Street / junction / road,Street / junction / road,0.9412032572848955,True
+24-01-02-003,"18, SUBUOLA STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,18 subuola street,Street / junction / road,Street / junction / road,0.9064191480223177,True
+24-01-02-004,"24, SULE STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,24 sule street,Street / junction / road,Street / junction / road,0.9137410841023444,True
+24-01-02-005,OPEN SPACE AT THE END OF SONAYA STREET,ILORO/ONIPETESI,AGEGE,Lagos,state:24,open space at the end of sonaya street,Open space / square,Street / junction / road,0.32106976417422195,False
+24-01-02-006,OPP. LIMSON INSTITUTE ARIGIDI STREET I,ILORO/ONIPETESI,AGEGE,Lagos,state:24,opp limson institute arigidi street,Street / junction / road,Street / junction / road,0.859509106219425,True
+24-01-02-007,OPP. LIMSON INSTITUTE ARIGIDI STREET II,ILORO/ONIPETESI,AGEGE,Lagos,state:24,opp limson institute arigidi street,Street / junction / road,Street / junction / road,0.859509106219425,True
+24-01-02-008,"28, ADEBISI-AWOSOGA STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,28 adebisi awosoga street,Street / junction / road,Street / junction / road,0.9559133134991635,True
+24-01-02-009,"12, AKINSOLA STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,12 akinsola street,Street / junction / road,Street / junction / road,0.9797014881767762,True
+24-01-02-010,"23, OLUSOLA STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,23 olusola street,Street / junction / road,Street / junction / road,0.9057861180446277,True
+24-01-02-011,"28, ADEBIYI-AYOPO STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,28 adebiyi ayopo street,Street / junction / road,Street / junction / road,0.9603581930402013,True
+24-01-02-012,"25, SHITTA STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,25 shitta street,Street / junction / road,Street / junction / road,0.9128256740706986,True
+24-01-02-013,"23, SHITTA STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,23 shitta street,Street / junction / road,Street / junction / road,0.9041903878041893,True
+24-01-02-014,"29, SURULERE STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,29 surulere street,Street / junction / road,Street / junction / road,0.9055969167481099,True
+24-01-02-015,"27, SURULERE STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,27 surulere street,Street / junction / road,Street / junction / road,0.9055969167481099,True
+24-01-02-016,"14, OLUSOLA/OJUALALE STREET",ILORO/ONIPETESI,AGEGE,Lagos,state:24,14 olusola ojualale street,Street / junction / road,Street / junction / road,0.9097630258682867,True
+31-01-01-001,KATAKO,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,katako,Village / neighbourhood name,Village / neighbourhood name,0.5713118308722454,True
+31-01-01-002,ST. MARKS PRIM. SCH. I,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,street marks primary school,School,School,0.8628968478283069,True
+31-01-01-003,GANGARE,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,gangare,Village / neighbourhood name,Village / neighbourhood name,0.7445606960679072,True
+31-01-01-004,GANGARE TASHA 1,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,gangare tasha,Village / neighbourhood name,Village / neighbourhood name,0.7860124011053229,True
+31-01-01-005,KAMPANI 1,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,kampani,Village / neighbourhood name,Village / neighbourhood name,0.8025647798853363,True
+31-01-01-006,KAMPANI 11,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,kampani,Village / neighbourhood name,Village / neighbourhood name,0.8025647798853363,True
+31-01-01-007,TAKWOK/KWOK,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,takwok kwok,Village / neighbourhood name,Village / neighbourhood name,0.5057900998899554,True
+31-01-01-008,ANGWAN SARKI,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,angwan sarki,Village / neighbourhood name,Village / neighbourhood name,0.5780843431657743,True
+31-01-01-009,SABON LAYI 1,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,sabon layi,Village / neighbourhood name,Village / neighbourhood name,0.6781541367454215,True
+31-01-01-010,SABON LAYI 11,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,sabon layi,Village / neighbourhood name,Village / neighbourhood name,0.6781541367454215,True
+31-01-01-011,KAFI ABU,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,kafi abu,Village / neighbourhood name,Village / neighbourhood name,0.5594144507296571,True
+31-01-01-012,KASHANGWOL,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,kashangwol,Village / neighbourhood name,Village / neighbourhood name,0.4729570735759586,True
+31-01-01-013,ST. MARKS PRIM. SCH. 11,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,street marks primary school,School,School,0.8628968478283069,True
+31-01-01-014,GANGARE TASHA 11,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,gangare tasha,Village / neighbourhood name,Village / neighbourhood name,0.7860124011053229,True
+31-01-01-015,KAMPANI 111,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,kampani,Village / neighbourhood name,Village / neighbourhood name,0.8025647798853363,True
+31-01-01-016,KWANG JOR VILLAGE,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,kwang jor village,Village / neighbourhood name,Village / neighbourhood name,0.8541822526070224,True
+31-01-01-017,LEA RAZAT,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,lea razat,Village / neighbourhood name,Village / neighbourhood name,0.4048431374621266,False
+31-01-01-018,LEA KWOROS,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,lea kworos,Village / neighbourhood name,Village / neighbourhood name,0.7693711076624974,True
+31-01-01-019,GURALOH KWOROS,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,guraloh kworos,Village / neighbourhood name,Village / neighbourhood name,0.7765262220616611,True
+31-01-01-020,NEW KWOROS,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,new kworos,Village / neighbourhood name,Village / neighbourhood name,0.7355163518670182,True
+31-01-01-021,GURA KWOROS,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,gura kworos,Village / neighbourhood name,Village / neighbourhood name,0.8195270468903662,True
+31-01-01-022,ABATOIR KAMPANI,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,abatoir kampani,Village / neighbourhood name,Village / neighbourhood name,0.7971087904007016,True
+31-01-01-023,GURA SAK/MAKARAHUTA,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,gura sak makarahuta,Village / neighbourhood name,Village / neighbourhood name,0.7242083800964478,True
+31-01-01-024,TYA KAMPANI,BARAKIN LADI,BARIKIN LADI,Plateau,state:31,tya kampani,Village / neighbourhood name,Village / neighbourhood name,0.7985696228652193,True
+31-01-03-001,RANTIS VILLAGE,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,rantis village,Village / neighbourhood name,Village / neighbourhood name,0.8650673502928384,True
+31-01-03-002,RUKU VILLAGE,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,ruku village,Village / neighbourhood name,Village / neighbourhood name,0.8441151036168847,True
+31-01-03-003,TANTI BABA I,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,tanti baba,Village / neighbourhood name,Village / neighbourhood name,0.6460381346511627,True
+31-01-03-004,TANTI BABA II,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,tanti baba,Village / neighbourhood name,Village / neighbourhood name,0.6460381346511627,True
+31-01-03-005,MAIYANGA TOWN,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,maiyanga town,Village / neighbourhood name,Village / neighbourhood name,0.5030870342805169,True
+31-01-03-006,KYARANG VILLAGE,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,kyarang village,Village / neighbourhood name,Village / neighbourhood name,0.8507960175941649,True
+31-01-03-007,EXLANDS L.S.B,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,exlands l s b,Village / neighbourhood name,Village / neighbourhood name,0.7572568609399178,True
+31-01-03-008,EXLANDS 1,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,exlands,Village / neighbourhood name,Village / neighbourhood name,0.7380727163682228,True
+31-01-03-009,NGAÔÖ£├│├Ö├®┬╝├Ö├Ñ├│AR VILLAGE,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,ngaôö£├│├ö├®┬╝├ö├ñ├│ar village,Village / neighbourhood name,Village / neighbourhood name,0.815539318862279,True
+31-01-03-010,YELWA GINDI,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,yelwa gindi,Village / neighbourhood name,Village / neighbourhood name,0.4185565290425724,False
+31-01-03-011,EXLANDS 11,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,exlands,Village / neighbourhood name,Village / neighbourhood name,0.7380727163682228,True
+31-01-03-012,EXLAND COMMUNITY HALL,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,exland community hall,Hall / palace / court,Hall / palace / court,0.5306866285527062,True
+31-01-03-013,GINDIN RIJIYA,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,gindin rijiya,Village / neighbourhood name,Village / neighbourhood name,0.56174718544534,True
+31-01-03-014,GSS EXLAND,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,gss exland,School,Village / neighbourhood name,0.5022831581570183,True
+31-01-03-015,RABWONG VILLAGE,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,rabwong village,Village / neighbourhood name,Village / neighbourhood name,0.8266493532524005,True
+31-01-03-016,MAIJANKAI VILLAGE,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,maijankai village,Village / neighbourhood name,Village / neighbourhood name,0.843031766145009,True
+31-01-03-017,ZARGWOK VILLAGE,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,zargwok village,Village / neighbourhood name,Village / neighbourhood name,0.8447381002675988,True
+31-01-03-018,RUKU VILLAGE II,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,ruku village,Village / neighbourhood name,Village / neighbourhood name,0.8441151036168847,True
+31-01-03-019,TANTI BABA III,GINDIN AKWATI,BARIKIN LADI,Plateau,state:31,tanti baba,Village / neighbourhood name,Village / neighbourhood name,0.6460381346511627,True
+31-01-04-001,FWOMOL PRIM. SCHOOL,HEIPANG,BARIKIN LADI,Plateau,state:31,fwomol primary school,School,School,0.985288565653517,True
+31-01-04-002,BAN VILLAGE,HEIPANG,BARIKIN LADI,Plateau,state:31,ban village,Village / neighbourhood name,Village / neighbourhood name,0.8506183195749576,True
+31-01-04-003,DAN MANGU,HEIPANG,BARIKIN LADI,Plateau,state:31,dan mangu,Village / neighbourhood name,Village / neighbourhood name,0.5939447507617869,True
+31-01-04-004,TOKANG 1,HEIPANG,BARIKIN LADI,Plateau,state:31,tokang,Village / neighbourhood name,Village / neighbourhood name,0.5836621626412647,True
+31-01-04-005,TAGBAM I,HEIPANG,BARIKIN LADI,Plateau,state:31,tagbam,Village / neighbourhood name,Village / neighbourhood name,0.5271431491822249,True
+32-01-01-001,"OGBEMA I, TOWN HALL",ABUA I,ABUA-ODUAL,Rivers,state:32,ogbema i town hall,Hall / palace / court,Hall / palace / court,0.9536015271135617,True
+32-01-01-002,"OGBEMA II, C.P.S HALL",ABUA I,ABUA-ODUAL,Rivers,state:32,ogbema ii c p s hall,Hall / palace / court,Hall / palace / court,0.8385596906618723,True
+32-01-01-003,"OGBEMA III, C.P.S HALL",ABUA I,ABUA-ODUAL,Rivers,state:32,ogbema iii c p s hall,Hall / palace / court,Hall / palace / court,0.8180727592409599,True
+32-01-01-004,"OGBEMA IV, TOWN HALL",ABUA I,ABUA-ODUAL,Rivers,state:32,ogbema iv town hall,Hall / palace / court,Hall / palace / court,0.9549608650077391,True
+32-01-01-005,IGUTA ADAUYO TOWN HALL I,ABUA I,ABUA-ODUAL,Rivers,state:32,iguta adauyo town hall,Hall / palace / court,Hall / palace / court,0.8934264034773026,True
+32-01-01-006,IGUTA ADAUYO TOWN HALL II,ABUA I,ABUA-ODUAL,Rivers,state:32,iguta adauyo town hall,Hall / palace / court,Hall / palace / court,0.8934264034773026,True
+32-01-01-007,"OKUNNY-ADIBUO, TOWN HALL I",ABUA I,ABUA-ODUAL,Rivers,state:32,okunny adibuo town hall,Hall / palace / court,Hall / palace / court,0.8786305150695101,True
+32-01-01-008,"OKUNNY-ADIBUO, TOWN HALL II",ABUA I,ABUA-ODUAL,Rivers,state:32,okunny adibuo town hall,Hall / palace / court,Hall / palace / court,0.8786305150695101,True
+32-01-01-009,"OKUNNY-ADIBUO, TOWN HALL III",ABUA I,ABUA-ODUAL,Rivers,state:32,okunny adibuo town hall,Hall / palace / court,Hall / palace / court,0.8786305150695101,True
+32-01-01-010,"STATE SCHOOL HALL, OTO-OTOH",ABUA I,ABUA-ODUAL,Rivers,state:32,state school hall oto otoh,Hall / palace / court,Hall / palace / court,0.727620919318558,True
+32-01-01-011,EPHELEPHEEL TOWN HALL,ABUA I,ABUA-ODUAL,Rivers,state:32,ephelepheel town hall,Hall / palace / court,Hall / palace / court,0.9808565204689907,True
+32-01-01-012,OMA-OBUGHAM TOWN HALL,ABUA I,ABUA-ODUAL,Rivers,state:32,oma obugham town hall,Hall / palace / court,Hall / palace / court,0.9709916763624697,True
+32-01-01-013,"KALIBIAMA, TOWN HALL",ABUA I,ABUA-ODUAL,Rivers,state:32,kalibiama town hall,Hall / palace / court,Hall / palace / court,0.9623014928864945,True
+32-01-01-014,EMOOM-EMA TOWN HALL I,ABUA I,ABUA-ODUAL,Rivers,state:32,emoom ema town hall,Hall / palace / court,Hall / palace / court,0.9750864871228738,True
+32-01-01-015,EMOOM-EMA TOWN HALL II,ABUA I,ABUA-ODUAL,Rivers,state:32,emoom ema town hall,Hall / palace / court,Hall / palace / court,0.9750864871228738,True
+32-01-01-016,"SCHOOL HALL,OOKE",ABUA I,ABUA-ODUAL,Rivers,state:32,school hall ooke,Hall / palace / court,Hall / palace / court,0.8010543545276022,True
+32-01-01-017,OKPIKIRI TOWN HALL I,ABUA I,ABUA-ODUAL,Rivers,state:32,okpikiri town hall,Hall / palace / court,Hall / palace / court,0.9737711675411219,True
+32-01-01-018,OKIPIKIRI TOWN HALL II,ABUA I,ABUA-ODUAL,Rivers,state:32,okipikiri town hall,Hall / palace / court,Hall / palace / court,0.9792124602383355,True
+32-01-01-019,ISAMA TOWN HALL,ABUA I,ABUA-ODUAL,Rivers,state:32,isama town hall,Hall / palace / court,Hall / palace / court,0.978305529574053,True
+32-01-01-020,IGUTA TOWN HALL,ABUA I,ABUA-ODUAL,Rivers,state:32,iguta town hall,Hall / palace / court,Hall / palace / court,0.9243842440785057,True
+32-01-01-021,EMILAGHAN I TOWN HALL,ABUA I,ABUA-ODUAL,Rivers,state:32,emilaghan i town hall,Hall / palace / court,Hall / palace / court,0.9097310986760748,True
+32-01-01-022,EMILAGHAN II TOWN HALL,ABUA I,ABUA-ODUAL,Rivers,state:32,emilaghan ii town hall,Hall / palace / court,Hall / palace / court,0.8877315516042893,True
+32-01-01-023,EMILAGHAN III TOWN HALL,ABUA I,ABUA-ODUAL,Rivers,state:32,emilaghan iii town hall,Hall / palace / court,Hall / palace / court,0.8782899657519859,True
+32-01-01-024,EMILAGHAN IV TOWN HALL,ABUA I,ABUA-ODUAL,Rivers,state:32,emilaghan iv town hall,Hall / palace / court,Hall / palace / court,0.9109768545466446,True
+32-01-03-004,TOWN HALL AKA-OMOKWA,ABUA III,ABUA-ODUAL,Rivers,state:32,town hall aka omokwa,Hall / palace / court,Hall / palace / court,0.9629339483993529,True
+32-01-03-005,EMOMEMA TOWN HALL,ABUA III,ABUA-ODUAL,Rivers,state:32,emomema town hall,Hall / palace / court,Hall / palace / court,0.9770514692066781,True
+32-01-03-006,OMOKWA TOWN HALL,ABUA III,ABUA-ODUAL,Rivers,state:32,omokwa town hall,Hall / palace / court,Hall / palace / court,0.9713099757997606,True
+32-01-03-007,IDORA-AWARI TOWN HALL I,ABUA III,ABUA-ODUAL,Rivers,state:32,idora awari town hall,Hall / palace / court,Hall / palace / court,0.8524336903991645,True
+32-01-03-008,IDORA-AWARI TOWN HALL II,ABUA III,ABUA-ODUAL,Rivers,state:32,idora awari town hall,Hall / palace / court,Hall / palace / court,0.8524336903991645,True
+32-01-03-009,OSUANI HALL,ABUA III,ABUA-ODUAL,Rivers,state:32,osuani hall,Hall / palace / court,Hall / palace / court,0.9764368980166317,True
+32-01-03-010,OTARI TOWN HALL,ABUA III,ABUA-ODUAL,Rivers,state:32,otari town hall,Hall / palace / court,Hall / palace / court,0.8818369924557472,True
+32-01-03-011,FAMILY SQUARE,ABUA III,ABUA-ODUAL,Rivers,state:32,family square,Open space / square,Open space / square,0.9645021471690132,True
+32-01-03-012,OTARI TOWN HALL,ABUA III,ABUA-ODUAL,Rivers,state:32,otari town hall,Hall / palace / court,Hall / palace / court,0.8818369924557472,True
+32-01-03-013,BAPTIST CHURCH OTARI TOWN HALL,ABUA III,ABUA-ODUAL,Rivers,state:32,baptist church otari town hall,Church,Church,0.8737885043396579,True
+32-01-03-014,WALAKU TOWN HALL,ABUA III,ABUA-ODUAL,Rivers,state:32,walaku town hall,Hall / palace / court,Hall / palace / court,0.9719597953787901,True
+32-01-03-015,C.P.S. HALL OTARI III,ABUA III,ABUA-ODUAL,Rivers,state:32,c p s hall otari,Hall / palace / court,Hall / palace / court,0.8162569091638255,True
+32-01-03-016,TOWN HALL II ODAGA,ABUA III,ABUA-ODUAL,Rivers,state:32,town hall ii odaga,Hall / palace / court,Hall / palace / court,0.9595951853050879,True
+32-01-04-001,AMALEM TOWN HALL,ABUA IV,ABUA-ODUAL,Rivers,state:32,amalem town hall,Hall / palace / court,Hall / palace / court,0.9457062927634106,True
+32-01-04-002,"U.P.E. HALL, AMALEM",ABUA IV,ABUA-ODUAL,Rivers,state:32,u p e hall amalem,Hall / palace / court,Hall / palace / court,0.8508766052158904,True
+32-01-04-003,OMARAKA TOWN HALL,ABUA IV,ABUA-ODUAL,Rivers,state:32,omaraka town hall,Hall / palace / court,Hall / palace / court,0.9721265385247972,True
+32-01-04-004,"AYAMA, COURT HALL",ABUA IV,ABUA-ODUAL,Rivers,state:32,ayama court hall,Hall / palace / court,Hall / palace / court,0.9720937346250704,True
+32-01-04-005,G.S.S ABUA HALL,ABUA IV,ABUA-ODUAL,Rivers,state:32,g s s abua hall,Hall / palace / court,Hall / palace / court,0.9743041955196995,True
+32-01-04-006,ONYEGULA FAMILY HALL,ABUA IV,ABUA-ODUAL,Rivers,state:32,onyegula family hall,Hall / palace / court,Hall / palace / court,0.965436636401592,True
+32-01-04-007,"AGANA FAMILY HALL, EKOOL EGANA",ABUA IV,ABUA-ODUAL,Rivers,state:32,agana family hall ekool egana,Hall / palace / court,Hall / palace / court,0.9259643090249075,True
+32-01-04-008,AMALEM NEW TOWN HALL,ABUA IV,ABUA-ODUAL,Rivers,state:32,amalem new town hall,Hall / palace / court,Hall / palace / court,0.8884074100208528,True
+32-01-05-001,OKOBOH TOWN HALL,EMUGHAN I,ABUA-ODUAL,Rivers,state:32,okoboh town hall,Hall / palace / court,Hall / palace / court,0.9452758516684753,True
+32-01-05-002,"STATE SCHOOL OKOBOH, STATE SCHOOL HALL",EMUGHAN I,ABUA-ODUAL,Rivers,state:32,state school okoboh state school hall,Hall / palace / court,Hall / palace / court,0.6023521746920795,True
+32-01-05-003,OBARANY TOWN HALL,EMUGHAN I,ABUA-ODUAL,Rivers,state:32,obarany town hall,Hall / palace / court,Hall / palace / court,0.9688189421045593,True
+37-01-01-001,UNG. MAIKANO/KOFAR MAI UNGUWA,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa maikano kofar mai unguwa,Gate / kofar,Gate / kofar,0.8871626483515918,True
+37-01-01-002,UNG. MANKO/KOFAR UNGUWAR MANKO,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa manko kofar unguwar manko,Gate / kofar,Gate / kofar,0.8091560463389471,True
+37-01-01-003,UNG. LIMAN/KOFAR UNGUWAR LIMAN,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa liman kofar unguwar liman,Gate / kofar,Gate / kofar,0.6897992744307347,True
+37-01-01-004,UNG. MAIKANO/KOFAR MAI UNGWA,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa maikano kofar mai ungwa,Gate / kofar,Gate / kofar,0.8938856061981815,True
+37-01-01-005,UNG. MAIKANO/KOFAR MAI UNGWA,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa maikano kofar mai ungwa,Gate / kofar,Gate / kofar,0.8938856061981815,True
+37-01-01-006,UNG. MAIKANO/KOFAR MAI UNGWA,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa maikano kofar mai ungwa,Gate / kofar,Gate / kofar,0.8938856061981815,True
+37-01-01-007,UNG. MANKO/KOFAR UNG. MANKO,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa manko kofar unguwa manko,Gate / kofar,Gate / kofar,0.8487603336419697,True
+37-01-01-008,UNG. MANKO/KOFAR UNG. MANKO,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa manko kofar unguwa manko,Gate / kofar,Gate / kofar,0.8487603336419697,True
+37-01-01-009,UNG.LIMAN/KOFAR UNG. LIMAN,ABAJI CENTRAL,ABAJI,FCT,state:37,unguwa liman kofar unguwa liman,Gate / kofar,Gate / kofar,0.7640487745323845,True
+37-01-02-001,ISAH M. GANI/OLD ONA PALACE,ABAJI NORTH EAST,ABAJI,FCT,state:37,isah m gani old ona palace,Hall / palace / court,Hall / palace / court,0.7766110926252827,True
+37-01-02-002,UNG. NUPAWA/MATERNITY CENTRE,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa nupawa maternity centre,Hospital / health centre,Hospital / health centre,0.78446315601636,True
+37-01-02-003,UNG. ANYURA / GIDAN ANYURA,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa anyura gidan anyura,Compound / house / quarters,Compound / house / quarters,0.908208304826338,True
+37-01-02-004,UNG. HUSSAINI WANZAMI,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa hussaini wanzami,Village / neighbourhood name,Village / neighbourhood name,0.6585104262043275,True
+37-01-02-005,UNG. MALLAM MANSUR,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa mallam mansur,Village / neighbourhood name,Village / neighbourhood name,0.5652225241482935,True
+37-01-02-006,ABAJI NE / CENTRAL PRY. SCHOOL,ABAJI NORTH EAST,ABAJI,FCT,state:37,abaji ne central primary school,School,School,0.9674784119048723,True
+37-01-02-007,ISAH M.GANI/OLD ONA'S PALACE,ABAJI NORTH EAST,ABAJI,FCT,state:37,isah m gani old ona s palace,Hall / palace / court,Hall / palace / court,0.7793053031002365,True
+37-01-02-008,UNG. NUPAWA MATERNITY CENTRE,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa nupawa maternity centre,Hospital / health centre,Hospital / health centre,0.78446315601636,True
+37-01-02-009,UNG. NUPAWA MATERNITY CENTRE,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa nupawa maternity centre,Hospital / health centre,Hospital / health centre,0.78446315601636,True
+37-01-02-010,UNG. ANYURA/GIDAN ANYURA,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa anyura gidan anyura,Compound / house / quarters,Compound / house / quarters,0.908208304826338,True
+37-01-02-011,UNG. ANYURA/GIDAN ANYURA,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa anyura gidan anyura,Compound / house / quarters,Compound / house / quarters,0.908208304826338,True
+37-01-02-012,UNG. ANYURA/GIDAN ANYURA,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa anyura gidan anyura,Compound / house / quarters,Compound / house / quarters,0.908208304826338,True
+37-01-02-013,SABO TASHA NEW DEVELOPMENT AREA,ABAJI NORTH EAST,ABAJI,FCT,state:37,sabo tasha new development area,Village / neighbourhood name,Village / neighbourhood name,0.681704789955605,True
+37-01-02-014,ROAD SAFET QTRS,ABAJI NORTH EAST,ABAJI,FCT,state:37,road safet quarters,Compound / house / quarters,Compound / house / quarters,0.9111101665086996,True
+37-01-02-015,UNG.HUSSAINI WANZAMI,ABAJI NORTH EAST,ABAJI,FCT,state:37,unguwa hussaini wanzami,Village / neighbourhood name,Village / neighbourhood name,0.6585104262043275,True
+37-01-05-001,EBAGI / EBAGI PRIMARY SCHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,ebagi ebagi primary school,School,School,0.6709273776085259,True
+37-01-05-002,RIMBA / RIMBA PRIMARY SCHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,rimba rimba primary school,School,School,0.9488548292580976,True
+37-01-05-003,NAHARATI SABO/NAHARATI PRIMARY SCHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,naharati sabo naharati primary school,School,School,0.6409327296102391,True
+37-01-05-004,NAHARATI TSOHO/NHARATI TSOHO PRIMARY SCHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,naharati tsoho nharati tsoho primary school,School,School,0.8606272763917558,True
+37-01-05-005,TUPA/TUPA PRIMARY SCHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,tupa tupa primary school,School,School,0.969475695249401,True
+37-01-05-006,RIMBA GWARI/RIMBA GWARI VILLAGE SQUARE,RIMBA EBAGI,ABAJI,FCT,state:37,rimba gwari rimba gwari village square,Open space / square,Village / neighbourhood name,0.4748522396407992,True
+37-01-05-007,EBAGI/EBAGI PRIMARYSCHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,ebagi ebagi primaryschool,Village / neighbourhood name,Village / neighbourhood name,0.46411936039763896,True
+37-01-05-008,NAHARATI SABO PRIMARY SHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,naharati sabo primary shool,Village / neighbourhood name,Village / neighbourhood name,0.7000249729947969,True
+37-01-05-009,NAHARATI SABO PRIMARY SHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,naharati sabo primary shool,Village / neighbourhood name,Village / neighbourhood name,0.7000249729947969,True
+37-01-05-010,NAHARATI SABO PRIMARY SHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,naharati sabo primary shool,Village / neighbourhood name,Village / neighbourhood name,0.7000249729947969,True
+37-01-05-011,NAHARATI SABO PRIMARY SHOOL,RIMBA EBAGI,ABAJI,FCT,state:37,naharati sabo primary shool,Village / neighbourhood name,Village / neighbourhood name,0.7000249729947969,True
+37-01-06-001,UNG. AKWAI ALLAH/GIDAN AKWAI ALLAH,NUKU,ABAJI,FCT,state:37,unguwa akwai allah gidan akwai allah,Compound / house / quarters,Compound / house / quarters,0.8678827042310013,True
+37-01-06-002,NUKU/NUKU PRIMARY SCHOOL,NUKU,ABAJI,FCT,state:37,nuku nuku primary school,School,School,0.8685720993314845,True
+37-01-06-003,ABAJI EAST/ABAJI EAST PRIMARY SCHOOL I,NUKU,ABAJI,FCT,state:37,abaji east abaji east primary school,School,School,0.8611091234763654,True
+37-01-06-004,MANDEREGI/MANDEREGI PRIMARY SCHOOL,NUKU,ABAJI,FCT,state:37,manderegi manderegi primary school,School,School,0.9363023827155974,True
+37-01-06-005,KEKESHI/ KEKESHI VILLAGE,NUKU,ABAJI,FCT,state:37,kekeshi kekeshi village,Village / neighbourhood name,Village / neighbourhood name,0.8343096528389414,True
+37-01-06-006,NUKU / NUKU PRY. SCHOOL,NUKU,ABAJI,FCT,state:37,nuku nuku primary school,School,School,0.8685720993314845,True
+37-01-06-007,UNG AKWAI ALLAH GIDAN AKWAI ALLAH,NUKU,ABAJI,FCT,state:37,unguwa akwai allah gidan akwai allah,Compound / house / quarters,Compound / house / quarters,0.8678827042310013,True
+37-01-06-008,UNG AKWAI ALLAH GIDAN AKWAI ALLAH,NUKU,ABAJI,FCT,state:37,unguwa akwai allah gidan akwai allah,Compound / house / quarters,Compound / house / quarters,0.8678827042310013,True
+37-01-06-009,NUKU/NUKU PRIMARY SCHOOL,NUKU,ABAJI,FCT,state:37,nuku nuku primary school,School,School,0.8685720993314845,True
+37-01-06-010,ABAJI EAST/ABAJI EAST PRIMARY SCHOOL,NUKU,ABAJI,FCT,state:37,abaji east abaji east primary school,School,School,0.8611091234763654,True
+37-01-06-011,ABAJI EAST/ABAJI EAST PRIMARY SCHOOL,NUKU,ABAJI,FCT,state:37,abaji east abaji east primary school,School,School,0.8611091234763654,True
+37-01-06-012,ABAJI EAST/ABAJI EAST PRIMARY SCHOOL,NUKU,ABAJI,FCT,state:37,abaji east abaji east primary school,School,School,0.8611091234763654,True
+37-01-06-013,ABAJI EAST/ABAJI EAST PRIMARY SCHOOL,NUKU,ABAJI,FCT,state:37,abaji east abaji east primary school,School,School,0.8611091234763654,True
+01-01-01-045,EZIAMA HIGH SCHOOL VI,EZIAMA,ABA NORTH,Abia,kw:school,eziama high school,School,School,0.9228328446694272,True
+01-01-01-046,EZIAMA HIGH SCHOOL VII,EZIAMA,ABA NORTH,Abia,kw:school,eziama high school,School,School,0.9228328446694272,True
+01-01-01-047,EZIAMA HIGH SCH. VIII,EZIAMA,ABA NORTH,Abia,kw:school,eziama high school,School,School,0.9228328446694272,True
+01-01-01-048,EZIAMA HIGH SCH. IX,EZIAMA,ABA NORTH,Abia,kw:school,eziama high school,School,School,0.9228328446694272,True
+01-01-01-049,EZIAMA HIGH SCH. X,EZIAMA,ABA NORTH,Abia,kw:school,eziama high school,School,School,0.9228328446694272,True
+01-01-01-050,EZIAMA HIGH SCH. XI,EZIAMA,ABA NORTH,Abia,kw:school,eziama high school,School,School,0.9228328446694272,True
+01-01-02-029,IMMACULATE CONCEPTION PRIMARY SCHOOL PREMISES - SCHOOL PREMISES,INDUSTRIAL AREA,ABA NORTH,Abia,kw:school,immaculate conception primary school premises school premises,School,School,0.966604823595434,True
+01-01-03-001,OSUSU RD.PRI.SCHOOL-SCHOOL PREMISES I,OSUSU I,ABA NORTH,Abia,kw:school,osusu road primary school school premises,School,School,0.966410816159978,True
+01-01-02-030,NGWA CULTURAL HALL V,INDUSTRIAL AREA,ABA NORTH,Abia,kw:hall,ngwa cultural hall,Hall / palace / court,Hall / palace / court,0.836393444852392,True
+01-01-02-031,NGWA CULTURAL HALL VI,INDUSTRIAL AREA,ABA NORTH,Abia,kw:hall,ngwa cultural hall,Hall / palace / court,Hall / palace / court,0.836393444852392,True
+01-01-02-045,NGWA CULTURAL HALL VII,INDUSTRIAL AREA,ABA NORTH,Abia,kw:hall,ngwa cultural hall,Hall / palace / court,Hall / palace / court,0.836393444852392,True
+01-01-05-019,EKWEREAZU TOWN HALL - TOWN HALL,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:hall,ekwereazu town hall town hall,Hall / palace / court,Hall / palace / court,0.952871208926248,True
+01-01-05-029,EKWEREAZU TOWN HALL II,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:hall,ekwereazu town hall,Hall / palace / court,Hall / palace / court,0.8518141908541035,True
+01-01-06-001,URATTA COUNCIL HALL - HALL PREMISES I,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-002,URATTA COUNCIL HALL - HALL PREMISES II,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-003,URATTA COUNCIL HALL - HALL PREMISES III,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-004,URATTA COUNCIL HALL - HALL PREMISES IV,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-005,URATTA COUNCIL HALL - HALL PREMISES V,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-006,URATTA COUNCIL HALL - HALL PREMISES VI,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-007,URATTA COUNCIL HALL - HALL PREMISES VII,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-008,URATTA COUNCIL HALL - HALL PREMISES VIII,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-009,URATTA COUNCIL HALL - HALL PREMISES IX,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-010,URATTA COUNCIL HALL - HALL PREMISES X,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-011,URATTA COUNCIL HALL - HALL PREMISES XI,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-012,URATTA COUNCIL HALL - HALL PREMISES XII,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-013,URATTA COUNCIL HALL - HALL PREMISES XIII,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-014,URATTA COUNCIL HALL - HALL PREMISES XIV,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+01-01-06-015,URATTA COUNCIL HALL - HALL PREMISES XV,URATTA,ABA NORTH,Abia,kw:hall,uratta council hall hall premises,Hall / palace / court,Hall / palace / court,0.9346669868891703,True
+02-03-03-015,YALAKI/ GANGWARI PALACE,GANYE I,GANYE,Adamawa,kw:palace,yalaki gangwari palace,Hall / palace / court,Hall / palace / court,0.8577965636498833,True
+02-04-03-007,KOFAR UBANDOMA/ PALACE GATE,GEREI I,GIRE 1,Adamawa,kw:palace,kofar ubandoma palace gate,Gate / kofar,Gate / kofar,0.9533956605251167,True
+02-17-09-001,AMNA/ AMNA'S PALACE,SHELLENG,SHELLENG,Adamawa,kw:palace,amna amna s palace,Hall / palace / court,Hall / palace / court,0.9677728848278345,True
+02-21-06-006,KOFAR BAYI/ EASTERN LAMIDO'S PALACE. I,MAKAMA 'A',YOLA SOUTH,Adamawa,kw:palace,kofar bayi eastern lamido s palace,Gate / kofar,Gate / kofar,0.812447226426387,True
+02-21-06-007,KOFAR BAYI/ EASTERN LAMIDO'S PALACE. II,MAKAMA 'A',YOLA SOUTH,Adamawa,kw:palace,kofar bayi eastern lamido s palace,Gate / kofar,Gate / kofar,0.812447226426387,True
+02-21-09-010,KOFAR YAMMA/ NEAR LAMIDO'S PALACE,MBAMOI,YOLA SOUTH,Adamawa,kw:palace,kofar yamma near lamido s palace,Gate / kofar,Gate / kofar,0.4364920708159237,False
+02-21-09-017,MBAMOI NEAR LAMIDO'S PALACE YOLA SOUTH,MBAMOI,YOLA SOUTH,Adamawa,kw:palace,mbamoi near lamido s palace yola south,Hall / palace / court,Hall / palace / court,0.6562975646982178,True
+04-07-09-034,OYE MARKET SQ IV (OPEN SPACE BESIDE ICHIE PALACE),AWKA V,AWKA SOUTH,Anambra,kw:palace,oye market sq iv open space beside ichie palace,Market,Hall / palace / court,0.3854447925597242,False
+04-07-09-035,OBINWABUNCHA VILLAGE SQ (OPEN SPACE BESIDE ICHIE PALACE),AWKA V,AWKA SOUTH,Anambra,kw:palace,obinwabuncha village sq open space beside ichie palace,Hall / palace / court,Hall / palace / court,0.6185761659291331,True
+04-09-06-005,OBI'S PALACE SQUARE I,OZUBULU I,EKWUSIGO,Anambra,kw:palace,obi s palace square,Hall / palace / court,Hall / palace / court,0.9004976235505621,True
+04-09-06-006,OBI'S PALACE SQUARE II,OZUBULU I,EKWUSIGO,Anambra,kw:palace,obi s palace square,Hall / palace / court,Hall / palace / court,0.9004976235505621,True
+04-09-06-007,OBI'S PALACE SQUARE III,OZUBULU I,EKWUSIGO,Anambra,kw:palace,obi s palace square,Hall / palace / court,Hall / palace / court,0.9004976235505621,True
+04-09-06-008,OBI'S PALACE SQUARE IV,OZUBULU I,EKWUSIGO,Anambra,kw:palace,obi s palace square,Hall / palace / court,Hall / palace / court,0.9004976235505621,True
+04-09-07-009,OBI INYABA PALACE SQUARE I,OZUBULU II,EKWUSIGO,Anambra,kw:palace,obi inyaba palace square,Hall / palace / court,Hall / palace / court,0.8615100429085756,True
+04-09-07-010,OBI INYABA PALACE SQUARE II,OZUBULU II,EKWUSIGO,Anambra,kw:palace,obi inyaba palace square,Hall / palace / court,Hall / palace / court,0.8615100429085756,True
+04-09-07-011,OBI INYABA PALACE SQUARE III,OZUBULU II,EKWUSIGO,Anambra,kw:palace,obi inyaba palace square,Hall / palace / court,Hall / palace / court,0.8615100429085756,True
+05-14-04-026,"EMIRS PALACE, EMIRS PALACE I",KUKADI/GUNDARI,MISAU,Bauchi,kw:palace,emirs palace emirs palace,Hall / palace / court,Hall / palace / court,0.8656175367615548,True
+05-14-04-027,"EMIRS PALACE, EMIRS PALACE II",KUKADI/GUNDARI,MISAU,Bauchi,kw:palace,emirs palace emirs palace,Hall / palace / court,Hall / palace / court,0.8656175367615548,True
+05-15-01-001,"UNGUWAR MAIRIGA, EMIR'S PALACE",NINGI,NINGI,Bauchi,kw:palace,unguwar mairiga emir s palace,Hall / palace / court,Hall / palace / court,0.7873306589177466,True
+06-01-07-002,HRM PALACE KONGINO OPEN SPACE,KONGHO,BRASS,Bayelsa,kw:palace,hrm palace kongino open space,Hall / palace / court,Hall / palace / court,0.6943583630538748,True
+06-05-13-033,ITUMA'S PALACE - EWOI TOWN,OTUABULA,OGBIA,Bayelsa,kw:palace,ituma s palace ewoi town,Hall / palace / court,Hall / palace / court,0.9633757906816036,True
+07-05-03-032,NEAR CEASER'S PALACE GBOKO,GBOKO NORTH WEST,GBOKO,Benue,kw:palace,near ceaser s palace gboko,Hall / palace / court,Hall / palace / court,0.8673720161636654,True
+07-19-08-006,"RICE MILL ROAD, BEHIND OCH'ICHOMA PALACE",OTUKPO TOWN CENTRAL,OTUKPO,Benue,kw:palace,rice mill road behind och ichoma palace,Hall / palace / court,Hall / palace / court,0.7836897511875976,True
+08-03-11-001,SHEHU'S PALACE I,SHEHURI / HAUSARI / MAIRI,BAMA,Borno,kw:palace,shehu s palace,Hall / palace / court,Hall / palace / court,0.9696079387819068,True
+02-02-01-006,KOFAR JAURO CHIGARI,BETI,FUFORE,Adamawa,kw:kofar,kofar jauro chigari,Gate / kofar,Gate / kofar,0.9694310432083834,True
+02-02-01-007,KOFAR JAURO DOUKEROL,BETI,FUFORE,Adamawa,kw:kofar,kofar jauro doukerol,Gate / kofar,Gate / kofar,0.9134512715293158,True
+02-02-01-008,KOFAR JAURO GARIN TSADA,BETI,FUFORE,Adamawa,kw:kofar,kofar jauro garin tsada,Gate / kofar,Gate / kofar,0.9629460627484882,True
+02-02-01-010,KOFAR JAURO JALINGO,BETI,FUFORE,Adamawa,kw:kofar,kofar jauro jalingo,Gate / kofar,Gate / kofar,0.9341734790177104,True
+02-02-01-011,KOFAR JAURO NYUKKA,BETI,FUFORE,Adamawa,kw:kofar,kofar jauro nyukka,Gate / kofar,Gate / kofar,0.9807784557777323,True
+02-02-01-012,KOFAR JAURO SAWUN,BETI,FUFORE,Adamawa,kw:kofar,kofar jauro sawun,Gate / kofar,Gate / kofar,0.9810334165853433,True
+02-02-01-013,KOFAR JAURO SHIGALAFIYA,BETI,FUFORE,Adamawa,kw:kofar,kofar jauro shigalafiya,Gate / kofar,Gate / kofar,0.965381680899524,True
+02-02-01-014,GARI CHEKKE (KOFAR JAURO WUROCHEKKE),BETI,FUFORE,Adamawa,kw:kofar,gari chekke kofar jauro wurochekke,Gate / kofar,Gate / kofar,0.9071383006740865,True
+02-02-02-003,KOFAR JAURO DOUKEROL,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro doukerol,Gate / kofar,Gate / kofar,0.9134512715293158,True
+02-02-02-006,KOFAR JAURO HOLMARE,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro holmare,Gate / kofar,Gate / kofar,0.9731276141472944,True
+02-02-02-007,KOFAR JAURO HORE NYIWA,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro hore nyiwa,Gate / kofar,Gate / kofar,0.9708258036923166,True
+02-02-02-008,KOFAR JAURO JALINGO,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro jalingo,Gate / kofar,Gate / kofar,0.9341734790177104,True
+02-02-02-009,KOFAR JAURO JALINGO,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro jalingo,Gate / kofar,Gate / kofar,0.9341734790177104,True
+02-02-02-010,KOFAR JAURO KURO,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro kuro,Gate / kofar,Gate / kofar,0.9769685663034409,True
+02-02-02-011,KOFAR JAURO LITARE,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro litare,Gate / kofar,Gate / kofar,0.9739247639971499,True
+02-02-02-013,KOFAR JAURO MALABU,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro malabu,Gate / kofar,Gate / kofar,0.9676597587252154,True
+02-02-02-018,KOFAR JAURO TALA,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro tala,Gate / kofar,Gate / kofar,0.9808407600816769,True
+02-02-02-019,KOFAR JAURO WURO BELLO,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro wuro bello,Gate / kofar,Gate / kofar,0.9320282580837229,True
+02-02-02-020,KOFAR JAURO WURO HESO,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro wuro heso,Gate / kofar,Gate / kofar,0.9301796755987416,True
+02-02-02-021,KOFAR JAURO WURO JIJIWA,FARANG,FUFORE,Adamawa,kw:kofar,kofar jauro wuro jijiwa,Gate / kofar,Gate / kofar,0.9336194649427254,True
+02-02-03-008,KOFAR ALH. B. NAI,FUFORE,FUFORE,Adamawa,kw:kofar,kofar alh b nai,Gate / kofar,Gate / kofar,0.8901358536866835,True
+02-02-03-009,KOFAR ALH. MU'AZU,FUFORE,FUFORE,Adamawa,kw:kofar,kofar alh mu azu,Gate / kofar,Gate / kofar,0.8794126503560983,True
+02-02-03-012,KOFAR JAURO HAUSARI I,FUFORE,FUFORE,Adamawa,kw:kofar,kofar jauro hausari,Gate / kofar,Gate / kofar,0.9627888395416784,True
+02-02-03-013,KOFAR JAURO HAUSARI II,FUFORE,FUFORE,Adamawa,kw:kofar,kofar jauro hausari,Gate / kofar,Gate / kofar,0.9627888395416784,True
+01-01-02-035,LEVER BROTHER GATE V,INDUSTRIAL AREA,ABA NORTH,Abia,kw:gate,lever brother gate,Gate / kofar,Gate / kofar,0.891869779245506,True
+01-01-02-036,LEVER BROTHER GATE VI,INDUSTRIAL AREA,ABA NORTH,Abia,kw:gate,lever brother gate,Gate / kofar,Gate / kofar,0.891869779245506,True
+01-15-01-025,"ROAD I 1ST GATE, EHIMIRI HOUSING ESTATE",IBEKU EAST I,UMUAHIA NORTH,Abia,kw:gate,road i 1st gate ehimiri housing estate,Gate / kofar,Gate / kofar,0.27858293638210163,False
+02-08-02-022,KOLERE VII/ DISPENSARY MAIN GATE,JADA I,JADA,Adamawa,kw:gate,kolere vii dispensary main gate,Hospital / health centre,Gate / kofar,0.5253927312277945,True
+02-14-09-029,TSOHON TASHA GATE,SABON LAYI,MUBI NORTH,Adamawa,kw:gate,tsohon tasha gate,Gate / kofar,Gate / kofar,0.7847382331961574,True
+02-15-09-016,TIKE/ OPPOSITE TIKE CATTLE MARKET GATE,NASSARAWO,MUBI SOUTH,Adamawa,kw:gate,tike opposite tike cattle market gate,Market,Market,0.8517022752288552,True
+02-16-04-007,ROCCO GATE/ NGBALANG,IMBURU,NUMAN,Adamawa,kw:gate,rocco gate ngbalang,Gate / kofar,Gate / kofar,0.7016585376718922,True
+02-16-04-021,ROCCO GATE F/BALL FIELD I,IMBURU,NUMAN,Adamawa,kw:gate,rocco gate f ball field,Stadium / playground,Stadium / playground,0.7477248750525048,True
+02-16-04-022,ROCCO GATE F/BALL FIELD II,IMBURU,NUMAN,Adamawa,kw:gate,rocco gate f ball field,Stadium / playground,Stadium / playground,0.7477248750525048,True
+02-20-04-009,NEW GOVT. HOUSE / OPP MAIN GATE,GWADABAWA,YOLA NORTH,Adamawa,kw:gate,new govt house opp main gate,Gate / kofar,Gate / kofar,0.764306622576789,True
+02-20-04-010,NEW GOVT. HOUSE / G.G.S.S. MAIN GATE,GWADABAWA,YOLA NORTH,Adamawa,kw:gate,new govt house g g s s main gate,Gate / kofar,Gate / kofar,0.7831390051184957,True
+02-20-04-014,OLD GOVT. HOUSE / OPP MAIN GATE,GWADABAWA,YOLA NORTH,Adamawa,kw:gate,old govt house opp main gate,Gate / kofar,Gate / kofar,0.7823041525383968,True
+02-20-04-019,F.C.E MAIN GATE,GWADABAWA,YOLA NORTH,Adamawa,kw:gate,f c e main gate,Gate / kofar,Gate / kofar,0.8108996862574348,True
+02-20-04-022,TARABA STATE LIASON OFFICE GATE,GWADABAWA,YOLA NORTH,Adamawa,kw:gate,taraba state liason office gate,Gate / kofar,Gate / kofar,0.714792735686796,True
+02-20-04-029,ADAMAWA STATE LOCAL GOV'T SERVICE COMMISSION GATE,GWADABAWA,YOLA NORTH,Adamawa,kw:gate,adamawa state local gov t service commission gate,Gate / kofar,Gate / kofar,0.6249524294242659,True
+02-20-06-030,ICPC GATE BACHURE,KAREWA,YOLA NORTH,Adamawa,kw:gate,icpc gate bachure,Gate / kofar,Gate / kofar,0.8842589997310069,True
+02-21-04-020,KARAL NEAR FGGC BY POLICE QUARTERS GATE,NAMTARI,YOLA SOUTH,Adamawa,kw:gate,karal near fggc by police quarters gate,Police / barracks,Police / barracks,0.7796920470881663,True
+03-14-02-009,FED. COLLEGE GATE,IKOT EKPENE 11,IKOT EKPENE,Akwa Ibom,kw:gate,fed college gate,University / polytechnic / college,University / polytechnic / college,0.8519241504190563,True
+03-14-05-001,LUTH HIGH SCH GATE,IKOT EKPENE V,IKOT EKPENE,Akwa Ibom,kw:gate,luth high school gate,Gate / kofar,Gate / kofar,0.6842873725719543,True
+01-02-12-020,ABA TOWN HALL - HOSPITAL ROAD PRIM.SCHL I,ABA TOWN HALL,ABA SOUTH,Abia,kw:hospital,aba town hall hospital road primary schl,Hospital / health centre,Hospital / health centre,0.8440123054725869,True
+01-02-12-021,ABA TOWN HALL - HOSPITAL ROAD PRIM.SCHL II,ABA TOWN HALL,ABA SOUTH,Abia,kw:hospital,aba town hall hospital road primary schl,Hospital / health centre,Hospital / health centre,0.8440123054725869,True
+01-02-12-044,HOSPITAL ROAD PRIMARY SCHOOL III,ABA TOWN HALL,ABA SOUTH,Abia,kw:hospital,hospital road primary school,Hospital / health centre,Hospital / health centre,0.9029285199845251,True
+01-02-12-045,HOSPITAL ROAD PRIMARY SCHOOL IV,ABA TOWN HALL,ABA SOUTH,Abia,kw:hospital,hospital road primary school,Hospital / health centre,Hospital / health centre,0.9029285199845251,True
+01-10-03-024,NDUKE / AFIA EKE - CHINEDU HOSPITAL HALL,NDI ELU NKPORO,OHAFIA,Abia,kw:hospital,nduke afia eke chinedu hospital hall,Hospital / health centre,Hospital / health centre,0.9060637573244829,True
+01-14-06-012,OWAZA HEALTH CENTRE (COTTAGE HOSPITAL),IPU WEST,UKWA WEST,Abia,kw:hospital,owaza health centre cottage hospital,Hospital / health centre,Hospital / health centre,0.9321741414368736,True
+01-15-05-008,QUEEN ELIZABETH I - QUEEN ELIZABETH HOSPITAL,UMUAHIA URBAN I,UMUAHIA NORTH,Abia,kw:hospital,queen elizabeth i queen elizabeth hospital,Hospital / health centre,Hospital / health centre,0.968934486880925,True
+01-15-05-010,QUEEN ELIZABETH III - QUEEN ELIZABETH HOSPITAL,UMUAHIA URBAN I,UMUAHIA NORTH,Abia,kw:hospital,queen elizabeth iii queen elizabeth hospital,Hospital / health centre,Hospital / health centre,0.9033093813018717,True
+02-01-02-006,UNG. GANJI/ NEAR COTTAGE HOSPITAL,BORRONG,DEMSA,Adamawa,kw:hospital,unguwa ganji near cottage hospital,Hospital / health centre,Hospital / health centre,0.9184797989178484,True
+02-03-04-009,LUGGERE/ GENERAL HOSPITAL,GANYE II,GANYE,Adamawa,kw:hospital,luggere general hospital,Hospital / health centre,Hospital / health centre,0.9748869354317867,True
+02-03-04-021,LUGGERE/GEN. HOSPITAL I,GANYE II,GANYE,Adamawa,kw:hospital,luggere gen hospital,Hospital / health centre,Hospital / health centre,0.9786508653253865,True
+02-06-07-016,COTTAGE HOSPITAL,GUYUK,GUYUK,Adamawa,kw:hospital,cottage hospital,Hospital / health centre,Hospital / health centre,0.9327829749760319,True
+02-10-03-031,COTTAGE HOSPITAL,GULAK,MADAGALI,Adamawa,kw:hospital,cottage hospital,Hospital / health centre,Hospital / health centre,0.9327829749760319,True
+02-15-09-001,"FED, STATE INFORMATION/ STATE INFORMATION OFFICE, NEAR GEN. HOSPITAL MUBI",NASSARAWO,MUBI SOUTH,Adamawa,kw:hospital,fed state information state information office near gen hospital mubi,Hospital / health centre,Hospital / health centre,0.7823909720738945,True
+02-15-09-018,GENEARL HOSPITAL QUARTERS,NASSARAWO,MUBI SOUTH,Adamawa,kw:hospital,genearl hospital quarters,Hospital / health centre,Hospital / health centre,0.8630791338786428,True
+02-20-06-033,NEAR ROYAL HOSPITAL,KAREWA,YOLA NORTH,Adamawa,kw:hospital,near royal hospital,Hospital / health centre,Hospital / health centre,0.9813544567637194,True
+02-20-08-028,HOSPITAL SERVICE MANAGEMENT BOARD,LUGGERE,YOLA NORTH,Adamawa,kw:hospital,hospital service management board,Hospital / health centre,Hospital / health centre,0.8113070922431742,True
+02-20-09-012,KOFAR MADI/ BEHIND HOSPITAL,NASSARAWO,YOLA NORTH,Adamawa,kw:hospital,kofar madi behind hospital,Hospital / health centre,Hospital / health centre,0.8654588806856278,True
+02-20-09-015,KOFAR HAMMA KANU/ 108 HOSPITAL RD,NASSARAWO,YOLA NORTH,Adamawa,kw:hospital,kofar hamma kanu 108 hospital road,Hospital / health centre,Hospital / health centre,0.9301439668935628,True
+02-20-09-021,YAHAYA ALH./ NO. 104 HOSPITAL RD,NASSARAWO,YOLA NORTH,Adamawa,kw:hospital,yahaya alh no 104 hospital road,Hospital / health centre,Hospital / health centre,0.9230222451803113,True
+02-20-09-040,NASSARAWO HOSPITAL ROAD,NASSARAWO,YOLA NORTH,Adamawa,kw:hospital,nassarawo hospital road,Hospital / health centre,Hospital / health centre,0.9174460456753615,True
+03-03-03-022,"GOVERNMENT PRIMARY SCH. IKOT EBIYAN, ALONG HOSPITAL ROAD.",URBAN 111,EKET,Akwa Ibom,kw:hospital,government primary school ikot ebiyan along hospital road,Hospital / health centre,Hospital / health centre,0.8654656972975603,True
+03-03-04-034,"SCHOOL OF NURSING, ATIBE AFAHA EKET I, OPPOSITE PSYCHIATRIC HOSPITAL ALONG PARK ROAD",URBAN 1V,EKET,Akwa Ibom,kw:hospital,school of nursing atibe afaha eket i opposite psychiatric hospital along park road,Hospital / health centre,Hospital / health centre,0.7911808377015084,True
+03-03-04-035,"SCHOOL OF NURSING ATIBE AFAHA EKET II, OPPOSITE PSYCHIATRIC HOSPITAL ALONG PARK ROAD",URBAN 1V,EKET,Akwa Ibom,kw:hospital,school of nursing atibe afaha eket ii opposite psychiatric hospital along park road,Hospital / health centre,Hospital / health centre,0.8118939587372767,True
+02-01-01-002,BAMORO II/ NEAR BAMAKO CLINIC,BILLE,DEMSA,Adamawa,kw:clinic,bamoro ii near bamako clinic,Hospital / health centre,Hospital / health centre,0.9194688241262593,True
+02-01-08-025,TAGOMBALI CLINIC,KPASHAM,DEMSA,Adamawa,kw:clinic,tagombali clinic,Hospital / health centre,Hospital / health centre,0.9630429562909683,True
+02-03-01-012,DIRDIU D. SABO I DIRDIU PRI SCH II / DIRDIU HEALTH CLINIC,BAKARI GUSO,GANYE,Adamawa,kw:clinic,dirdiu d sabo i dirdiu primary school ii dirdiu health clinic,Hospital / health centre,Hospital / health centre,0.6366985142095724,True
+02-03-03-026,UNGWAN BARADE I K.TELA KONTA I HEALTH CLINIC,GANYE I,GANYE,Adamawa,kw:clinic,ungwan barade i k tela konta i health clinic,Hospital / health centre,Hospital / health centre,0.8749155401218233,True
+02-03-04-028,MIN OF WORKS GANYE/BUNWAGAL II MATERNITY CLINIC,GANYE II,GANYE,Adamawa,kw:clinic,min of works ganye bunwagal ii maternity clinic,Hospital / health centre,Hospital / health centre,0.802716604629289,True
+02-03-09-021,TIMDORE CHAMBA HEALTH CLINIC,TIMDORE,GANYE,Adamawa,kw:clinic,timdore chamba health clinic,Hospital / health centre,Hospital / health centre,0.9199177317308979,True
+02-03-10-016,GANJUBI KAVAN NYA / KAVAN HEALTH CLINIC,YEBBI,GANYE,Adamawa,kw:clinic,ganjubi kavan nya kavan health clinic,Hospital / health centre,Hospital / health centre,0.9084523529802345,True
+02-04-01-008,FEDERAL HOUSING ESTATE NEAR CLINIC,DAKRI,GIRE 1,Adamawa,kw:clinic,federal housing estate near clinic,Hospital / health centre,Hospital / health centre,0.8247274193584627,True
+02-04-01-012,UNIVERSITY BESIDE SCHOOL CLINIC I,DAKRI,GIRE 1,Adamawa,kw:clinic,university beside school clinic,University / polytechnic / college,University / polytechnic / college,0.7343169198160495,True
+02-04-01-013,UNIVERSITY BESIDE SCHOOL CLINIC II,DAKRI,GIRE 1,Adamawa,kw:clinic,university beside school clinic,University / polytechnic / college,University / polytechnic / college,0.7343169198160495,True
+02-04-02-010,BAJABURE CLINIC,DAMARE,GIRE 1,Adamawa,kw:clinic,bajabure clinic,Hospital / health centre,Hospital / health centre,0.9738441006185948,True
+02-04-03-020,NEAR SANGERE CLINIC,GEREI I,GIRE 1,Adamawa,kw:clinic,near sangere clinic,Hospital / health centre,Hospital / health centre,0.952400408187991,True
+02-04-04-011,WURO HAUSA - NEAR CLINIC,GIREI II,GIRE 1,Adamawa,kw:clinic,wuro hausa near clinic,Hospital / health centre,Hospital / health centre,0.9068020079438123,True
+02-04-05-010,KANGLING NEAR CLINIC,GERENG,GIRE 1,Adamawa,kw:clinic,kangling near clinic,Hospital / health centre,Hospital / health centre,0.9572237493286868,True
+02-04-10-014,VETENARY CLINIC GADA WALEWOL,WURO DOLE,GIRE 1,Adamawa,kw:clinic,vetenary clinic gada walewol,Hospital / health centre,Hospital / health centre,0.9624876955441543,True
+02-04-10-015,MALLAM MADUGU NEAR CLINIC,WURO DOLE,GIRE 1,Adamawa,kw:clinic,mallam madugu near clinic,Hospital / health centre,Hospital / health centre,0.9242630999567301,True
+02-05-02-004,FOTTA/ FOTTA CLINIC,DUWA,GOMBI,Adamawa,kw:clinic,fotta fotta clinic,Hospital / health centre,Hospital / health centre,0.964169354455806,True
+02-05-02-010,FOTTA CLINIC II,DUWA,GOMBI,Adamawa,kw:clinic,fotta clinic,Hospital / health centre,Hospital / health centre,0.9817562581100787,True
+02-05-04-005,HURDUWA - GABUN CLINIC,GABUN,GOMBI,Adamawa,kw:clinic,hurduwa gabun clinic,Hospital / health centre,Hospital / health centre,0.9695940489404071,True
+02-05-05-013,UNG. MOH'D DAN HADEJA/ CLINIC II GOMBI,GOMBI NORTH,GOMBI,Adamawa,kw:clinic,unguwa moh d dan hadeja clinic ii gombi,Hospital / health centre,Hospital / health centre,0.8327706774846783,True
+02-05-05-020,CLINIC II GOMBI,GOMBI NORTH,GOMBI,Adamawa,kw:clinic,clinic ii gombi,Hospital / health centre,Hospital / health centre,0.9127877948834142,True
+02-05-06-017,CLINIC A NEW SITE,GOMBI SOUTH,GOMBI,Adamawa,kw:clinic,clinic a new site,Hospital / health centre,Hospital / health centre,0.8123292862898309,True
+02-05-06-018,CLINIC A OLD SITE,GOMBI SOUTH,GOMBI,Adamawa,kw:clinic,clinic a old site,Hospital / health centre,Hospital / health centre,0.872980734313895,True
+02-05-06-028,MATERNITY CLINIC UNGWAN FARANSA,GOMBI SOUTH,GOMBI,Adamawa,kw:clinic,maternity clinic ungwan faransa,Hospital / health centre,Hospital / health centre,0.922312924987566,True
+01-01-09-001,OSUSU RD.PRIM.SCHOOL-PREMISES I,ARIARIA MARKET,ABA NORTH,Abia,kw:market,osusu road primary school premises,School,School,0.9138583913744927,True
+01-01-09-002,OSUSU RD.PRIM.SCHOOL-PREMISES II,ARIARIA MARKET,ABA NORTH,Abia,kw:market,osusu road primary school premises,School,School,0.9138583913744927,True
+01-01-09-003,OSUSU RD.PRIM.SCHOOL-PREMISES III,ARIARIA MARKET,ABA NORTH,Abia,kw:market,osusu road primary school premises,School,School,0.9138583913744927,True
+01-01-09-004,OSUSU RD.PRIM.SCHOOL-PREMISES IV,ARIARIA MARKET,ABA NORTH,Abia,kw:market,osusu road primary school premises,School,School,0.9138583913744927,True
+01-01-09-005,OSUSU RD.PRIM.SCHOOL-PREMISES V,ARIARIA MARKET,ABA NORTH,Abia,kw:market,osusu road primary school premises,School,School,0.9138583913744927,True
+01-01-09-006,OSUSU RD.PRIM.SCHOOL-PREMISES VI,ARIARIA MARKET,ABA NORTH,Abia,kw:market,osusu road primary school premises,School,School,0.9138583913744927,True
+01-01-09-007,B.T.C-SCHOOL PREMISES I,ARIARIA MARKET,ABA NORTH,Abia,kw:market,b t c school premises,School,School,0.9138416046826731,True
+01-01-09-008,B.T.C-SCHOOL PREMISES II,ARIARIA MARKET,ABA NORTH,Abia,kw:market,b t c school premises,School,School,0.9138416046826731,True
+01-01-09-009,B.T.C-SCHOOL PREMISES III,ARIARIA MARKET,ABA NORTH,Abia,kw:market,b t c school premises,School,School,0.9138416046826731,True
+01-01-09-010,B.T.C-SCHOOL PREMISES IV,ARIARIA MARKET,ABA NORTH,Abia,kw:market,b t c school premises,School,School,0.9138416046826731,True
+01-01-09-011,B.T.C-SCHOOL PREMISES V,ARIARIA MARKET,ABA NORTH,Abia,kw:market,b t c school premises,School,School,0.9138416046826731,True
+01-01-09-012,B.T.C-SCHOOL PREMISES VI,ARIARIA MARKET,ABA NORTH,Abia,kw:market,b t c school premises,School,School,0.9138416046826731,True
+01-01-09-013,B.T.C-SCHOOL PREMISES VII,ARIARIA MARKET,ABA NORTH,Abia,kw:market,b t c school premises,School,School,0.9138416046826731,True
+01-01-09-014,OLD INTERNAL REVENUE-PREMISES I,ARIARIA MARKET,ABA NORTH,Abia,kw:market,old internal revenue premises,Village / neighbourhood name,Village / neighbourhood name,0.8688362240348264,True
+01-01-09-015,OLD INTERNAL REVENUE-PREMISES II,ARIARIA MARKET,ABA NORTH,Abia,kw:market,old internal revenue premises,Village / neighbourhood name,Village / neighbourhood name,0.8688362240348264,True
+01-01-09-016,OLD INTERNAL REVENUE-PREMISES III,ARIARIA MARKET,ABA NORTH,Abia,kw:market,old internal revenue premises,Village / neighbourhood name,Village / neighbourhood name,0.8688362240348264,True
+01-01-09-017,OLD INTERNAL REVENUE-PREMISES IV,ARIARIA MARKET,ABA NORTH,Abia,kw:market,old internal revenue premises,Village / neighbourhood name,Village / neighbourhood name,0.8688362240348264,True
+01-01-09-018,OLD INTERNAL REVENUE-PREMISES V,ARIARIA MARKET,ABA NORTH,Abia,kw:market,old internal revenue premises,Village / neighbourhood name,Village / neighbourhood name,0.8688362240348264,True
+01-01-09-019,OLD INTERNAL REVENUE-PREMISES VI,ARIARIA MARKET,ABA NORTH,Abia,kw:market,old internal revenue premises,Village / neighbourhood name,Village / neighbourhood name,0.8688362240348264,True
+01-01-09-020,OLD INTERNAL REVENUE-PREMISES VII,ARIARIA MARKET,ABA NORTH,Abia,kw:market,old internal revenue premises,Village / neighbourhood name,Village / neighbourhood name,0.8688362240348264,True
+01-01-09-021,ROCK HOUSE PRIM./NURS.SCHOOL ABA I,ARIARIA MARKET,ABA NORTH,Abia,kw:market,rock house prim nurs school aba,School,School,0.7306235680617749,True
+01-01-09-022,ROCK HOUSE PRIM./NURS.SCHOOL ABA II,ARIARIA MARKET,ABA NORTH,Abia,kw:market,rock house prim nurs school aba,School,School,0.7306235680617749,True
+01-01-09-023,ROCK HOUSE PRIM./NURS.SCHOOL ABA III,ARIARIA MARKET,ABA NORTH,Abia,kw:market,rock house prim nurs school aba,School,School,0.7306235680617749,True
+01-01-09-024,FIRE SERVICE STATION PREMISES I,ARIARIA MARKET,ABA NORTH,Abia,kw:market,fire service station premises,Police / barracks,Police / barracks,0.7352878175565343,True
+02-01-01-011,KASUWAN BILLE,BILLE,DEMSA,Adamawa,kw:kasuwa,kasuwan bille,Village / neighbourhood name,Village / neighbourhood name,0.7169739904635006,True
+02-04-08-018,TSAMIYA - KASUWA NEAR BOREHOLE,MODIRE/ VINIKILANG,GIRE 1,Adamawa,kw:kasuwa,tsamiya kasuwa near borehole,Market,Market,0.9058590996803952,True
+02-05-06-032,OPEN SPACE NEAR BORE HOLE BAYAN KASUWA,GOMBI SOUTH,GOMBI,Adamawa,kw:kasuwa,open space near bore hole bayan kasuwa,Market,Market,0.8204726728876344,True
+02-06-02-010,SABON KASUWA GWALAM,BOBINI,GUYUK,Adamawa,kw:kasuwa,sabon kasuwa gwalam,Market,Market,0.935677685558895,True
+02-06-03-008,BAKIN KASUWA BODENO,BODENO,GUYUK,Adamawa,kw:kasuwa,bakin kasuwa bodeno,Market,Market,0.9716656866988006,True
+02-07-09-007,PADA I/ BAKIN KASUWA,MAYO LOPE,HONG,Adamawa,kw:kasuwa,pada i bakin kasuwa,Market,Market,0.9532616662180654,True
+02-07-09-008,PADA II/ BAKIN KASUWA,MAYO LOPE,HONG,Adamawa,kw:kasuwa,pada ii bakin kasuwa,Market,Market,0.9461254860030032,True
+02-09-02-006,KASUWAN DARE/ KOFAR MAI ANGUWA,GYAWANA,LAMURDE,Adamawa,kw:kasuwa,kasuwan dare kofar mai anguwa,Gate / kofar,Gate / kofar,0.8029221449940852,True
+02-09-04-004,KASUWA/ OLD MARKET,LAMURDE,LAMURDE,Adamawa,kw:kasuwa,kasuwa old market,Market,Market,0.9982224203813995,True
+02-09-04-011,SABON GARI/ KOFAR SARKIN KASUWA,LAMURDE,LAMURDE,Adamawa,kw:kasuwa,sabon gari kofar sarkin kasuwa,Market,Market,0.8853139086813936,True
+02-11-03-001,BAKIN KASUWA ''A''/ KOFAR JAURO ADAMU I,KONKOL,MAIHA,Adamawa,kw:kasuwa,bakin kasuwa a kofar jauro adamu,Market,Market,0.8631214762972104,True
+02-11-03-002,BAKIN KASUWA ''B''/ KOFAR JAURO ADAMU II,KONKOL,MAIHA,Adamawa,kw:kasuwa,bakin kasuwa b kofar jauro adamu,Market,Market,0.8657792779784541,True
+02-13-01-006,UNG. ARDO / KASUWA BAZZA I,BAZZA MARGI,MICHIKA,Adamawa,kw:kasuwa,unguwa ardo kasuwa bazza,Market,Market,0.934929853956356,True
+02-13-01-007,UNG. ARDO / KASUWA BAZZA II,BAZZA MARGI,MICHIKA,Adamawa,kw:kasuwa,unguwa ardo kasuwa bazza,Market,Market,0.934929853956356,True
+02-13-05-002,KUBI / KASUWAN KUBI,MADZI,MICHIKA,Adamawa,kw:kasuwa,kubi kasuwan kubi,Village / neighbourhood name,Village / neighbourhood name,0.7382904942722819,True
+02-13-06-024,ZAIBADARI/KASUWAN GONJO,MICHIKA I,MICHIKA,Adamawa,kw:kasuwa,zaibadari kasuwan gonjo,Village / neighbourhood name,Village / neighbourhood name,0.7559446092877351,True
+02-13-06-026,ZAIBADARI/OLD KASUWAN BUHU,MICHIKA I,MICHIKA,Adamawa,kw:kasuwa,zaibadari old kasuwan buhu,Village / neighbourhood name,Village / neighbourhood name,0.7753058373457443,True
+02-13-08-006,MBORORO/ KASUWA MBORORO,MINKISI/ WURO NGIKI,MICHIKA,Adamawa,kw:kasuwa,mbororo kasuwa mbororo,Market,Market,0.96123467173766,True
+02-13-11-013,WURO NANGA / KASUWA SINA,SINA / KAMALE / KWANDE,MICHIKA,Adamawa,kw:kasuwa,wuro nanga kasuwa sina,Market,Market,0.8259558097821229,True
+02-13-12-017,KASUWAN THENYGYE,THUKUDOU / SUFUKU / ZAH,MICHIKA,Adamawa,kw:kasuwa,kasuwan thenygye,Village / neighbourhood name,Village / neighbourhood name,0.69062235711139,True
+02-13-12-018,KASUWAN MINTE,THUKUDOU / SUFUKU / ZAH,MICHIKA,Adamawa,kw:kasuwa,kasuwan minte,Village / neighbourhood name,Village / neighbourhood name,0.7008081936935032,True
+02-13-13-003,KASUWA LUGHU,SUKUMU / TILLIJO,MICHIKA,Adamawa,kw:kasuwa,kasuwa lughu,Market,Market,0.9818623359990801,True
+02-13-14-003,KWANBADIA / KASUWA KUTURU,TUMBARA / NGABILI,MICHIKA,Adamawa,kw:kasuwa,kwanbadia kasuwa kuturu,Market,Market,0.9632471648834812,True
+02-13-16-002,MUSHINTE KASUWA NAIRA,WAMBLIMI / TILLI,MICHIKA,Adamawa,kw:kasuwa,mushinte kasuwa naira,Market,Market,0.9663952249962907,True
+01-10-06-012,AMAOGUDU ST. ADIUM - AMAOGUDU STADIUM,AMAOGUDU ABIRIBA,OHAFIA,Abia,kw:stadium,amaogudu street adium amaogudu stadium,Stadium / playground,Stadium / playground,0.8912243046730641,True
+02-16-06-005,STADIUM ROAD/ MAKWADA SQUARE,NUMAN I,NUMAN,Adamawa,kw:stadium,stadium road makwada square,Stadium / playground,Stadium / playground,0.7152148181403565,True
+02-16-06-015,STADIUM ROAD I,NUMAN I,NUMAN,Adamawa,kw:stadium,stadium road,Stadium / playground,Stadium / playground,0.9548956139941591,True
+02-20-09-022,YOLA NORTH STADIUM I,NASSARAWO,YOLA NORTH,Adamawa,kw:stadium,yola north stadium,Stadium / playground,Stadium / playground,0.8630973861808681,True
+02-20-09-023,YOLA NORTH STADIUM II,NASSARAWO,YOLA NORTH,Adamawa,kw:stadium,yola north stadium,Stadium / playground,Stadium / playground,0.8630973861808681,True
+03-04-09-010,STADIUM AFAHA ADIGHEUBU,AKPAUTONG,ESIT EKET (UQUO),Akwa Ibom,kw:stadium,stadium afaha adigheubu,Stadium / playground,Stadium / playground,0.9134813915854126,True
+03-07-01-014,"DIVISIONAL LIBRARY, STADIUM ROAD, ETINAN",ETINAN URBAN 1,ETINAN,Akwa Ibom,kw:stadium,divisional library stadium road etinan,Stadium / playground,Stadium / playground,0.8337969826135091,True
+03-09-03-016,"NDUNG UDOE STADIUM, STADIUM ROAD",IBESIKPO 111,IBESIKPO ASUTAN,Akwa Ibom,kw:stadium,ndung udoe stadium stadium road,Stadium / playground,Stadium / playground,0.9696868154449619,True
+03-20-06-014,"STADIUM, AFAHA OFFIONG",MBAISO 1,NSIT IBOM,Akwa Ibom,kw:stadium,stadium afaha offiong,Stadium / playground,Stadium / playground,0.8623447669934707,True
+03-31-01-032,OPEN SPACE NEW APOSTOLIC RD. PLOT 18 UYO TOWNSHIP STADIUM AVE.,UYO URBAN 1,UYO,Akwa Ibom,kw:stadium,open space new apostolic road plot 18 uyo township stadium ave,Church,Church,0.7545168606851315,True
+05-02-03-064,"KOFAR SULE BABAN YA, BEHIND STADIUM",MAKAMA/SARKI BAKI,BAUCHI,Bauchi,kw:stadium,kofar sule baban ya behind stadium,Stadium / playground,Stadium / playground,0.8271715470142286,True
+05-02-03-157,OPP. ROUNDABOUT BEHIND STADIUM,MAKAMA/SARKI BAKI,BAUCHI,Bauchi,kw:stadium,opp roundabout behind stadium,Stadium / playground,Stadium / playground,0.9085227392051147,True
+05-02-03-158,ATBS STADIUM GATE 4,MAKAMA/SARKI BAKI,BAUCHI,Bauchi,kw:stadium,atbs stadium gate,Stadium / playground,Stadium / playground,0.9318489672166926,True
+05-07-01-038,"UNGUWAR SAJA AMADU, TOWN SHIP STADIUM 1",GAMAWA,GAMAWA,Bauchi,kw:stadium,unguwar saja amadu town ship stadium,Stadium / playground,Stadium / playground,0.8621956694786413,True
+05-07-01-039,"UNGUWAR SAJA AMADU, TOWN SHIP STADIUM II",GAMAWA,GAMAWA,Bauchi,kw:stadium,unguwar saja amadu town ship stadium,Stadium / playground,Stadium / playground,0.8621956694786413,True
+05-15-01-051,STADIUM OPEN SPACE,NINGI,NINGI,Bauchi,kw:stadium,stadium open space,Stadium / playground,Stadium / playground,0.8361867383075267,True
+05-15-01-052,STADIUM OPEN SPACE III,NINGI,NINGI,Bauchi,kw:stadium,stadium open space,Stadium / playground,Stadium / playground,0.8361867383075267,True
+05-15-01-056,BEHIND STADIUM OPEN SPACE,NINGI,NINGI,Bauchi,kw:stadium,behind stadium open space,Stadium / playground,Stadium / playground,0.812752709459749,True
+05-18-01-044,TORO TOWNSHIP STADIUM,TORO / TULAI,TORO,Bauchi,kw:stadium,toro township stadium,Stadium / playground,Stadium / playground,0.8756907309932568,True
+05-18-01-045,TORO TOWNSHIP STADIUM II,TORO / TULAI,TORO,Bauchi,kw:stadium,toro township stadium,Stadium / playground,Stadium / playground,0.8756907309932568,True
+05-18-01-053,TORO TOWNSHIP STADIUM III,TORO / TULAI,TORO,Bauchi,kw:stadium,toro township stadium,Stadium / playground,Stadium / playground,0.8756907309932568,True
+07-05-01-025,JS TARKA STADIUM,GBK/CENTRAL MARKET,GBOKO,Benue,kw:stadium,js tarka stadium,Stadium / playground,Stadium / playground,0.9816252275876373,True
+07-07-02-025,STADIUM ALIADE,ALIADE TOWN,GWER EAST,Benue,kw:stadium,stadium aliade,Stadium / playground,Stadium / playground,0.9760598276214579,True
+07-09-04-038,OPEN SPACE NEAR AKUME ATONGO TOWNSHIP STADIUM,KATSINA-ALA TOWN,KATSINA-ALA,Benue,kw:stadium,open space near akume atongo township stadium,Stadium / playground,Stadium / playground,0.5691184035684211,True
+04-10-07-004,NWAZIKI PLAYGROUND,OBOSI,IDEMILI NORTH,Anambra,kw:playground,nwaziki playground,Stadium / playground,Stadium / playground,0.9738017269741813,True
+04-17-03-007,TASIA ROAD PLAYGROUND I,INLAND TOWN I,ONITSHA-NORTH,Anambra,kw:playground,tasia road playground,Stadium / playground,Stadium / playground,0.9471996776492688,True
+04-17-03-011,TASIA ROAD PLAYGROUND II,INLAND TOWN I,ONITSHA-NORTH,Anambra,kw:playground,tasia road playground,Stadium / playground,Stadium / playground,0.9471996776492688,True
+04-17-13-004,"16, AFFAR STREET PLAYGROUND",WATER-SIDE CENTRAL 1,ONITSHA-NORTH,Anambra,kw:playground,16 affar street playground,Stadium / playground,Stadium / playground,0.8729891564384629,True
+04-18-01-001,HOUSING ESTATE PLAYGROUND I,BRIDGE HEAD I,ONITSHA -SOUTH,Anambra,kw:playground,housing estate playground,Stadium / playground,Stadium / playground,0.8377878219896097,True
+06-03-08-014,TEIKIRI PLAYGROUND,OPOKUMASOUTH,KOLOKUMA/OPOKUMA,Bayelsa,kw:playground,teikiri playground,Stadium / playground,Stadium / playground,0.9794002994719365,True
+06-05-07-013,OTU-EGBER PLAYGROUND,EMEYAL,OGBIA,Bayelsa,kw:playground,otu egber playground,Stadium / playground,Stadium / playground,0.9672491866135726,True
+06-05-08-021,EYUNKA-OKALAKA PLAYGROUND,IMIRINGI,OGBIA,Bayelsa,kw:playground,eyunka okalaka playground,Stadium / playground,Stadium / playground,0.9621210103541031,True
+06-05-08-022,ELEBELE PLAYGROUND I,IMIRINGI,OGBIA,Bayelsa,kw:playground,elebele playground,Stadium / playground,Stadium / playground,0.9749131765699198,True
+06-05-11-027,EREKERESO PLAYGROUND,OPUME,OGBIA,Bayelsa,kw:playground,erekereso playground,Stadium / playground,Stadium / playground,0.9732589765561902,True
+06-08-03-017,AKABA II PLAYGROUND,ATTISSA III,YENAGOA,Bayelsa,kw:playground,akaba ii playground,Stadium / playground,Stadium / playground,0.9225454744410838,True
+07-01-08-002,"IGBORO, PLAYGROUND",ROYONGO,ADO,Benue,kw:playground,igboro playground,Stadium / playground,Stadium / playground,0.9678191104923505,True
+07-02-02-008,ENUNGBA PLAYGROUND II,ENUNGBA,AGATU,Benue,kw:playground,enungba playground,Stadium / playground,Stadium / playground,0.97307540454332,True
+07-02-06-008,OLEGENTONU PLAYGROUND,OGWULE-KADUNA,AGATU,Benue,kw:playground,olegentonu playground,Stadium / playground,Stadium / playground,0.974219749114278,True
+07-02-06-009,OKPANCHENYI PLAYGROUND,OGWULE-KADUNA,AGATU,Benue,kw:playground,okpanchenyi playground,Stadium / playground,Stadium / playground,0.9695021541202885,True
+07-02-07-012,EGWUMA PLAYGROUND OPEN SPACE,OGWULE OGBAULU,AGATU,Benue,kw:playground,egwuma playground open space,Stadium / playground,Stadium / playground,0.8205977115549877,True
+07-02-10-013,OLEGI-NAIGWU PLAYGROUND - USHA,USHA,AGATU,Benue,kw:playground,olegi naigwu playground usha,Stadium / playground,Stadium / playground,0.9615762971482437,True
+07-02-10-016,OCHELEFU PLAYGROUND OWETO,USHA,AGATU,Benue,kw:playground,ochelefu playground oweto,Stadium / playground,Stadium / playground,0.9642036280843874,True
+07-14-01-010,PLAYGROUND OKONO,ADIKO,OBI,Benue,kw:playground,playground okono,Stadium / playground,Stadium / playground,0.9792563844783293,True
+07-14-02-005,PLAYGROUND ETUMU AVYOGBE,ADUM WEST,OBI,Benue,kw:playground,playground etumu avyogbe,Stadium / playground,Stadium / playground,0.9707784577664189,True
+07-14-02-006,PLAYGROUND OKWUBI,ADUM WEST,OBI,Benue,kw:playground,playground okwubi,Stadium / playground,Stadium / playground,0.9775653281083537,True
+07-14-02-007,PLAYGROUND OWO/OKUMAYE,ADUM WEST,OBI,Benue,kw:playground,playground owo okumaye,Stadium / playground,Stadium / playground,0.974105954260806,True
+07-14-02-008,PLAYGROUND IKPONYIRE,ADUM WEST,OBI,Benue,kw:playground,playground ikponyire,Stadium / playground,Stadium / playground,0.9755332298519633,True
+07-14-03-007,PLAYGROUND ADODO ABONU,IKWOKWU,OBI,Benue,kw:playground,playground adodo abonu,Stadium / playground,Stadium / playground,0.9704903106590286,True
+01-10-02-007,UNITY CHURCH HALL,EBEM OHAFIA,OHAFIA,Abia,kw:church,unity church hall,Church,Church,0.978697232542714,True
+01-10-02-015,CHURCH ROAD - CATHOLIC CHURCH PREMISES,EBEM OHAFIA,OHAFIA,Abia,kw:church,church road catholic church premises,Church,Church,0.9905843048154906,True
+01-15-01-026,ZONE 9 BY PRESBYTERIAN CHURCH JUNCTION,IBEKU EAST I,UMUAHIA NORTH,Abia,kw:church,zone 9 by presbyterian church junction,Church,Church,0.932322723345677,True
+02-15-06-016,DAZALA GINDIN TSAMIYA NEAR CHURCH,LAMORDE,MUBI SOUTH,Adamawa,kw:church,dazala gindin tsamiya near church,Church,Church,0.87519044851899,True
+02-15-09-009,"MARARABAN FADA/ CATHOLIC CHURCH JUNCTION, AHMADU BELLO WAY",NASSARAWO,MUBI SOUTH,Adamawa,kw:church,mararaban fada catholic church junction ahmadu bello way,Church,Church,0.6623957337247275,True
+02-18-07-013,ROMA CHURCH,SUKTU,SONG,Adamawa,kw:church,roma church,Church,Church,0.9963925517931557,True
+02-20-10-002,KOFAR LIMAN RUMDE/ 33 CHURCH ST.,RUMDE,YOLA NORTH,Adamawa,kw:church,kofar liman rumde 33 church street,Church,Church,0.9086792678580623,True
+02-20-10-003,KOFAR M. HAMMAWA/ 15 CHURCH ST.,RUMDE,YOLA NORTH,Adamawa,kw:church,kofar m hammawa 15 church street,Church,Church,0.9025428199344158,True
+02-20-10-004,KOFAR MAI ITACHE/ 67 CHURCH ST.,RUMDE,YOLA NORTH,Adamawa,kw:church,kofar mai itache 67 church street,Church,Church,0.8069485335250486,True
+03-01-01-023,"OPEN SPACE, OPPOSITE APOSTOLIC CHURCH, ATA EDIENE",ABAK URBAN 1,ABAK,Akwa Ibom,kw:church,open space opposite apostolic church ata ediene,Church,Church,0.9661653400287197,True
+03-02-03-004,"GOVT. COMPREHENSIVE SEC. SCH. AMADAKA, OFF METHODIST CHURCH JUNCTION.",EASTERN OBOLO 111,EASTERN OBOLO,Akwa Ibom,kw:church,govt comprehensive secondary school amadaka off methodist church junction,Church,Church,0.8447682041317084,True
+03-03-01-010,"VILLAGE SQUARE ADAHA UDARA, OPPOSITE THE APOSTOLIC CHURCH, IKOT ABIA.",URBAN 1,EKET,Akwa Ibom,kw:church,village square adaha udara opposite the apostolic church ikot abia,Church,Church,0.9260052690472613,True
+03-03-01-012,"COMMUNITY HALL, IKOT UDO NYA, BY THE APOSTOLIC CHURCH.",URBAN 1,EKET,Akwa Ibom,kw:church,community hall ikot udo nya by the apostolic church,Church,Church,0.9569413655418946,True
+03-03-02-009,"OPEN SPACE 1, ATABONG BESIDE THE APOSTOLIC CHURCH, IDUA ROAD",URBAN 11,EKET,Akwa Ibom,kw:church,open space 1 atabong beside the apostolic church idua road,Church,Church,0.9645805139808336,True
+03-03-02-010,"OPEN SPACE II, ATABONG BESIDE THE APOSTOLIC CHURCH, IDUA ROAD.",URBAN 11,EKET,Akwa Ibom,kw:church,open space ii atabong beside the apostolic church idua road,Church,Church,0.9623654551743409,True
+03-03-02-011,"OPEN SPACE, ATABONG ROAD OPPOSITE THE APOSTOLIC CHURCH.",URBAN 11,EKET,Akwa Ibom,kw:church,open space atabong road opposite the apostolic church,Church,Church,0.9646254812822279,True
+03-03-02-012,"VILLAGE COUNCIL HALL, IDUA, OPPOSITE QUA IBOE CHURCH.",URBAN 11,EKET,Akwa Ibom,kw:church,village council hall idua opposite qua iboe church,Church,Church,0.8991326196810419,True
+03-03-02-018,"CIVIC CENTRE IDUNG UDOFA, BESIDE THE APOSTOLIC CHURCH, UDOFA STREET.",URBAN 11,EKET,Akwa Ibom,kw:church,civic centre idung udofa beside the apostolic church udofa street,Church,Church,0.9635821019219403,True
+03-03-02-019,"OPEN SPACE ABAKATIP, OTU SQUARE, ADJACENT SEVENTH DAY ADVENTIST CHURCH, UDOFA AVENUE.",URBAN 11,EKET,Akwa Ibom,kw:church,open space abakatip otu square adjacent seventh day adventist church udofa avenue,Church,Church,0.7002277427078466,True
+03-03-02-020,"OPEN SPACE, AKPEYU UDO STREET BESIDE MOUNT ZION CHURCH, UQUA",URBAN 11,EKET,Akwa Ibom,kw:church,open space akpeyu udo street beside mount zion church uqua,Church,Church,0.9304690234630135,True
+03-03-03-009,A.M.E ZION PRIMARY SCH.USUNG INYANG BESIDE THE CHOSEN CHURCH BY URUA OFFIONG ETUK.,URBAN 111,EKET,Akwa Ibom,kw:church,a m e zion primary school usung inyang beside the chosen church by urua offiong etuk,Church,Church,0.9046341133285792,True
+03-03-03-010,"OPEN SPACE BY COMMUNITY CENTRE ALONG ASANG STREET, ADJACENT ASSEMBLIES OF GOD CHURCH, USUNG INYANG",URBAN 111,EKET,Akwa Ibom,kw:church,open space by community centre along asang street adjacent assemblies of god church usung inyang,Church,Church,0.8940178165842908,True
+03-03-03-017,"VILLAGE HALL, OKUKWOT, ADJACENT FOURSQUARE GOSPEL CHURCH BY ETEBI STREET.",URBAN 111,EKET,Akwa Ibom,kw:church,village hall okukwot adjacent foursquare gospel church by etebi street,Church,Church,0.9134435751570333,True
+03-03-03-018,"MARKET SQUARE AFFIONG ETUK, OPPOSITE QUA IBOE CHURCH IDUA ROAD, ASSANG",URBAN 111,EKET,Akwa Ibom,kw:church,market square affiong etuk opposite qua iboe church idua road assang,Church,Church,0.637670971139355,True
+02-07-11-018,UNGUWAN HAUSAWA/ISLAMIYYA PRIMARY SCHOOL,THILBANG,HONG,Adamawa,kw:islamiyya,unguwan hausawa islamiyya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9281962872708349,True
+05-11-04-018,ISLAMIYYA PRIMARY SCHOOL UNG ABUJA,"JAMA'ARE ""D""",JAMA'ARE,Bauchi,kw:islamiyya,islamiyya primary school unguwa abuja,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9610591609377935,True
+05-15-04-023,TSANGAYAR MARKE PRI SCH ISLAMIYYA,JANGU,NINGI,Bauchi,kw:islamiyya,tsangayar marke primary school islamiyya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9672927723766406,True
+17-01-01-022,AUYO ISLAMIYYA PRIMARY SCHOOL,AUYO,AUYO,Jigawa,kw:islamiyya,auyo islamiyya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9636889211832336,True
+17-02-01-005,KUDU ISLAMIYYA PRI. SCH. BABURA KUDU I,BABURA,BABURA,Jigawa,kw:islamiyya,kudu islamiyya primary school babura kudu,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9164382731178008,True
+17-02-01-006,KUDU ISLAMIYYA PRI. SCH. BABURA KUDU II,BABURA,BABURA,Jigawa,kw:islamiyya,kudu islamiyya primary school babura kudu,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9164382731178008,True
+17-02-01-007,KUDU ISLAMIYYA PRI. SCH. BABAURA KUDU III,BABURA,BABURA,Jigawa,kw:islamiyya,kudu islamiyya primary school babaura kudu,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9298160593401972,True
+17-03-01-036,NURUL HUDA ISLAMIYYA SCH.,BIRNIN KUDU,BIRNIN KUDU,Jigawa,kw:islamiyya,nurul huda islamiyya school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9586348116799925,True
+17-03-01-037,ALI SAÔÖ£├│├Ö├®┬╝├Ö├Ñ├│AD ISLAMIYYA SCH.,BIRNIN KUDU,BIRNIN KUDU,Jigawa,kw:islamiyya,ali saôö£├│├ö├®┬╝├ö├ñ├│ad islamiyya school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8552671417887759,True
+17-03-10-001,WURO FADA WURO ISLAMIYYA,WURNO,BIRNIN KUDU,Jigawa,kw:islamiyya,wuro fada wuro islamiyya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8593084332581631,True
+17-03-10-035,WURNO FADA/ WURNO ISLAMIYYA II,WURNO,BIRNIN KUDU,Jigawa,kw:islamiyya,wurno fada wurno islamiyya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9306640560128662,True
+17-03-11-030,IGGI ISLAMIYYA PRI. SCH. II,YALWAN DAMAI,BIRNIN KUDU,Jigawa,kw:islamiyya,iggi islamiyya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9730828638975043,True
+17-05-07-014,BAKWARGA ISLAMIYYA PRI SCH,KUKUMA,BUJI,Jigawa,kw:islamiyya,bakwarga islamiyya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9641263346945201,True
+17-05-10-012,KAFIN MADAKI ISLAMIYYA SCH,Y/TUKUR,BUJI,Jigawa,kw:islamiyya,kafin madaki islamiyya school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9138830093242174,True
+17-06-05-018,J/TSADA ISLAMIYYA P.S,JIGAWAR TSADA,DUTSE,Jigawa,kw:islamiyya,j tsada islamiyya p s,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9841207559173176,True
+17-06-09-026,"TSOHUWAR MARANJUWA ISLAMIYYA PRI SCH,",LIMAWA,DUTSE,Jigawa,kw:islamiyya,tsohuwar maranjuwa islamiyya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9466913338063184,True
+17-07-08-014,KORE ISLAMIYYA,KORE,GARKI,Jigawa,kw:islamiyya,kore islamiyya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.982000894032662,True
+17-07-11-015,DAN KAKA ISLAMIYYA,SIYORI,GARKI,Jigawa,kw:islamiyya,dan kaka islamiyya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9195479560111279,True
+17-08-02-008,ISLAMIYYA PRI SCHOOL,GAGARAWA TASHA,GAGARAWA,Jigawa,kw:islamiyya,islamiyya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9763704286781939,True
+17-08-08-011,MEDU KUDU ISLAMIYYA,MEDU,GAGARAWA,Jigawa,kw:islamiyya,medu kudu islamiyya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9239785547468662,True
+17-09-11-005,KUKA HUDU NAKOTA ISLAMIYYA,ZANGO,GUMEL,Jigawa,kw:islamiyya,kuka hudu nakota islamiyya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9635305015419297,True
+17-11-05-036,R/SHADAL AULAD ISLAMIYYA ?GALAMBI,GWARAM TSOHUWA,GWARAM,Jigawa,kw:islamiyya,r shadal aulad islamiyya ?galambi,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9524652988052406,True
+17-11-09-008,TSANGAYA ISLAMIYYA/TSANGAYA I,SARA,GWARAM,Jigawa,kw:islamiyya,tsangaya islamiyya tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9989122098454464,True
+17-11-09-009,TSANGAYA ISLAMIYYA/TSANGAYA II,SARA,GWARAM,Jigawa,kw:islamiyya,tsangaya islamiyya tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9989122098454464,True
+02-18-08-029,BICHEL I OPEN SPACE (TSANGAYA),SONG GARI,SONG,Adamawa,kw:tsangaya,bichel i open space tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.7807393782463498,True
+05-01-01-048,TSANGAYA PRIMARY SCHOOL,ALKALERI,ALKALERI,Bauchi,kw:tsangaya,tsangaya primary school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9161044738708035,True
+05-02-07-115,OPP. K/SARKI TSANGAYA,BIRSHI/MIRI,BAUCHI,Bauchi,kw:tsangaya,opp k sarki tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8689409616748333,True
+05-05-01-012,"TSANGAYA, KOFAR DATTI U. KURMI",DARAZO,DARAZO,Bauchi,kw:tsangaya,tsangaya kofar datti u kurmi,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9236544651398987,True
+05-05-01-024,"TSANGAYA, KOFAR M. GAMBO",DARAZO,DARAZO,Bauchi,kw:tsangaya,tsangaya kofar m gambo,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9246904089904636,True
+05-05-01-032,TSANGAYA PRI. SCH. VP(TSANGAYA),DARAZO,DARAZO,Bauchi,kw:tsangaya,tsangaya primary school vp tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.9827730227229515,True
+05-05-02-027,KAFUN TSANGAYA K/ALRAM-VP(KAFUN),TAUYA,DARAZO,Bauchi,kw:tsangaya,kafun tsangaya k alram vp kafun,Islamiyya / tsangaya,Islamiyya / tsangaya,0.925930727308166,True
+05-05-09-010,"TSANGAYARI, KOFAR SARKI",GABCIYARI,DARAZO,Bauchi,kw:tsangaya,tsangayari kofar sarki,Gate / kofar,Gate / kofar,0.68733484897566,True
+05-05-11-022,"TSANGAYA, KOFAR SARKI",PAPA,DARAZO,Bauchi,kw:tsangaya,tsangaya kofar sarki,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8370717004389052,True
+05-07-03-024,MAL. MATO TSANGAYAR ALARAMA,GOLOLO,GAMAWA,Bauchi,kw:tsangaya,mal mato tsangayar alarama,Village / neighbourhood name,Village / neighbourhood name,0.7237252518391216,True
+05-07-07-003,UDUBO WEST PRI. SCH.(UDUBO TSANGAYA I),UDUBO,GAMAWA,Bauchi,kw:tsangaya,udubo west primary school udubo tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8886596975643095,True
+05-07-07-004,UDUBO WEST PRI. SCH.(UDUBO TSANGAYA II),UDUBO,GAMAWA,Bauchi,kw:tsangaya,udubo west primary school udubo tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8886596975643095,True
+05-09-05-007,"TSANGAYAN KUDU, KOFAR ALLARAMMA",GIADE,GIADE,Bauchi,kw:tsangaya,tsangayan kudu kofar allaramma,Gate / kofar,Gate / kofar,0.7372845107664526,True
+05-09-08-007,"TSANGAYA, KOFAR JAURO","UZUM ""B""",GIADE,Bauchi,kw:tsangaya,tsangaya kofar jauro,Islamiyya / tsangaya,Islamiyya / tsangaya,0.637516669360095,True
+05-10-02-003,"MASHEMA TSANGAYA, KOFAR ALARAMMA I",MASHEMA,ITAS/GADAU,Bauchi,kw:tsangaya,mashema tsangaya kofar alaramma,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8665729876242172,True
+05-10-02-004,"MASHEMA TSANGAYA, KOFAR ALARAMMA II",MASHEMA,ITAS/GADAU,Bauchi,kw:tsangaya,mashema tsangaya kofar alaramma,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8665729876242172,True
+05-10-02-019,"MIJIYA TSANGAYA, KOFAR MAI UNGUWA",MASHEMA,ITAS/GADAU,Bauchi,kw:tsangaya,mijiya tsangaya kofar mai unguwa,Islamiyya / tsangaya,Islamiyya / tsangaya,0.6958354348765986,True
+05-10-08-006,"GADAU FULANI, MAI UNGUWA TSANGAYA",GADAU,ITAS/GADAU,Bauchi,kw:tsangaya,gadau fulani mai unguwa tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8151165837749051,True
+05-10-08-007,"GADAU TSANGAYA, MAI UNGUWA TSANGAYA I",GADAU,ITAS/GADAU,Bauchi,kw:tsangaya,gadau tsangaya mai unguwa tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.940480273614346,True
+05-10-08-008,"GADAU TSANGAYA, MAI UNGUWA TSANGAYA II",GADAU,ITAS/GADAU,Bauchi,kw:tsangaya,gadau tsangaya mai unguwa tsangaya,Islamiyya / tsangaya,Islamiyya / tsangaya,0.940480273614346,True
+05-11-01-004,"HARDORI, \B\"" TSANGAYAR J.""","JAMA'ARE ""A""",JAMA'ARE,Bauchi,kw:tsangaya,hardori \b\ tsangayar j,Village / neighbourhood name,Village / neighbourhood name,0.7119605211217469,True
+05-11-02-013,TSANGAYAN FARIN GIDA ISLAMIYA SCHOOL,"JAMA'ARE ""B""",JAMA'ARE,Bauchi,kw:tsangaya,tsangayan farin gida islamiya school,Islamiyya / tsangaya,Islamiyya / tsangaya,0.8854677599262094,True
+05-11-02-014,TSANGAYAN GANDU,"JAMA'ARE ""B""",JAMA'ARE,Bauchi,kw:tsangaya,tsangayan gandu,Village / neighbourhood name,Village / neighbourhood name,0.29127769659833136,False
+05-11-04-006,"TSANGAYAR, TUDUN M. DAUDA","JAMA'ARE ""D""",JAMA'ARE,Bauchi,kw:tsangaya,tsangayar tudun m dauda,Village / neighbourhood name,Village / neighbourhood name,0.7448136526137298,True
+01-10-02-020,ARMY BARRACKS EBEM,EBEM OHAFIA,OHAFIA,Abia,kw:barracks,army barracks ebem,Police / barracks,Police / barracks,0.9726878949931669,True
+01-15-05-035,POLICE BARRACKS - CENTRAL POLICE/DOMESTIC,UMUAHIA URBAN I,UMUAHIA NORTH,Abia,kw:barracks,police barracks central police domestic,Police / barracks,Police / barracks,0.9936475117673098,True
+01-15-05-043,"POLICE BARRACKS, CENTRAL POLICE STATION",UMUAHIA URBAN I,UMUAHIA NORTH,Abia,kw:barracks,police barracks central police station,Police / barracks,Police / barracks,0.9980922540843156,True
+02-03-04-020,LUGGERE/GANGARASO/POLICE BARRACKS,GANYE II,GANYE,Adamawa,kw:barracks,luggere gangaraso police barracks,Police / barracks,Police / barracks,0.9886955990730077,True
+02-06-07-008,PWALAMWARLIYE/ POLICE BARRACKS,GUYUK,GUYUK,Adamawa,kw:barracks,pwalamwarliye police barracks,Police / barracks,Police / barracks,0.9602844588265288,True
+02-06-07-027,PWALAMWARLIYE POLICE BARRACKS II,GUYUK,GUYUK,Adamawa,kw:barracks,pwalamwarliye police barracks,Police / barracks,Police / barracks,0.9602844588265288,True
+02-06-07-028,PWALAMOLIYE POLICE BARRACKS FOOTBALL FIELD,GUYUK,GUYUK,Adamawa,kw:barracks,pwalamoliye police barracks football field,Police / barracks,Police / barracks,0.9693073933158669,True
+02-18-08-028,OPEN SPACE NEAR POLICE BARRACKS TAROWO,SONG GARI,SONG,Adamawa,kw:barracks,open space near police barracks tarowo,Police / barracks,Police / barracks,0.9664390521687724,True
+02-21-04-004,KOFAR JAURO NDUMGA/ AFTER ARMY BARRACKS,NAMTARI,YOLA SOUTH,Adamawa,kw:barracks,kofar jauro ndumga after army barracks,Police / barracks,Police / barracks,0.8781947817565053,True
+02-21-04-007,KOFAR JAURO RUMDE KILA/ AFTER ARMY BARRACKS,NAMTARI,YOLA SOUTH,Adamawa,kw:barracks,kofar jauro rumde kila after army barracks,Police / barracks,Police / barracks,0.8693994218738507,True
+02-21-04-009,MALKOHI PRI. SCH./ AFTER ARMY BARRACKS,NAMTARI,YOLA SOUTH,Adamawa,kw:barracks,malkohi primary school after army barracks,Police / barracks,Police / barracks,0.8909911596981382,True
+03-03-03-023,"VILLAGE HALL, IKOT EBIYAN ALONG BARRACKS ROAD BY DIVISIONAL LIBRARY.",URBAN 111,EKET,Akwa Ibom,kw:barracks,village hall ikot ebiyan along barracks road by divisional library,Police / barracks,Village / neighbourhood name,0.20924533475075055,False
+04-17-09-025,OPEN SPACE BESIDE LAUGHTER ARMY BARRACKS,INLAND TOWN VII,ONITSHA-NORTH,Anambra,kw:barracks,open space beside laughter army barracks,Police / barracks,Police / barracks,0.8937338624887253,True
+05-14-04-009,"POLICE BARRACKS, K/MOH. KAR KESO I",KUKADI/GUNDARI,MISAU,Bauchi,kw:barracks,police barracks k moh kar keso,Police / barracks,Police / barracks,0.9838432780377379,True
+05-14-04-010,"POLICE BARRACKS, K/MOH. KAR KESO II",KUKADI/GUNDARI,MISAU,Bauchi,kw:barracks,police barracks k moh kar keso,Police / barracks,Police / barracks,0.9838432780377379,True
+07-13-02-023,LESSEL CLOSE I - AFTER POLICE BARRACKS,ANKPA/WADATA,MAKURDI,Benue,kw:barracks,lessel close i after police barracks,Police / barracks,Police / barracks,0.9556690872725815,True
+07-13-02-024,LESSEL CLOSE II - AFTER POLICE BARRACKS,ANKPA/WADATA,MAKURDI,Benue,kw:barracks,lessel close ii after police barracks,Police / barracks,Police / barracks,0.9488008354616925,True
+07-13-09-036,72 BARRACKS JUNCTION,NORTH BANK I,MAKURDI,Benue,kw:barracks,72 barracks junction,Police / barracks,Police / barracks,0.8374125962632414,True
+07-14-06-001,NEAR ITO G - BARRACKS I,OBARIKE,OBI,Benue,kw:barracks,near ito g barracks,Police / barracks,Police / barracks,0.9303163646870081,True
+07-16-03-009,BARRACKS - PLAY GROUND,IBILLA,OJU,Benue,kw:barracks,barracks play ground,Police / barracks,Police / barracks,0.9033905440517014,True
+07-17-09-001,OPEN SPACE/ABAKPA BARRACKS,ONYAGEDE-EHAJE (ALLE),OHIMINI,Benue,kw:barracks,open space abakpa barracks,Police / barracks,Police / barracks,0.8635778657286985,True
+07-17-09-005,MARKET SQUARE/ABAKPA BARRACKS,ONYAGEDE-EHAJE (ALLE),OHIMINI,Benue,kw:barracks,market square abakpa barracks,Police / barracks,Police / barracks,0.7921164408248317,True
+07-19-09-035,BEHIND POLICE BARRACKS GRA OPEN SPACE,OTUKPO TOWN EAST,OTUKPO,Benue,kw:barracks,behind police barracks gra open space,Police / barracks,Police / barracks,0.9502646244193337,True
+07-19-12-001,"UGBOJU BARRACKS, OPEN SPACE",UGBOJU-ICHO,OTUKPO,Benue,kw:barracks,ugboju barracks open space,Police / barracks,Police / barracks,0.6948695814645524,True
+01-09-07-031,POLICE CHILDREN SCH UMUOBIAKWA,ALAUKWU OHANZE,OBINGWA,Abia,kw:police,police children school umuobiakwa,Police / barracks,Police / barracks,0.8684107736003596,True
+01-15-05-028,POLICE/DOMESTICS SCIENCE - DOMESTICS SCIENCE CENTRE,UMUAHIA URBAN I,UMUAHIA NORTH,Abia,kw:police,police domestics science domestics science centre,Police / barracks,Police / barracks,0.6238977425567156,True
+01-15-05-041,CENTRAL POLICE STATION,UMUAHIA URBAN I,UMUAHIA NORTH,Abia,kw:police,central police station,Police / barracks,Police / barracks,0.9566647813940106,True
+02-01-03-024,POLICE BARRACK,DEMSA,DEMSA,Adamawa,kw:police,police barrack,Police / barracks,Police / barracks,0.9943506427721802,True
+02-09-04-021,TING/OPP. POLICE STATION,LAMURDE,LAMURDE,Adamawa,kw:police,ting opp police station,Police / barracks,Police / barracks,0.9617461930268804,True
+02-12-06-003,HAYATU I OLD TOWNSHIP POLICE STATION,MAYO-BELWA,MAYO - BELWA,Adamawa,kw:police,hayatu i old township police station,Police / barracks,Police / barracks,0.9072970409466414,True
+02-12-06-027,HAYATU OLD TOWNSHIP POLICE STATION/YOUTH PLAZA,MAYO-BELWA,MAYO - BELWA,Adamawa,kw:police,hayatu old township police station youth plaza,Police / barracks,Police / barracks,0.8802861884750425,True
+02-14-05-043,POLICE BARRACK OPPOSITE WARE HOUSE,LOKUWA,MUBI NORTH,Adamawa,kw:police,police barrack opposite ware house,Police / barracks,Police / barracks,0.9079959220648679,True
+02-17-07-001,BOPALDA/ OPP. POLICE POST,KIRI,SHELLENG,Adamawa,kw:police,bopalda opp police post,Police / barracks,Police / barracks,0.8913747404451748,True
+02-20-04-011,NEW GOVT. HOUSE / NEAR POLICE POST I,GWADABAWA,YOLA NORTH,Adamawa,kw:police,new govt house near police post,Police / barracks,Police / barracks,0.8061415859014913,True
+02-20-04-012,NEW GOVT. HOUSE / NEAR POLICE POST II,GWADABAWA,YOLA NORTH,Adamawa,kw:police,new govt house near police post,Police / barracks,Police / barracks,0.8061415859014913,True
+02-20-05-041,BESIDE JAMBUTU POLICE STATION,JAMBUTU,YOLA NORTH,Adamawa,kw:police,beside jambutu police station,Police / barracks,Police / barracks,0.925487881200119,True
+02-20-09-037,POLICE OUTPOST NASSARAWO BORE HOLE,NASSARAWO,YOLA NORTH,Adamawa,kw:police,police outpost nassarawo bore hole,Police / barracks,Police / barracks,0.7889301203183403,True
+02-21-05-004,KOFAR CHIROMA/ NEAR POLICE STATION,NGURORE,YOLA SOUTH,Adamawa,kw:police,kofar chiroma near police station,Police / barracks,Police / barracks,0.9450059613313628,True
+02-21-06-013,KOFAR UMARU NGAUDERE/ NEAR DAMARE POLICE STATION,MAKAMA 'A',YOLA SOUTH,Adamawa,kw:police,kofar umaru ngaudere near damare police station,Police / barracks,Police / barracks,0.887157086715612,True
+02-21-06-029,DAMARE POLICE STATION,MAKAMA 'A',YOLA SOUTH,Adamawa,kw:police,damare police station,Police / barracks,Police / barracks,0.9563884258350541,True
+01-02-10-001,MOSQUE -SCHOOL OF HEALTH I,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque school of health,Mosque,Mosque,0.947993544103292,True
+01-02-10-002,MOSQUE -SCHOOL OF HEALTH II,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque school of health,Mosque,Mosque,0.947993544103292,True
+01-02-10-003,MOSQUE -SCHOOL OF HEALTH III,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque school of health,Mosque,Mosque,0.947993544103292,True
+01-02-10-004,MOSQUE -SCHOOL OF HEALTH IV,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque school of health,Mosque,Mosque,0.947993544103292,True
+01-02-10-005,MOSQUE -SCHOOL OF HEALTH V,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque school of health,Mosque,Mosque,0.947993544103292,True
+01-02-10-006,MOSQUE -SCHOOL OF HEALTH VI,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque school of health,Mosque,Mosque,0.947993544103292,True
+01-02-10-007,MOSQUE -SCHOOL OF HEALTH VII,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque school of health,Mosque,Mosque,0.947993544103292,True
+01-02-10-008,MOSQUE -MOSQUE.SCHOOL I,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque mosque school,Mosque,Mosque,0.9706575860136666,True
+01-02-10-009,MOSQUE -MOSQUE.SCHOOL II,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque mosque school,Mosque,Mosque,0.9706575860136666,True
+01-02-10-010,MOSQUE -MOSQUE.SCHOOL III,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque mosque school,Mosque,Mosque,0.9706575860136666,True
+01-02-10-011,MOSQUE -MOSQUE.SCHOOL IV,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque mosque school,Mosque,Mosque,0.9706575860136666,True
+01-02-10-012,MOSQUE EHI ROAD PRIM.SCHL I,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque ehi road primary schl,Mosque,Mosque,0.9509227116737771,True
+01-02-10-013,MOSQUE EHI ROAD PRIM.SCHL II,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque ehi road primary schl,Mosque,Mosque,0.9509227116737771,True
+01-02-10-014,MOSQUE EHI ROAD PRIM.SCHL III,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque ehi road primary schl,Mosque,Mosque,0.9509227116737771,True
+01-02-10-015,MOSQUE EHI ROAD PRIM.SCHL IV,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque ehi road primary schl,Mosque,Mosque,0.9509227116737771,True
+01-02-10-016,MOSQUE EHI ROAD PRIM.SCHL V,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque ehi road primary schl,Mosque,Mosque,0.9509227116737771,True
+01-02-10-017,MOSQUE EHI ROAD PRIM.SCHL VI,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque ehi road primary schl,Mosque,Mosque,0.9509227116737771,True
+01-02-10-018,MOSQUE EHI ROAD PRIM. SCHL VII,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque ehi road primary schl,Mosque,Mosque,0.9509227116737771,True
+01-02-10-019,MOSQUE EHI ROAD PRIM.SCHL VIII,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque ehi road primary schl,Mosque,Mosque,0.9509227116737771,True
+01-02-10-020,MOSQUE NNEWI YOUTH HALL I,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque nnewi youth hall,Mosque,Mosque,0.9021180433402699,True
+01-02-10-021,MOSQUE NNEWI YOUTH HALL II,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque nnewi youth hall,Mosque,Mosque,0.9021180433402699,True
+01-02-10-022,MOSQUE NNEWI YOUTH HALL III,MOSQUE,ABA SOUTH,Abia,kw:mosque,mosque nnewi youth hall,Mosque,Mosque,0.9021180433402699,True
+01-02-10-023,SCHOOL OF HEALTH VIII,MOSQUE,ABA SOUTH,Abia,kw:mosque,school of health,School,School,0.6314213196921561,True
+01-02-10-024,SCHOOL OF HEALTH IX,MOSQUE,ABA SOUTH,Abia,kw:mosque,school of health,School,School,0.6314213196921561,True
+20-34-06-008,ARAUTAKE MUSA BAKIN MASALACI,ROGOGO/CIDARI,ZANGO,Katsina,kw:masalaci,arautake musa bakin masalaci,Mosque,Mosque,0.9194085717301538,True
+26-06-04-016,MASALACIN MAI FITILA,MINNA CENTRAL,CHANCHAGA,Niger,kw:masalaci,masalacin mai fitila,Village / neighbourhood name,Village / neighbourhood name,0.6245808177417113,True
+26-06-09-038,BAKIN MASALACI PZ,SABON GARI,CHANCHAGA,Niger,kw:masalaci,bakin masalaci pz,Mosque,Mosque,0.9398100081263205,True
+33-07-02-006,"BAKIN MASALACI, MAKINA ALFARMA",ASARA AREWA,GWADABAWA,Sokoto,kw:masalaci,bakin masalaci makina alfarma,Mosque,Mosque,0.9152348068192956,True
+33-17-03-027,NEAR MASALACIN IZALA T/WADA,T/WADA 'A',SOKOTO SOUTH,Sokoto,kw:masalaci,near masalacin izala t wada,Village / neighbourhood name,Village / neighbourhood name,0.5445053508154107,True
+33-21-08-024,KANEN TURU MASALACI,DUNDAYE/GUMBURAWA,WAMAKKO,Sokoto,kw:masalaci,kanen turu masalaci,Mosque,Mosque,0.9055599463506866,True
+37-02-09-073,TUKURA ZUMUA OPP.MASALACI GWARI OPEN SPACE,KUBWA,BWARI,FCT,kw:masalaci,tukura zumua opp masalaci gwari open space,Mosque,Mosque,0.7956335543097752,True
+01-05-06-006,ABIA STATE UNIVERSITY ( AICE UMUDIKE),OBORO II,IKWUANO,Abia,kw:university,abia state university aice umudike,University / polytechnic / college,University / polytechnic / college,0.9176532914546076,True
+01-05-06-007,FEDERAL UNIVERSITY OF AGRIC. UMUDIKE I,OBORO II,IKWUANO,Abia,kw:university,federal university of agric umudike,University / polytechnic / college,University / polytechnic / college,0.9071214055857665,True
+01-05-06-008,FEDERAL UNIVERSITY OF AGRIC. UMUDIKE II,OBORO II,IKWUANO,Abia,kw:university,federal university of agric umudike,University / polytechnic / college,University / polytechnic / college,0.9071214055857665,True
+01-05-06-009,FEDERAL UNIVERSITY OF AGRIC. UMUDIKE III,OBORO II,IKWUANO,Abia,kw:university,federal university of agric umudike,University / polytechnic / college,University / polytechnic / college,0.9071214055857665,True
+01-05-06-015,"FEDERAL UNIVERSITY OF AGRIC,UMUDIKE IV",OBORO II,IKWUANO,Abia,kw:university,federal university of agric umudike,University / polytechnic / college,University / polytechnic / college,0.9071214055857665,True
+01-05-06-016,"FEDERAL UNIVERSITY OF AGRIC,UMUDIKE V",OBORO II,IKWUANO,Abia,kw:university,federal university of agric umudike,University / polytechnic / college,University / polytechnic / college,0.9071214055857665,True
+01-11-03-065,ABIA STATE UNIVERSITY SCHOOL I,AMASATOR,OSISIOMA,Abia,kw:university,abia state university school,University / polytechnic / college,University / polytechnic / college,0.9340735681790094,True
+01-11-03-066,ABIA STATE UNIVERSITY SCHOOL II,AMASATOR,OSISIOMA,Abia,kw:university,abia state university school,University / polytechnic / college,University / polytechnic / college,0.9340735681790094,True
+01-11-03-067,ABIA STATE UNIVERSITY SCHOOL III,AMASATOR,OSISIOMA,Abia,kw:university,abia state university school,University / polytechnic / college,University / polytechnic / college,0.9340735681790094,True
+01-11-03-068,ABIA STATE UNIVERSITY SCHOOL IV,AMASATOR,OSISIOMA,Abia,kw:university,abia state university school,University / polytechnic / college,University / polytechnic / college,0.9340735681790094,True
+01-11-03-069,ABIA STATE UNIVERSITY SCHOOL V,AMASATOR,OSISIOMA,Abia,kw:university,abia state university school,University / polytechnic / college,University / polytechnic / college,0.9340735681790094,True
+01-11-03-070,ABIA STATE UNIVERSITY SCHOOL VI,AMASATOR,OSISIOMA,Abia,kw:university,abia state university school,University / polytechnic / college,University / polytechnic / college,0.9340735681790094,True
+02-04-01-007,UNIVERSITY/ NEAR GIRLS HOSTEL,DAKRI,GIRE 1,Adamawa,kw:university,university near girls hostel,University / polytechnic / college,University / polytechnic / college,0.7697847371896968,True
+02-21-03-026,PPU ADAMAWA STATE UNIVERSITY SITE OPPOSITE DISPENSARY OPEA SPACE I,BOLE YOLDE PATE,YOLA SOUTH,Adamawa,kw:university,ppu adamawa state university site opposite dispensary opea space,University / polytechnic / college,University / polytechnic / college,0.7708248746569631,True
+02-21-03-027,PPU ADAMAWA STATE UNIVERSITY MUBI SITE OPPOSITE DISPENSARY OPEN SPACE II,BOLE YOLDE PATE,YOLA SOUTH,Adamawa,kw:university,ppu adamawa state university mubi site opposite dispensary open space,University / polytechnic / college,University / polytechnic / college,0.7529017601047308,True
+02-21-03-028,PPU ADAMAWA STATE UNIVERSITY MUBI SITE OPPOSITE DISPENSARY OPEN SPACE III,BOLE YOLDE PATE,YOLA SOUTH,Adamawa,kw:university,ppu adamawa state university mubi site opposite dispensary open space,University / polytechnic / college,University / polytechnic / college,0.7529017601047308,True
+02-21-03-029,PPU ADAMAWA STATE UNIVERSITY MUBI SITE OPP DISPENSARY OPEN IV,BOLE YOLDE PATE,YOLA SOUTH,Adamawa,kw:university,ppu adamawa state university mubi site opp dispensary open,University / polytechnic / college,University / polytechnic / college,0.7523002013452877,True
+03-26-05-020,"AKWAIBOM STATE UNIVERSITY, OBIO AKPA CAMPUS",NDOT/IKOT OKORO 111,ORUK ANAM,Akwa Ibom,kw:university,akwaibom state university obio akpa campus,University / polytechnic / college,University / polytechnic / college,0.8587633049682513,True
+03-31-04-018,"OPEN SPACE, NATIONAL OPEN UNIVERSITY OF NIGERIA(NOUN) UDOUDOMA AVENUE",ETOI 1,UYO,Akwa Ibom,kw:university,open space national open university of nigeria noun udoudoma avenue,University / polytechnic / college,University / polytechnic / college,0.7384549360013267,True
+03-31-07-041,"UNIVERSITY OF UYO, PERMANENT SITE. NWANIBA ROAD",OFFOT 11,UYO,Akwa Ibom,kw:university,university of uyo permanent site nwaniba road,University / polytechnic / college,University / polytechnic / college,0.7469323114570422,True
+03-31-11-027,OPEN SPACE COASTAL UNIVERSITY,OKU 11,UYO,Akwa Ibom,kw:university,open space coastal university,University / polytechnic / college,University / polytechnic / college,0.8537472533354813,True
+04-07-09-043,EZI ENECHI SQUARE II (OPEN SPACE BESIDE ST. PAULS UNIVERSITY),AWKA V,AWKA SOUTH,Anambra,kw:university,ezi enechi square ii open space beside street pauls university,University / polytechnic / college,Open space / square,0.39611580252152745,False
+02-20-05-039,JAMBUTU STATE POLYTECHNIC I,JAMBUTU,YOLA NORTH,Adamawa,kw:polytechnic,jambutu state polytechnic,University / polytechnic / college,University / polytechnic / college,0.8930345059963869,True
+02-20-05-040,JAMBUTU STATE POLYTECHNIC II,JAMBUTU,YOLA NORTH,Adamawa,kw:polytechnic,jambutu state polytechnic,University / polytechnic / college,University / polytechnic / college,0.8930345059963869,True
+03-05-11-020,"FEDERAL POLYTECHNIC, UKANA",UKANA WEST 11,ESSIEN UDIM,Akwa Ibom,kw:polytechnic,federal polytechnic ukana,University / polytechnic / college,University / polytechnic / college,0.931359490234384,True
+03-31-06-026,"SIT-OUT, IBOM METROPOLITAN POLYTECHNIC.",OFFOT 1,UYO,Akwa Ibom,kw:polytechnic,sit out ibom metropolitan polytechnic,University / polytechnic / college,University / polytechnic / college,0.9413005350930399,True
+03-31-11-022,UYO CITY POLYTECHNIC,OKU 11,UYO,Akwa Ibom,kw:polytechnic,uyo city polytechnic,University / polytechnic / college,University / polytechnic / college,0.9248127427219783,True
+04-06-11-020,ANAMBRA STATE POLYTECHNICS,MGBAKWU I (ANEZIKE),AWKA NORTH,Anambra,kw:polytechnic,anambra state polytechnics,Village / neighbourhood name,University / polytechnic / college,0.586828081475893,True
+05-02-11-044,"OPPOSITE FEDERAL POLYTECHNIC STAFF SCHOOL,OPPOSITE FEDERAL POLYTECHNIC STAFF SCHOOL",DAN'IYA HARDO,BAUCHI,Bauchi,kw:polytechnic,opposite federal polytechnic staff school opposite federal polytechnic staff school,University / polytechnic / college,University / polytechnic / college,0.907057612128051,True
+09-11-03-056,NOGAK POLYTECHNIC GATE,IKOM URBAN I,IKOM,Cross River,kw:polytechnic,nogak polytechnic gate,University / polytechnic / college,University / polytechnic / college,0.8987169701303005,True
+10-06-07-027,"OPEN SPACE, DELTA STATE POLYTECHNIC MAIN GATE OTEFE OGHARA",OGHARA I,ETHIOPE WEST,Delta,kw:polytechnic,open space delta state polytechnic main gate otefe oghara,University / polytechnic / college,University / polytechnic / college,0.8333110980842142,True
+10-23-06-020,"PROPOSED POLYTECHNIC SITE, ABIGBERODO",KOKO II,WARRI NORTH,Delta,kw:polytechnic,proposed polytechnic site abigberodo,University / polytechnic / college,University / polytechnic / college,0.9072891839204317,True
+12-09-03-011,OPEN SPACE -ALH GIMBA BY SHARP CORNER POLYTECHNIC RD,AUCHI II,ETSAKO WEST,Edo,kw:polytechnic,open space alh gimba by sharp corner polytechnic road,University / polytechnic / college,University / polytechnic / college,0.7698357055694103,True
+12-09-03-019,OPEN SPACE -FED POLYTECHNIC HOSTEL G -,AUCHI II,ETSAKO WEST,Edo,kw:polytechnic,open space fed polytechnic hostel g,University / polytechnic / college,University / polytechnic / college,0.9021559987224614,True
+12-11-02-001,OGISO - SHAKA POLYTECHNIC I,OREGBENI,IKPOBA/OKHA,Edo,kw:polytechnic,ogiso shaka polytechnic,University / polytechnic / college,University / polytechnic / college,0.9144215971404693,True
+12-11-02-002,OGISO - SHAKA POLYTECHNIC II,OREGBENI,IKPOBA/OKHA,Edo,kw:polytechnic,ogiso shaka polytechnic,University / polytechnic / college,University / polytechnic / college,0.9144215971404693,True
+12-11-02-003,OGISO - SHAKA POLYTECHNIC III,OREGBENI,IKPOBA/OKHA,Edo,kw:polytechnic,ogiso shaka polytechnic,University / polytechnic / college,University / polytechnic / college,0.9144215971404693,True
+12-11-02-004,OGISO - SHAKA POLYTECHNIC IV,OREGBENI,IKPOBA/OKHA,Edo,kw:polytechnic,ogiso shaka polytechnic,University / polytechnic / college,University / polytechnic / college,0.9144215971404693,True
+12-11-03-044,"OPEN SPACE,BY LIGHTHOUSE POLYTECHNIC",OGBESON,IKPOBA/OKHA,Edo,kw:polytechnic,open space by lighthouse polytechnic,University / polytechnic / college,University / polytechnic / college,0.8132395796024412,True
+12-15-07-014,"OPEN SPACE BY EDO STATE POLYTECHNIC, USEN",USEN,OVIA SOUTH WEST,Edo,kw:polytechnic,open space by edo state polytechnic usen,University / polytechnic / college,University / polytechnic / college,0.8974500520300219,True
+12-15-07-015,HEALTH CENTER (USEN POLYTECHNIC),USEN,OVIA SOUTH WEST,Edo,kw:polytechnic,health center usen polytechnic,University / polytechnic / college,University / polytechnic / college,0.8433992470072017,True
+16-27-07-045,FED. POLYTECHNIC NEKEDE,NEKEDE,OWERRI WEST (UMUGUMA),Imo,kw:polytechnic,fed polytechnic nekede,University / polytechnic / college,University / polytechnic / college,0.9452293599906741,True
+21-06-02-032,WAZIRI UMARU FEDERAL POLYTECHNIC CST BIRNIN KEBBI,NASSARAWA II,BIRNIN KEBBI,Kebbi,kw:polytechnic,waziri umaru federal polytechnic cst birnin kebbi,University / polytechnic / college,University / polytechnic / college,0.8615416282797798,True
+22-12-05-022,"KOGI STATE POLYTECHNIC STAFF SCHOOL, BY STAFF QUARTERS, OPEN SPACE",LOKOJA - E,LOKOJA,Kogi,kw:polytechnic,kogi state polytechnic staff school by staff quarters open space,University / polytechnic / college,University / polytechnic / college,0.8097700742922311,True
+25-04-11-102,ALI-HIKIMA POLYTECHNIC MARARABA,KARU,KARU,Nasarawa,kw:polytechnic,ali hikima polytechnic mararaba,University / polytechnic / college,University / polytechnic / college,0.7652508512354826,True
+25-09-07-014,FED. POLYTECHNIC STAFF SCH.,NASARAWA NORTH,NASARAWA,Nasarawa,kw:polytechnic,fed polytechnic staff school,University / polytechnic / college,University / polytechnic / college,0.9243551883859199,True
+01-01-04-016,POPE JOHN PAUL COLLEGE-SCHOOL PREMISES I,OSUSU II,ABA NORTH,Abia,kw:college,pope john paul college school premises,University / polytechnic / college,University / polytechnic / college,0.8321831422175842,True
+01-01-04-017,POPE JOHN PAUL COLLEGE-SCHOOL PREMISES II,OSUSU II,ABA NORTH,Abia,kw:college,pope john paul college school premises,University / polytechnic / college,University / polytechnic / college,0.8321831422175842,True
+01-01-04-018,POPE JOHN PAUL COLLEGE-SCHOOL PREMISES III,OSUSU II,ABA NORTH,Abia,kw:college,pope john paul college school premises,University / polytechnic / college,University / polytechnic / college,0.8321831422175842,True
+01-01-05-007,SACRED HEART COLLEGE-SCHOOL PREMISES I,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-05-008,SACRED HEART COLLEGE-SCHOOL PREMISES II,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-05-009,SACRED HEART COLLEGE-SCHOOL PREMISES III,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-05-010,SACRED HEART COLLEGE-SCHOOL PREMISES IV,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-05-011,SACRED HEART COLLEGE-SCHOOL PREMISES V,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-05-021,SACRED HEART COLLEGE VI,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:college,sacred heart college,University / polytechnic / college,University / polytechnic / college,0.9508879442214296,True
+01-01-05-022,SACRED HEART COLLEGE VII,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:college,sacred heart college,University / polytechnic / college,University / polytechnic / college,0.9508879442214296,True
+01-01-05-023,SACRED HEART COLLEGE VIII,ST.EUGENES BY OKIGWE RD.,ABA NORTH,Abia,kw:college,sacred heart college,University / polytechnic / college,University / polytechnic / college,0.9508879442214296,True
+01-01-09-044,SACRED HEART COLLEGE-SCHOOL PREMISES I,ARIARIA MARKET,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-09-045,SACRED HEART COLLEGE-SCHOOL PREMISES II,ARIARIA MARKET,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-09-046,SACRED HEART COLLEGE-SCHOOL PREMISES III,ARIARIA MARKET,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-09-047,SACRED HEART COLLEGE-SCHOOL PREMISES IV,ARIARIA MARKET,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-09-048,SACRED HEART COLLEGE-SCHOOL PREMISES V,ARIARIA MARKET,ABA NORTH,Abia,kw:college,sacred heart college school premises,University / polytechnic / college,University / polytechnic / college,0.9436155401893982,True
+01-01-09-083,SACRED HEART COLLEGE PREMISES VI,ARIARIA MARKET,ABA NORTH,Abia,kw:college,sacred heart college premises,University / polytechnic / college,University / polytechnic / college,0.9399284602129349,True
+01-02-01-029,EZIUKWU-MAINLAND COLLEGE I,EZIUKWU,ABA SOUTH,Abia,kw:college,eziukwu mainland college,University / polytechnic / college,University / polytechnic / college,0.8185772496160952,True
+01-02-01-030,EZIUKWU-MAINLAND COLLEGE II,EZIUKWU,ABA SOUTH,Abia,kw:college,eziukwu mainland college,University / polytechnic / college,University / polytechnic / college,0.8185772496160952,True
+01-02-01-031,EZIUKWU-MAINLAND COLLEGE III,EZIUKWU,ABA SOUTH,Abia,kw:college,eziukwu mainland college,University / polytechnic / college,University / polytechnic / college,0.8185772496160952,True
+01-02-04-027,NGWA-UGO COMMERCIAL COLLEGE I,NGWA,ABA SOUTH,Abia,kw:college,ngwa ugo commercial college,University / polytechnic / college,University / polytechnic / college,0.8093285722653789,True
+01-02-04-028,NGWA-UGO COMMERCIAL COLLEGE II,NGWA,ABA SOUTH,Abia,kw:college,ngwa ugo commercial college,University / polytechnic / college,University / polytechnic / college,0.8093285722653789,True
+01-02-04-029,NGWA-UGO COMMERCIAL COLLEGE III,NGWA,ABA SOUTH,Abia,kw:college,ngwa ugo commercial college,University / polytechnic / college,University / polytechnic / college,0.8093285722653789,True
+01-02-04-035,NGWA-HOLY CROSS COLLEGE,NGWA,ABA SOUTH,Abia,kw:college,ngwa holy cross college,University / polytechnic / college,University / polytechnic / college,0.8523722791591936,True
+02-01-04-007,MBUNGUDO/ OPEN SPACE,DILLI,DEMSA,Adamawa,kw:open space,mbungudo open space,Open space / square,Open space / square,0.8249899642709672,True
+02-01-07-001,BUNZAL/ OPEN SPACE NEAR K/JAURO,GWAMBA,DEMSA,Adamawa,kw:open space,bunzal open space near k jauro,Open space / square,Open space / square,0.8079858398625581,True
+02-01-08-003,BALI TANSHI/ OPEN SPACE NEAR K/JAURO,KPASHAM,DEMSA,Adamawa,kw:open space,bali tanshi open space near k jauro,Open space / square,Open space / square,0.7773165417577399,True
+02-02-04-034,OPEN SPACE NEAR DISTRICT HEAD OFFICE,GURIN,FUFORE,Adamawa,kw:open space,open space near district head office,Open space / square,Open space / square,0.5808279015328407,True
+02-03-01-013,JATAU I JATAU PRI. SCH I YALAKI OPEN SPACE NEAR MKT,BAKARI GUSO,GANYE,Adamawa,kw:open space,jatau i jatau primary school i yalaki open space near market,Market,Market,0.8281087250210291,True
+02-03-02-010,NALOMI/G.MASO/OPEN SPACE OPP.MTN MAST,GAMU,GANYE,Adamawa,kw:open space,nalomi g maso open space opp mtn mast,Open space / square,Open space / square,0.6438972035800229,True
+02-03-03-016,YALAKI I OPEN SPACE BEHIND HIGH COURT,GANYE I,GANYE,Adamawa,kw:open space,yalaki i open space behind high court,Hall / palace / court,Hall / palace / court,0.5304856400978588,True
+02-03-03-024,MAIDUGURI I OPEN SPACE ALONG FGC ROAD GANYE,GANYE I,GANYE,Adamawa,kw:open space,maiduguri i open space along fgc road ganye,Open space / square,Open space / square,0.7874062114866245,True
+02-03-03-025,OLD MARKET III/ UNGUWAN BARDE I OPEN SPACE ALONG AREA COURT RD,GANYE I,GANYE,Adamawa,kw:open space,old market iii unguwan barde i open space along area court road,Market,Market,0.8047661131766443,True
+02-03-03-027,UNG HAUSAWA I K. SHEHU OPEN SPACE NEAR BORE HOLE,GANYE I,GANYE,Adamawa,kw:open space,unguwa hausawa i k shehu open space near bore hole,Open space / square,Open space / square,0.6117194956961631,True
+02-03-03-033,NIPOST OFFICE I OPEN SPACE OPPOSITE NIPOST OFFICE NEAR BORE HOLE,GANYE I,GANYE,Adamawa,kw:open space,nipost office i open space opposite nipost office near bore hole,Open space / square,Open space / square,0.672506368992305,True
+02-03-04-017,WUKARI/OPEN SPACE BEHIND,GANYE II,GANYE,Adamawa,kw:open space,wukari open space behind,Open space / square,Open space / square,0.7025138709053641,True
+02-03-04-025,NEW MOTOR PARK GANYE/OPEN SPACE,GANYE II,GANYE,Adamawa,kw:open space,new motor park ganye open space,Open space / square,Open space / square,0.719431080796868,True
+02-03-04-026,MIN OF WORKS GANYE/BUNWAGAL OPEN SPACE I,GANYE II,GANYE,Adamawa,kw:open space,min of works ganye bunwagal open space,Open space / square,Open space / square,0.7195152249070947,True
+02-03-05-018,SANGUDING I GUDING OPEN SPACE,GURUM,GANYE,Adamawa,kw:open space,sanguding i guding open space,Open space / square,Open space / square,0.7914757595191972,True
+02-03-05-019,SANVAN I SANBISI OPEN SPACE,GURUM,GANYE,Adamawa,kw:open space,sanvan i sanbisi open space,Open space / square,Open space / square,0.8085306099154763,True
+02-03-06-009,BARI GAJERE/ BARI PRIM.SCH. /BARI GIWA OPEN SPACE,JAGGU,GANYE,Adamawa,kw:open space,bari gajere bari primary school bari giwa open space,School,School,0.5516108029772457,True
+02-03-07-017,SANGASSUMI I K JIMMILA OPEN SPACE K JIMILLA,SANGASUMI,GANYE,Adamawa,kw:open space,sangassumi i k jimmila open space k jimilla,Open space / square,Open space / square,0.7959218490643748,True
+02-03-07-020,NEW MKT/OPEN SPACE BEHIND NTA,SANGASUMI,GANYE,Adamawa,kw:open space,new market open space behind nta,Market,Market,0.4816427297126041,True
+02-03-08-017,SUGU/VIEWING CENTRE/OPEN SPACE NEAR BORE HOLE,SUGU,GANYE,Adamawa,kw:open space,sugu viewing centre open space near bore hole,Open space / square,Open space / square,0.7345676932572849,True
+02-03-08-020,GSSS SUGU/OPEN SPACE KAMEN NEAR BORE-HOLE,SUGU,GANYE,Adamawa,kw:open space,gsss sugu open space kamen near bore hole,Open space / square,Open space / square,0.7272589923576224,True
+02-03-09-017,GANGMUNONI II/GANGRANAN OPEN SPACE,TIMDORE,GANYE,Adamawa,kw:open space,gangmunoni ii gangranan open space,Open space / square,Open space / square,0.7910489558807721,True
+02-03-09-019,DABORA DOGO/SANDASI NI OPEN SPACE,TIMDORE,GANYE,Adamawa,kw:open space,dabora dogo sandasi ni open space,Open space / square,Open space / square,0.7581130011469085,True
+02-03-09-022,DAJAN DAGUNI/DAGUNI OPEN SPACE,TIMDORE,GANYE,Adamawa,kw:open space,dajan daguni daguni open space,Open space / square,Open space / square,0.797889882063899,True
+01-01-07-025,UGWUEZI SQUARE I,OLD ABA GRA,ABA NORTH,Abia,kw:square,ugwuezi square,Open space / square,Open space / square,0.9098070758320993,True
+01-01-07-026,UGWUEZI SQUARE II,OLD ABA GRA,ABA NORTH,Abia,kw:square,ugwuezi square,Open space / square,Open space / square,0.9098070758320993,True
+01-01-07-027,UGWUEZI SQUARE III,OLD ABA GRA,ABA NORTH,Abia,kw:square,ugwuezi square,Open space / square,Open space / square,0.9098070758320993,True
+01-01-07-028,UGWUEZI SQUARE IV,OLD ABA GRA,ABA NORTH,Abia,kw:square,ugwuezi square,Open space / square,Open space / square,0.9098070758320993,True
+01-01-07-029,UGWUEZI SQUARE V,OLD ABA GRA,ABA NORTH,Abia,kw:square,ugwuezi square,Open space / square,Open space / square,0.9098070758320993,True
+01-01-07-030,AMA NWAIGWE SQUARE I,OLD ABA GRA,ABA NORTH,Abia,kw:square,ama nwaigwe square,Open space / square,Open space / square,0.9036582389223105,True
+01-01-07-031,AMA NWAIGWE SQUARE II,OLD ABA GRA,ABA NORTH,Abia,kw:square,ama nwaigwe square,Open space / square,Open space / square,0.9036582389223105,True
+01-01-07-032,AMA NWAIGWE SQUARE III,OLD ABA GRA,ABA NORTH,Abia,kw:square,ama nwaigwe square,Open space / square,Open space / square,0.9036582389223105,True
+01-01-07-033,AMA NWAIGWE SQUARE IV,OLD ABA GRA,ABA NORTH,Abia,kw:square,ama nwaigwe square,Open space / square,Open space / square,0.9036582389223105,True
+01-01-07-034,AMA NWAIGWE SQUARE V,OLD ABA GRA,ABA NORTH,Abia,kw:square,ama nwaigwe square,Open space / square,Open space / square,0.9036582389223105,True
+01-01-08-025,EGBELU VILLAGE SQUARE - VILLAGE SQUARE,UMUOLA,ABA NORTH,Abia,kw:square,egbelu village square village square,Open space / square,Open space / square,0.8718971824772395,True
+01-01-08-032,UMUOLA VILLAGE SQUARE I,UMUOLA,ABA NORTH,Abia,kw:square,umuola village square,Open space / square,Open space / square,0.906368543423297,True
+01-01-08-037,UDOGU UMUOLA SQUARE I,UMUOLA,ABA NORTH,Abia,kw:square,udogu umuola square,Open space / square,Open space / square,0.9264829044090285,True
+01-01-08-038,UDOGU UMUOLA SQUARE II,UMUOLA,ABA NORTH,Abia,kw:square,udogu umuola square,Open space / square,Open space / square,0.9264829044090285,True
+01-01-08-039,UDOGU UMUOLA SQUARE III,UMUOLA,ABA NORTH,Abia,kw:square,udogu umuola square,Open space / square,Open space / square,0.9264829044090285,True
+01-01-08-040,UDOGU UMUOLA SQUARE IV,UMUOLA,ABA NORTH,Abia,kw:square,udogu umuola square,Open space / square,Open space / square,0.9264829044090285,True
+01-01-08-041,UDOGU UMUOLA SQUARE V,UMUOLA,ABA NORTH,Abia,kw:square,udogu umuola square,Open space / square,Open space / square,0.9264829044090285,True
+01-01-08-042,UDOGU VILLAGE SQUARE VI,UMUOLA,ABA NORTH,Abia,kw:square,udogu village square,Open space / square,Open space / square,0.9020525879646822,True
+01-01-08-043,UDOGU UMUOLA SQUARE VII,UMUOLA,ABA NORTH,Abia,kw:square,udogu umuola square,Open space / square,Open space / square,0.9264829044090285,True
+01-03-01-002,ATAN ABAM II/ MKT.SQUARE ATAN ABAM,OVUKWU,AROCHUKWU,Abia,kw:square,atan abam ii market square atan abam,Market,Market,0.8746640620131846,True
+01-03-01-013,ATAN ABAM MARKET SQUARE,OVUKWU,AROCHUKWU,Abia,kw:square,atan abam market square,Market,Market,0.9348948111693899,True
+01-03-01-015,NDI OJI ABAM VILLAGE SQUARE,OVUKWU,AROCHUKWU,Abia,kw:square,ndi oji abam village square,Open space / square,Open space / square,0.8033365992765031,True
+01-03-02-014,IDIMA BEACH ONUASU/MKT.SQUARE ONUASU,OHAEKE,AROCHUKWU,Abia,kw:square,idima beach onuasu market square onuasu,Market,Market,0.8984297154740767,True
+01-03-04-007,NKPURANKPU(NDI EBE II) NKPURANKPU VILLAGE SQUARE.,OHAFOR II,AROCHUKWU,Abia,kw:square,nkpurankpu ndi ebe ii nkpurankpu village square,Open space / square,Open space / square,0.8461719696190853,True
+01-07-01-007,OWERRINTA/ UMUOGBU JUNCTION I.,AMAISE / AMAISE ANABA,ISIALA NGWA SOUTH,Abia,kw:junction,owerrinta umuogbu junction,Open space / square,Open space / square,0.8658960765528301,True
+01-07-01-013,UGBA JUNCTION - UGBA JUNCTION,AMAISE / AMAISE ANABA,ISIALA NGWA SOUTH,Abia,kw:junction,ugba junction ugba junction,Open space / square,Open space / square,0.8984991710993102,True
+01-07-01-014,OWERRINTA/ UMUOGBU JUNCTION II.,AMAISE / AMAISE ANABA,ISIALA NGWA SOUTH,Abia,kw:junction,owerrinta umuogbu junction,Open space / square,Open space / square,0.8658960765528301,True
+01-07-07-018,OMOBA RAILWAY CROSSING JUNCTION,OMOBA,ISIALA NGWA SOUTH,Abia,kw:junction,omoba railway crossing junction,Open space / square,Open space / square,0.7659188190323164,True
+01-10-02-014,UZO-OFURU - OKPU NKURU ROAD JUNCTION,EBEM OHAFIA,OHAFIA,Abia,kw:junction,uzo ofuru okpu nkuru road junction,Open space / square,Open space / square,0.8570778555978745,True
+01-10-02-017,IGBOROEZE BY ENGR LANCE JUNCTION,EBEM OHAFIA,OHAFIA,Abia,kw:junction,igboroeze by engr lance junction,Open space / square,Open space / square,0.7949023133880811,True
+01-15-03-047,IYI LODU/AGBAMA ROAD JUNCTION,NDUME,UMUAHIA NORTH,Abia,kw:junction,iyi lodu agbama road junction,Open space / square,Open space / square,0.8830339366164963,True
+01-15-06-026,BRITARCH SCHOOL JUNCTION I,UMUAHIA URBAN II,UMUAHIA NORTH,Abia,kw:junction,britarch school junction,School,School,0.5911048693126475,True
+01-15-06-027,BRITARCH SCHOOL JUNCTION II,UMUAHIA URBAN II,UMUAHIA NORTH,Abia,kw:junction,britarch school junction,School,School,0.5911048693126475,True
+01-15-06-029,UWALAKA STREET BY CALABAR ROAD JUNCTION I,UMUAHIA URBAN II,UMUAHIA NORTH,Abia,kw:junction,uwalaka street by calabar road junction,Open space / square,Open space / square,0.700659899886353,True
+01-15-06-030,UWALAKA STREET BY CALABAR ROAD JUNCTION II,UMUAHIA URBAN II,UMUAHIA NORTH,Abia,kw:junction,uwalaka street by calabar road junction,Open space / square,Open space / square,0.700659899886353,True
+01-16-04-022,KENVILLE JUNCTION AGBAMA BY OLOKORO ROAD,AHIAUKWU I,UMUAHIA SOUTH,Abia,kw:junction,kenville junction agbama by olokoro road,Open space / square,Open space / square,0.8169962281553331,True
+02-03-07-005,SANGASSUMI/ YELWA RD. JUNCTION,SANGASUMI,GANYE,Adamawa,kw:junction,sangassumi yelwa road junction,Open space / square,Open space / square,0.8828895374436375,True
+02-14-05-022,JUNCTION WURO GUDE NEAR ALH BUBA,LOKUWA,MUBI NORTH,Adamawa,kw:junction,junction wuro gude near alh buba,Open space / square,Open space / square,0.7365241802861601,True
+02-14-09-042,MTN MAST JUNCTION BY KOFAR JIBRILLA,SABON LAYI,MUBI NORTH,Adamawa,kw:junction,mtn mast junction by kofar jibrilla,Gate / kofar,Gate / kofar,0.7360426021091728,True
+02-15-09-025,MUNDANG JUNCTION/ AHMADU BELLO WAY OPPOSITE AGRIC WORKSHOP,NASSARAWO,MUBI SOUTH,Adamawa,kw:junction,mundang junction ahmadu bello way opposite agric workshop,Open space / square,Open space / square,0.7266871277964464,True
+02-15-09-026,GINDIN BORE HOLE T JUNCTION GELLA ROAD,NASSARAWO,MUBI SOUTH,Adamawa,kw:junction,gindin bore hole t junction gella road,Open space / square,Open space / square,0.7806946282266307,True
+02-20-01-030,TAFIDA ROAD JUNCTION,ALKALAWA,YOLA NORTH,Adamawa,kw:junction,tafida road junction,Open space / square,Open space / square,0.9007811766763483,True
+02-20-06-056,DURAGI HOTEL JUNCTION (OPEN SPACE),KAREWA,YOLA NORTH,Adamawa,kw:junction,duragi hotel junction open space,Open space / square,Open space / square,0.9681339685197905,True
+02-20-07-021,KOFAR MAMMAN INDIA JUNCTION,LIMAWA,YOLA NORTH,Adamawa,kw:junction,kofar mamman india junction,Gate / kofar,Gate / kofar,0.8328442287297193,True
+02-21-09-001,KOFAR AHMADU DANBURAM/ OFF SOKOTO ST. JUNCTION BY THE LEFT,MBAMOI,YOLA SOUTH,Adamawa,kw:junction,kofar ahmadu danburam off sokoto street junction by the left,Gate / kofar,Gate / kofar,0.7194521346157531,True
+02-21-10-004,HAMMAWA PRI. SCH./ MADAKI JUNCTION YOLA. IV,TOUNGO,YOLA SOUTH,Adamawa,kw:junction,hammawa primary school madaki junction yola,School,School,0.7197982665795385,True
+01-06-10-001,IGBERE QUARTERS - NBAWSI C/S (FAITH TERBANACLE),MBAWSI / UMUOMAINTA,ISIALA NGWA NORTH,Abia,kw:quarters,igbere quarters nbawsi c s faith terbanacle,Compound / house / quarters,Compound / house / quarters,0.9164832417065558,True
+01-06-10-002,IGBERE QUARTERS - HANDICRAFT CENTRE,MBAWSI / UMUOMAINTA,ISIALA NGWA NORTH,Abia,kw:quarters,igbere quarters handicraft centre,Compound / house / quarters,Compound / house / quarters,0.6530613539427388,True
+01-10-11-017,OBICHIE NEW LAYOUT II - OBICHIE QUARTERS,NDI AGBO NKPORO,OHAFIA,Abia,kw:quarters,obichie new layout ii obichie quarters,Compound / house / quarters,Compound / house / quarters,0.8379258639704323,True
+02-03-03-020,SABON LAYI / INFRONT OF PRISON I BEHIND PRISON STAFF QUARTERS,GANYE I,GANYE,Adamawa,kw:quarters,sabon layi infront of prison i behind prison staff quarters,Compound / house / quarters,Compound / house / quarters,0.7556225762527822,True
+02-06-07-018,LOCAL GOVERNMENT LEGISLATIVE QUARTERS CHAKAWO,GUYUK,GUYUK,Adamawa,kw:quarters,local government legislative quarters chakawo,Compound / house / quarters,Compound / house / quarters,0.8755106388100193,True
+02-07-10-003,MBUVU/ EUROPEAN QUARTERS,SHANGUI,HONG,Adamawa,kw:quarters,mbuvu european quarters,Compound / house / quarters,Compound / house / quarters,0.9550344291008305,True
+02-15-09-033,PHC CLINIC OLD NYSC QUARTERS/WURO BULUDE,NASSARAWO,MUBI SOUTH,Adamawa,kw:quarters,primary health centre clinic old nysc quarters wuro bulude,Hospital / health centre,Hospital / health centre,0.8472359932958469,True
+02-16-09-003,G.R.A./ G.R.A QUARTERS,SABON PEGI,NUMAN,Adamawa,kw:quarters,g r a g r a quarters,Compound / house / quarters,Compound / house / quarters,0.9584155260247048,True
+02-16-09-015,G.R.A QUARTERS I,SABON PEGI,NUMAN,Adamawa,kw:quarters,g r a quarters,Compound / house / quarters,Compound / house / quarters,0.9697082241723721,True
+02-20-06-044,AIRFORCE OFFICER'S QUARTERS KAREWA (FAAN),KAREWA,YOLA NORTH,Adamawa,kw:quarters,airforce officer s quarters karewa faan,Compound / house / quarters,Compound / house / quarters,0.9193400443874812,True
+02-20-06-051,GDSS ARMY STAFF QUARTERS IV,KAREWA,YOLA NORTH,Adamawa,kw:quarters,gdss army staff quarters,Police / barracks,Police / barracks,0.8842598762792575,True
+02-20-06-052,GDSS ARMY STAFF QUARTERS V,KAREWA,YOLA NORTH,Adamawa,kw:quarters,gdss army staff quarters,Police / barracks,Police / barracks,0.8842598762792575,True
+02-20-06-053,GDSS ARMY STAFF QUARTERS VI,KAREWA,YOLA NORTH,Adamawa,kw:quarters,gdss army staff quarters,Police / barracks,Police / barracks,0.8842598762792575,True
+02-20-06-054,GDSS ARMY STAFF QUARTERS VII,KAREWA,YOLA NORTH,Adamawa,kw:quarters,gdss army staff quarters,Police / barracks,Police / barracks,0.8842598762792575,True
+02-20-06-055,GDSS ARMY STAFF QUARTERS VIII,KAREWA,YOLA NORTH,Adamawa,kw:quarters,gdss army staff quarters,Police / barracks,Police / barracks,0.8842598762792575,True
