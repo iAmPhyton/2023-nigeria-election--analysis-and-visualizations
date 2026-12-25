@@ -17,41 +17,41 @@ def parse_tables(html_path):
             out.append(pd.DataFrame(rows[1:], columns=rows[0]))
     return out
 
-# 1. Voter register growth (2023 -> 2026)
+#Voter register growth (2023 -> 2026)
 vrg = parse_tables("data_raw/mundx/voter_register_growth.html")
 print(f"voter_register_growth tables: {len(vrg)}")
-for i, df in enumerate(vrg):
-    print(f"  [{i}] shape={df.shape}, cols={list(df.columns)}")
-    df.to_csv(f"data_clean/voter_register_growth_t{i}.csv", index=False)
+for i, ndc in enumerate(vrg):
+    print(f"  [{i}] shape={ndc.shape}, cols={list(ndc.columns)}")
+    ndc.to_csv(f"data_clean/voter_register_growth_t{i}.csv", index=False)
 
-# 2. Vote spread (Pareto / Lorenz)
+#Vote spread (Pareto / Lorenz)
 vs = parse_tables("data_raw/mundx/vote_spread.html")
 print(f"vote_spread tables: {len(vs)}")
-for i, df in enumerate(vs):
-    print(f"  [{i}] shape={df.shape}")
-    print(df.to_string(index=False))
-    df.to_csv(f"data_clean/vote_spread_t{i}.csv", index=False)
+for i, ndc in enumerate(vs):
+    print(f"  [{i}] shape={ndc.shape}")
+    print(ndc.to_string(index=False))
+    ndc.to_csv(f"data_clean/vote_spread_t{i}.csv", index=False)
 
-# 3. One-party PUs
+#One-party PUs
 op = parse_tables("data_raw/mundx/one_party.html")
 print(f"\none_party tables: {len(op)}")
-for i, df in enumerate(op):
-    print(f"  [{i}] shape={df.shape}")
-    print(df.to_string(index=False))
-    df.to_csv(f"data_clean/one_party_t{i}.csv", index=False)
+for i, ndc in enumerate(op):
+    print(f"  [{i}] shape={ndc.shape}")
+    print(ndc.to_string(index=False))
+    ndc.to_csv(f"data_clean/one_party_t{i}.csv", index=False)
 
-# 4. Polling place (venue types)
+#Polling place (venue types)
 pp = parse_tables("data_raw/mundx/polling_place.html")
 print(f"\npolling_place tables: {len(pp)}")
-for i, df in enumerate(pp):
-    print(f"  [{i}] shape={df.shape}")
-    print(df.to_string(index=False))
-    df.to_csv(f"data_clean/polling_place_t{i}.csv", index=False)
+for i, ndc in enumerate(pp):
+    print(f"  [{i}] shape={ndc.shape}")
+    print(ndc.to_string(index=False))
+    ndc.to_csv(f"data_clean/polling_place_t{i}.csv", index=False)
 
-# 5. Urban / Rural
+#Urban / Rural
 ur = parse_tables("data_raw/mundx/urban_rural.html")
 print(f"\nurban_rural tables: {len(ur)}")
-for i, df in enumerate(ur):
-    print(f"  [{i}] shape={df.shape}")
-    print(df.to_string(index=False))
-    df.to_csv(f"data_clean/urban_rural_t{i}.csv", index=False)
+for i, ndc in enumerate(ur):
+    print(f"  [{i}] shape={ndc.shape}")
+    print(ndc.to_string(index=False))
+    ndc.to_csv(f"data_clean/urban_rural_t{i}.csv", index=False) 
