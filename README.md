@@ -1,4 +1,4 @@
-# Nigeria Election Data Visualizations (NDC)
+# Nigeria Election Data Analysis and Visualizations (NDC)
 
 An interactive Python data science project visualizing Nigeria's electoral landscape—covering all 36 states, the FCT, 774 LGAs, and 8,805 wards—using public research datasets from **Mundx Analytics** (2023 presidential polling-unit rollup & 2026 voter-register audit) and **Ekpa, Udoh & Eyoefen (2023)** (*International Journal of Environment and Geoinformatics*, 10(4):170–178).
 
