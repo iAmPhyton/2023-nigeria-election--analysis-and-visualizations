@@ -9,7 +9,7 @@ urls = {
     "lgas.json": "https://mundx.com/assets/2023-map/data/lgas.json",
     "wards-index.json": "https://mundx.com/assets/2023-map/data/wards-index.json",
     "map_index.html": "https://mundx.com/assets/2023-map/index.html",
-    # Public GeoJSON for Nigeria 36 states + FCT
+    #Public GeoJSON for Nigeria 36 states + FCT
     "nigeria_states.geojson": "https://raw.githubusercontent.com/deldersveld/topojson/master/countries/nigeria/nigeria-states.json",
     "nigeria_states_alt.geojson": "https://raw.githubusercontent.com/codefornigeria/geojson/master/nigeria-states.geojson",
     "nigeria_states_wm.geojson": "https://raw.githubusercontent.com/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/NGA/ADM1/geoBoundaries-NGA-ADM1_simplified.geojson",
